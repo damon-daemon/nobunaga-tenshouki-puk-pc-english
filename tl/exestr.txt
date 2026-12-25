@@ -1,0 +1,1438 @@
+# TENSHOU.EXE strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+4b8308	-
+4b8a08	-
+4b8c08	-
+4bad00	Court Rank
+4bad08	Grade
+4bad10	Total
+4bad18	Title
+4bad20	Treasure
+4bad28	Each
+4bad30	Ttl
+4bad34	Trs
+4bad38	Rice
+4bad3c	Gold
+4bad6c	Cancel
+4bad74	Proceed
+4bad84	AP Cost
+4bad90	Loyal
+4bad98	Select Officer
+4bada8	Grade %s
+4badb4	give
+4badbc	Title
+4badc4	Treasure
+4badcc	Reward
+4badd8	Officers
+4bade0	Funds
+4bade8	Defector
+4badf4	Target
+4badfc	Target
+4bae08	Target
+4bae10	Officer
+4bae1c	Plots
+4bae24	Instigate
+4bae30	Arson
+4bae3c	Assassinate
+4bae48	Rumours
+4bae54	Agitate
+4bae60	Lure People
+4baf3c	%s seems not to have\nnoticed our intrigue.
+4baf68	%s and %s are now on worse terms.
+4baf84	%s's %s tried\n%s on %s, but\nseems to have been found out.
+4bafb0	Incite
+4bafb8	prepare
+4bafc0	%s has already\npromised to defect to us.
+4bafe8	%s has promised to defect to us.\nIs that all right?
+4bb01c	Plot Type
+4bb028	Restore Face
+4bb030	Compose
+4bb038	Swap Face
+4bb040	Restore
+4bb048	Draw
+4bb050	x8
+4bb058	x4
+4bb060	X.Thick
+4bb068	Thk
+4bb06c	Med
+4bb070	Fin
+4bb074	X.Fine
+4bb08c	Normal
+4bb094	OK
+4bb09c	Old
+4bb0a4	Elder
+4bb0ac	Mature
+4bb0b4	Young
+4bb0bc	Fictional
+4bb0c4	Kabuki
+4bb0cc	Commoner
+4bb0d8	Tea M./Monk
+4bb0e4	Swordsman
+4bb0ec	Ninja
+4bb0f4	Plain, Eld.
+4bb100	Plain, Mat.
+4bb10c	Plain, Yng.
+4bb118	Armour, Eld.
+4bb124	Armour, Mat.
+4bb130	Armour, Yng.
+4bb13c	Town Girl
+4bb144	Princess 3
+4bb14c	Princess 2
+4bb154	Princess 1
+4bb15c	Priest
+4bb164	Avg.
+4bb16c	Sly
+4bb174	Wise
+4bb17c	Brave
+4bb184	Next
+4bb18c	Prev.
+4bb194	Cancel
+4bb250	-
+4bb254	-
+4bb360	Add Face\nSwap Face\nCompose Face
+4bb378	Mouth
+4bb37c	Eye
+4bb380	Choose where to add it.
+4bb3a0	Effect
+4bb3a8	Owner
+4bb3b0	-
+4bb408	Court
+4bb410	CHA +%2d
+4bb41c	Court Titles
+4bb428	Select Title
+4bb434	Stay Out
+4bb43c	Neutral
+4bb444	Attack
+4bb44c	Def.
+4bb454	Taunt
+4bb45c	Agit.
+4bb464	Kill
+4bb46c	Fire
+4bb474	Panic
+4bb47c	Draft
+4bb484	Rally
+4bb48c	Joint Attack
+4bb498	Cannon Atk.
+4bb4a4	Gun Attack
+4bb4b0	Rush
+4bb4b8	Attack
+4bb7b0	Princess
+4bb88c	%s,
+4bb894	How much %s\nwill you %s?
+4bb8a8	troops
+4bb8ac	 clan
+4bb8b0	 Corps
+4bb8b8	-
+4bb8c0	-
+4bb8cc	-
+4bb8d4	-
+4bb8dc	-
+4bb8e8	-
+4bb8f0	-
+4bb8f8	-
+4bb900	-
+4bb908	-
+4bb910	-
+4bb918	-
+4bb924	-
+4bb92c	-
+4bb930	-
+4bb934	-
+4bb93c	-
+4bb940	-
+4bb94c	-
+4bb950	No
+4bb954	OK
+4bb9b8	Choose Player Daimyo\nStart Over\nQuit Game\nSettings
+4bb9fc	Castle Link Map
+4bba0c	-
+4bba14	-
+4bba1c	-
+4bba24	-
+4bba2c	-
+4bba34	-
+4bba3c	-
+4bba44	-
+4bba4c	-
+4bba54	-
+4bba5c	-
+4bba64	-
+4bba70	\n%s has become a power worthy\nof ruling %s. Appoint\n%s to be %s?
+4bbab4	\n%s has sent an envoy to appoint\n%s as %s.\nAccept the post?
+4bbaf0	\n%s is gaining power in %s.\nAppoint them %s?
+4bbb28	Ushū
+4bbb30	Ōshū
+4bbb38	Kyūshū
+4bbb40	Saigoku
+4bbb48	-
+4bbb50	-
+4bbb58	-
+4bbb60	Kantō
+4bbb68	Kinai
+4bbb70	Orders
+4bbb7c	Outline
+4bbb88	Mil. Base
+4bbb94	Dom. Base
+4bbba0	Target
+4bbbac	Focus
+4bbbb4	Favour
+4bbbbc	Ask
+4bbbc4	Instig.
+4bbbcc	Arson
+4bbbd4	Rumour
+4bbbdc	Lure
+4bbbe4	Iron
+4bbbec	Cannon
+4bbbf4	Rice
+4bbbfc	Gold
+4bbc04	Fort.
+4bbc0c	Train
+4bbc14	Navy
+4bbc1c	Gun
+4bbc24	Cav.
+4bbc2c	Inf.
+4bbc34	Type
+4bbc3c	INT
+4bbc44	WAR
+4bbc4c	POL
+4bbc54	Educ.
+4bbc5c	Hire
+4bbc64	Supp.
+4bbc6c	Comm.
+4bbc74	Yield
+4bbc7c	Forbid
+4bbc84	Normal
+4bbc8c	Active
+4bbf80	Any\nClan\nCastle
+4bbfa8	Confirm\nChange\nClan Info
+4bbfc0	Approve\nOrders\nCorps Info
+4bbfd4	Favour
+4bbfdc	Focus
+4bbfe4	Orders
+4bbff0	Economy\nPersonnel\nEducation\nUnit Types\nStrengthen\nSupplies\nIntrigue
+4bc01c	War\nIntrigue\nMove
+4bc030	%s Orders
+4bc03c	%s Cmdr.
+4bc044	Daimyo
+4bc058	%s Council  %s
+4bc064	Council - Orders
+4bc074	You have only just broken the alliance.\nIs that all right?
+4bc0a0	At present, our %s\nhas no particular\nenemy daimyo.
+4bc0d4	At present, our %s\nregards %s\nas its enemy.
+4bc104	From now on, we shall have\nno particular enemy.
+4bc12c	From now on, %s\nshall be our enemy.
+4bc148	Last  Outline: %s  Orders: %s
+4bc168	%s  Enemy: %s
+4bc178	Quit
+4bc180	 Gift: %u gold
+4bc190	 Gift: %s
+4bc1a0	Diplomacy
+4bc1ac	Court Affairs
+4bc1e0	Tenshouki for Windows 95
+4bc1f8	Tenshouki for Windows 95 - Error
+4bc2bc	Cannot open the help file.
+4bc2dc	This setting takes effect the next time you start the game.
+4bc360	Quit Tenshouki for Windows 95?
+4bc388	Quit Tenshouki for Windows 95
+4bc3bc	Please install video playback support,\nthen start the game.
+4bc3fc	Please set the display to 256 colours\n(Display Properties - Settings - Color palette)\nand start the game again.
+4bc45c	The game cannot run without a CD-ROM drive.
+4bc490	No mouse is installed.
+4bc4b8	The video compression codecs are not installed correctly.\nStart the game with all movies turned off?
+4bc524	The system's video playback is disabled.\nStart the game with all movies turned off?
+4bc5a0	Gold    Rice    Horses  Guns
+4bc5c0	Set Corps
+4bc5cc	Set %s's %s\nto how much?
+4bc5e8	Cannot transport %s.
+4bc600	Proceed like this. 
+4bc608	Purveyor
+4bc614	%s Item    %6s      Price
+4bc62c	%s Qty
+4bc634	Subject
+4bc640	Tutor
+4bc740	%s's aptitude rose to %s
+4bc760	Keep Neutral
+4bc770	Win Over
+4bc780	Stay Out
+4bc794	Stay Neutral
+4bc7a8	Side with %s
+4bc7ec	Pre-War Diplo.
+4bc7f8	Confirm
+4bc800	Set Plan
+4bc80c	Target %s
+4bc814	%s War  
+4bc824	　 side
+4bc82c	-
+4bc840	Ungov.
+4bc848	"%s". 
+4bc854	Open the council.\n
+4bc884	-
+4bc894	-
+4bc898	-
+4bc89c	-
+4bc8a0	-
+4bc8a4	-
+4bc8a8	-
+4bc8ac	-
+4bc8b0	-
+4bc8b4	-
+4bc8b8	-
+4bc8bc	-
+4bc8c0	-
+4be520	Failed to open a file.
+4be544	Failed to open %s.
+4be564	-
+4be56c	-
+4be574	-
+4be57c	-
+4be584	-
+4be58c	-
+4be594	Groom's Clan
+4be5a0	Gift
+4be5a8	Envoy
+4be5b4	Target
+4be5c0	Befriend
+4be5d0	Name Common Foe
+4be5e0	Form Alliance
+4be638	Pay Tribute\nSend Princess
+4be650	Clan Info\nAccept\nRefuse\nPoach\nCounter
+4be70c	\n%s would not\nagree to meet you.
+4be730	\nWill you meet them?
+4be748	Enemy
+4be754	Partner
+4be760	Plan
+4be768	bring
+4be770	%s: 
+4bee38	Cancel
+4bee44	Proceed
+4bee50	  %s\n  Choose a daimyo. (Now 0/8)
+4bee7c	Fief
+4bee84	Seat
+4bee90	Daimyo
+4beea8	Corps  %3d  Court   %3d
+4beec0	Seat     %-10s\nCastles %3d  Vassals %3d
+4beee8	%6s-Prov. Daimyo  %-12s
+4bef58	-
+4bef60	-
+4bef68	-
+4bef70	-
+4bef78	-
+4bef80	-
+4bef88	-
+4bef90	-
+4bef98	-
+4befa0	-
+4befa8	-
+4befb0	-
+4befb8	-
+4befc0	-
+4befc8	-
+4befd0	-
+4befd8	-
+4befe0	-
+4befe8	-
+4beff0	-
+4beff8	-
+4bf000	-
+4bf008	-
+4bf010	-
+4bf018	-
+4bf020	-
+4bf210	%s %s\nis now called\n%s %s
+4bf22c	%s %s\n%sis now called\n%s %s
+4bf248	took the tonsure and\n
+4bf250	-
+4bf258	-
+4bf260	-
+4bf268	-
+4bf278	-
+4bf3a4	-
+4bf408	-
+4bf46c	-
+4bf4d0	-
+4bf5fc	-
+4bf660	-
+4bf6c4	-
+4bf7f0	-
+4bf854	-
+4bf8b8	-
+4bf980	-
+4bfa20	%s did not rise.
+4bfa38	%s is now %d (+%d)
+4bfa84	Funds
+4bfa8c	Alms Rice
+4bfa94	Alms Gold
+4bfa9c	Training
+4bfaa4	New Rank
+4bfab0	-
+4bfab8	-
+4bfac0	-
+4bfac8	-
+4bfad0	-
+4bfad8	-
+4bfae0	-
+4bfae8	Plenty
+4bfaf0	-
+4bfaf8	-
+4bfb00	-
+4bfb08	-
+4bfb10	-
+4bfbf8	%s: %s
+4bfc04	%s was captured and\nsent to %s.
+4bfc24	A failure...
+4bfc34	Folk
+4c5f28	Switch
+4c5f2c	-
+4c5f30	Game Level\nMessages\nOther Wars\nMusic\nSound\nMovies
+4c5f88	Your Daimyo
+4c5f94	Scenario  %s
+4c5fa8	-
+4c5fcc	-
+4c5ff0	-
+4c6014	-
+4c6038	-
+4c605c	-
+4c6080	-
+4c60a4	-
+4c60c8	-
+4c60ec	-
+4c6110	-
+4c6134	-
+4c6158	-
+4c617c	-
+4c61a0	-
+4c61c4	-
+4c61e8	-
+4c620c	-
+4c6230	-
+4c6254	-
+4c6278	-
+4c629c	-
+4c62c0	-
+4c62e4	-
+4c6308	-
+4c632c	-
+4c6350	-
+4c6374	-
+4c6398	-
+4c63bc	-
+4c63e0	-
+4c6404	-
+4c6428	-
+4c644c	-
+4c6470	-
+4c6494	-
+4c64b8	-
+4c64dc	-
+4c6500	-
+4c6524	-
+4c6548	-
+4c656c	-
+4c6590	-
+4c65b4	-
+4c65d8	-
+4c65fc	-
+4c6620	-
+4c6644	-
+4c6668	-
+4c668c	-
+4c66b0	-
+4c66d4	-
+4c66f8	-
+4c671c	-
+4c6740	-
+4c6764	-
+4c6788	-
+4c67ac	-
+4c67d0	-
+4c67f4	-
+4c6818	-
+4c683c	-
+4c6860	-
+4c6884	-
+4c68a8	-
+4c68cc	-
+4c68f0	-
+4c6914	-
+4c6938	-
+4c695c	-
+4c6980	-
+4c69a4	-
+4c69c8	-
+4c69ec	-
+4c6a10	-
+4c6a34	-
+4c6a58	-
+4c6a7c	-
+4c6aa0	-
+4c6ac4	-
+4c6ae8	-
+4c6b0c	-
+4c6b30	-
+4c6b54	-
+4c6b78	-
+4c6b9c	-
+4c6bc0	-
+4c6be4	-
+4c6c08	-
+4c6c2c	-
+4c6c50	-
+4c6c74	-
+4c6c98	-
+4c6cbc	-
+4c6ce0	-
+4c6d04	-
+4c6d28	-
+4c6d4c	-
+4c6d70	-
+4c6d94	-
+4c6db8	-
+4c6ddc	-
+4c6e00	-
+4c6e24	-
+4c6e48	-
+4c6e6c	-
+4c6e90	-
+4c6eb4	-
+4c6ed8	-
+4c6efc	-
+4c6f20	-
+4c6f44	-
+4c6f68	-
+4c6f8c	-
+4c6fb0	-
+4c6fd4	-
+4c6ff8	-
+4c701c	-
+4c7040	-
+4c7064	-
+4c7088	-
+4c70ac	-
+4c70d0	-
+4c70f4	-
+4c7118	-
+4c713c	-
+4c7160	-
+4c7184	-
+4c71a8	-
+4c71cc	-
+4c71f0	-
+4c7214	-
+4c7238	-
+4c725c	-
+4c7280	-
+4c72a4	-
+4c72c8	-
+4c72ec	-
+4c7310	-
+4c7334	-
+4c7358	-
+4c737c	-
+4c73a0	-
+4c73c4	-
+4c73e8	-
+4c740c	-
+4c7430	-
+4c7478	-
+4c749c	-
+4c74c0	-
+4c74e4	-
+4c7508	-
+4c752c	-
+4c7550	-
+4c7574	-
+4c7598	-
+4c75bc	-
+4c75e0	-
+4c7604	-
+4c7628	-
+4c764c	-
+4c7670	-
+4c7694	-
+4c76b8	-
+4c76dc	-
+4c7700	-
+4c7724	-
+4c7748	-
+4c776c	-
+4c7790	-
+4c77b4	-
+4c77d8	-
+4c77fc	-
+4c7820	-
+4c7844	-
+4c7868	-
+4c788c	-
+4c78b0	-
+4c78d4	-
+4c78f8	-
+4c791c	-
+4c7940	-
+4c82d0	-
+4c8510	9
+4c8514	8
+4c8518	7
+4c851c	6
+4c8520	5
+4c8524	4
+4c8528	3
+4c852c	2
+4c8530	1
+4c8534	0
+4c8e48	Intent
+4c8e50	Meet
+4c8e58	AP
+4c8e60	Eloq.
+4c8e68	M.Gun
+4c8e70	Mor.
+4c8e78	Men
+4c8e80	IntL
+4c8e88	IntT
+4c8e90	WarL
+4c8e98	WarT
+4c8ea0	PolL
+4c8ea8	PolT
+4c8eb0	CHA
+4c8eb8	AMB
+4c8ec0	Merit
+4c8ec8	Serv.
+4c8ed0	Age
+4c8ed8	Kin
+4c8ee0	Commander
+4c8ee8	Rank
+4c8ef0	Daimyo
+4c8ef8	Officer
+4c914c	-
+4c92b8	-
+4c9334	Officer List
+4c9340	Princess List
+4c9348	Select Princess
+4c9408	%s and %s\nare joining forces against\n%s.
+4c942c	%s and %s\nare on ever friendlier terms.
+4c9628	-
+4c9630	-
+4c9638	-
+4ca7d0	2nd
+4ca7d8	Sym.
+4ca7e0	ABC
+4ca7e8	Kata
+4ca7f0	Hira
+4ca7f8	Kanji
+4ca800	Back
+4ca91c	Edit Name
+4ca928	-
+4ca92c	Gold/Rice
+4ca934	Method
+4ca940	Crush by Force
+4ca950	Plead Hardship
+4ca95c	Give Rice
+4ca968	Give Gold
+4ca9b0	-
+4ca9cc	-
+4ca9e8	-
+4caa04	-
+4caa20	-
+4caa3c	-
+4caa58	-
+4caa74	-
+4caa90	-
+4caaac	-
+4caac8	-
+4caae4	-
+4cab00	-
+4cab1c	-
+4cab38	-
+4cab54	-
+4cab70	-
+4cab8c	-
+4caba8	-
+4cabc4	-
+4cabe0	-
+4cabfc	-
+4cac18	-
+4cac34	-
+4cac50	-
+4cac80	Unknown
+4cac84	%s's
+4cac8c	%s Uprising
+4cac98	Seat
+4caca0	Commander
+4cacac	Corps
+4cacb4	Corps %s
+4cacc0	seat
+4caccc	commander
+4cacd8	%u gold%s.\n%s?
+4cacec	Ironclad
+4cad60	Pay the Price\nHaggle
+4cad78	Take the Price\nAsk for More
+4cada0	%s how much?
+4cadb4	 gained
+4cadc0	 needed
+4cadcc	Give it to whom?
+4caed8	The display resolution has been changed.\nThe window cannot return to its size until\nthe starting resolution is set again.
+4caf40	Error
+4caf48	-
+4caf80	Prov.
+4caf84	Blight
+4caf8c	Snow
+4caf94	Famine
+4caf9c	Plague
+4cafa4	Rain
+4cafac	Drought
+4cb018	Quake
+4cb020	Typhoon
+4cb028	Own Clan\nWhole Realm
+4cb060	Shogunate Posts
+4cb06c	Court Titles
+4cb078	Merch.
+4cb080	Mission
+4cb088	Rice Out
+4cb090	Rice In
+4cb098	Rice Net
+4cb0a0	Gold Out
+4cb0a8	Gold In
+4cb0b0	Gold Net
+4cb0b8	Cannon
+4cb0c0	Cav.
+4cb0c8	Foe
+4cb0d0	Marry
+4cb0d8	Ally
+4cb0e0	Friend
+4cb0e8	Main
+4cb478	Daimyo List
+4cb484	Select Daimyo
+4cb490	Large
+4cb498	Normal
+4cb4a0	None
+4cb4a8	Skip
+4cb4b0	Ask
+4cb4b8	Show
+4cb4c4	Hard
+4cb4c8	Beg.
+4cb4cc	Easy
+4cb4d0	OFF
+4cb4d8	ON
+4cb4e0	Train Staff
+4cb4ec	Expand Domain
+4cb4f8	Defence Only
+4cb504	Build Up Arms
+4cb510	Raise Income
+4cb51c	----
+4cb528	Conquer
+4cb534	Plotting
+4cb540	Defend
+4cb54c	Train Vassals
+4cb558	Win Vassals
+4cb564	Get Supplies
+4cb570	Build Army
+4cb57c	Rich & Strong
+4cb588	Develop
+4cb594	Delegate
+4cb5a0	Tourney
+4cb5ac	Tea
+4cb5b4	Sell
+4cb5bc	Buy
+4cb5c4	Hrs
+4cb5c8	Falcon
+4cb5d0	Strat.
+4cb5d8	Math
+4cb5e0	Swim
+4cb5e8	Riding
+4cb5f0	Sumo
+4cb5f8	Debate
+4cb600	Sword
+4cb608	Tea
+4cb748	Quit Game\nWatch the End\nStart Over\nLeave Game
+4cb7dc	Corps 
+4cb7e0	-
+4cb7e8	-
+4cb7f0	-
+4cb7f8	-
+4cb800	-
+4cb808	-
+4cb810	-
+4cb818	-
+4cb820	-
+4cb828	-
+4cb830	-
+4cb838	-
+4cb840	-
+4cb848	-
+4cb850	-
+4cb858	-
+4cb860	-
+4cb868	-
+4cb870	-
+4cb878	-
+4cb880	-
+4cb884	-
+4cb88c	-
+4cb894	-
+4cb89c	Sage
+4cb8a4	Warrior
+4cb8ac	Tea
+4cb8b4	Final
+4cb8c0	Semis
+4cb8c8	Round 1
+4cba18	%s %s - %s
+4cba24	Choose the %s.
+4cba3c	Entrants
+4cba48	Prize
+4cba50	Match %s
+4cba6c	%s wins by default
+4cba78	Swordplay
+4cba84	%s %s  Prize: %s
+4cba98	\n%s VS %s
+4cbaa8	-
+4cbab0	-
+4cbab8	-
+4cbac0	-
+4cbac8	-
+4cbad0	-
+4cbad8	-
+4cbae0	-
+4cbae8	Seat
+4cbaf0	Corps
+4cbe38	Corps List
+4cbe44	Select Corps
+4cbe60	Shrink
+4cbe68	Swap
+4cbec0	Current Crest
+4cbecc	Editable Crests
+4cbedc	Already in use.
+4cbf7c	%=8s  Loyal %3d
+4cbf98	Into
+4cbfa0	Merge Corps
+4cc008	Unassigned  Train  Morale  Horses  Guns
+4cc02c	Irn
+4cc034	Men
+4cc03c	Unit
+4cc068	organise
+4cc090	%12s Corps
+4cc0b0	%s side
+4cc0b8	%s Corps
+4cc0c8	Fort. %3d
+4cc0d4	  Off. %3d
+4cc0e8	Units ready %u
+4cc0fc	%d %s
+4cc104	%2d turns left
+4cc114	%6s side
+4cc11c	%6s%12s
+4cc12c	%6s%12s Corps
+4cc140	Men %3u
+4cc148	Morale %3d
+4cc154	Merit %3d
+4cc160	Merit ---
+4cc16c	Ironclad %s
+4cc178	INT %3d  Train %3d
+4cc18c	Men %3d  Cannon %s
+4cc1a0	WAR %3d
+4cc1ac	POL %3d
+4cc1c0	%6s %12s Cp.
+4cc1d0	Detail
+4cc1d8	Clan Info
+4cc21c	-
+4cc22c	-
+4cc23c	-
+4cc24c	-
+4cc284	Please insert the CD-ROM of Nobunaga no Yabou:\nTenshouki with Power-Up Kit for Windows 95.
+4cc2f0	-
+4cc314	-
+4cc338	-
+4cc35c	-
+4cc380	-
+4cc3a4	-
+4cc3c8	-
+4cc3ec	-
+4cc410	-
+4cc434	-
+4cc458	-
+4cc47c	-
+4cc4a0	-
+4cc4c4	-
+4cc4e8	-
+4cc50c	-
+4cc530	-
+4cc554	-
+4cc578	-
+4cc59c	-
+4cc5c0	-
+4cc5e4	-
+4cc608	-
+4cc62c	-
+4cc650	-
+4cc674	-
+4cc698	-
+4cc6bc	-
+4cc6e0	-
+4cc704	-
+4cc728	-
+4cc74c	-
+4cc770	-
+4cc794	-
+4cc7b8	-
+4cc7dc	-
+4cc800	-
+4cc824	-
+4cc848	-
+4cc86c	-
+4cc890	-
+4cc8b4	-
+4cc8d8	-
+4cc8fc	-
+4cc920	-
+4cc944	-
+4cc968	-
+4cc98c	-
+4cc9b0	-
+4cc9d4	-
+4cc9f8	-
+4cca1c	-
+4cca40	-
+4cca64	-
+4cca88	-
+4ccaac	-
+4ccad0	-
+4ccaf4	-
+4ccb18	-
+4ccb3c	-
+4ccb60	-
+4ccb84	-
+4ccba8	-
+4ccbcc	-
+4ccbf0	-
+4ccc14	-
+4ccc38	-
+4ccc5c	-
+4ccc80	-
+4ccca4	-
+4cccc8	-
+4cccec	-
+4ccd10	-
+4ccd34	-
+4ccd58	-
+4ccd7c	-
+4ccda0	-
+4ccdc4	-
+4ccde8	-
+4cce0c	-
+4cce30	-
+4cce54	-
+4cce78	-
+4cce9c	-
+4ccec0	-
+4ccee4	-
+4ccf08	-
+4ccf2c	-
+4ccf50	-
+4ccf74	-
+4ccf98	-
+4ccfbc	-
+4ccfe0	-
+4cd004	-
+4cd028	-
+4cd04c	-
+4cd070	-
+4cd094	-
+4cd0b8	-
+4cd0dc	-
+4cd100	-
+4cd124	-
+4cd148	-
+4cd16c	-
+4cd190	-
+4cd1b4	-
+4cd1d8	-
+4cd1fc	-
+4cd220	-
+4cd244	-
+4cd268	-
+4cd28c	-
+4cd2b0	-
+4cd2d4	-
+4cd2f8	-
+4cd31c	-
+4cd340	-
+4cd364	-
+4cd388	-
+4cd3ac	-
+4cd3d0	-
+4cd3f4	-
+4cd418	-
+4cd43c	-
+4cd460	-
+4cd484	Exit
+4cd48c	Retreat
+4cd494	Cheer
+4cd49c	Skills
+4cd4a8	View which\nofficer's info?
+4cd4c8	%s side (%s)
+4cd534	Stop delegating %s?
+4cd8dc	-
+4cd8e8	-
+4cd8f4	-
+4cd904	-
+4cd90c	-
+4cd918	-
+4cd924	-
+4cd930	Relations between %s and\n%s are cooling.
+4cd958	Relations between %s and\n%s have become quite bad.
+4cd97c	Relations between %s and\n%s have become hostile.
+4cd9a4	Relations between %s and\n%s have recovered a little.
+4cd9c4	Relations between %s and\n%s have become quite good.
+4cd9ec	Relations between %s and\n%s have become close.
+4cda14	You have promised %s%s\nto act together against %s.\nIs that all right?
+4cda4c	 & Co.
+4cda50	%s has broken the promise to\n%s%s to act\ntogether against %s.
+4cda80	-
+4cdb90	Opens the special functions:\n[Restore All Faces] - Undoes all changes made with [Edit Face].\n[Arrival of Guns] - Triggers the historical event "Arrival of Guns".\n[Arrival of Christianity] - Triggers the historical event "Arrival of Christianity".\n[Honnōji Incident] - Turns the historical event "Honnōji Incident" on or off.\n[Virtual Mode] - Gives every officer a personality different from history.\n[Woman Officer Mode] - Treats every officer as a woman officer.
+4cdd48	Changes how the overview map works.\n[Linked] - Dragging the frame on the overview map\n    scrolls the main map at the same time.\n[Free] - Turns this off.
+4cddfc	Changes where windows appear.\n[Mouse] - Always at the mouse cursor.\n[Last] - Where the window was the last time.
+4cdea4	Changes how years are shown on the Strategy Screen.\n[Era] - Era name (e.g. Tenshō 10).\n[Western] - Western year (e.g. 1582).
+4cdf2c	Changes how often officers die.\n[Often] - Officers die more easily.\n    They may also fall in battle.\n[Less] - Officers die less easily.
+4cdfb8	Changes how often computer daimyo use Intrigue commands on other clans.\n[Often] - They use Intrigue more.\n[Less] - They use Intrigue less.
+4ce050	Changes how often computer daimyo attack other clans.\n[Warlike] - They attack more.\n[Wise] - They attack less.
+4ce0cc	Sets whether you watch the wars your clan takes part in.\n[Show] - Also always watch wars of the 2nd to 8th Corps.\n[Classic] - Always watch wars of the 1st Corps;\n    choose [Show/Skip] each time for the 2nd to 8th Corps.\n[Ask] - Choose [Show/Skip] each time for the 1st Corps too.
+4ce1d0	Sets whether a princess asks to become an officer when she appears.\n[Always] - She always asks.\n[Classic] - She may ask, depending on the situation.\n[None] - She never asks.
+4ce278	Sets whether your officers volunteer to carry out commands.\n[On] - They volunteer.\n[None] - They do not volunteer.
+4ce2f4	Changes how much information windows show.\n[Normal] - Everything is shown.\n[Less] - Less than [Normal] is shown.\n[Least] - The least is shown.
+4ce3b8	Sets whether the "Edit" command can be used.\n[On] - The "Edit" command can be used.\n[None] - The "Edit" command cannot be used.\n    Changes already made stay even when this is [None].
+4ce488	Load
+4ce490	Special
+4ce49c	Last
+4ce4a4	Mouse
+4ce4ac	Window Pos.
+4ce4bc	Free
+4ce4c4	Linked
+4ce4cc	Overview Map
+4ce4dc	Western
+4ce4e4	Era
+4ce4ec	Year Format
+4ce4f8	Deaths
+4ce504	Often
+4ce50c	Intrigue
+4ce518	Wise
+4ce520	Warlike
+4ce528	Wars
+4ce534	Show
+4ce53c	Own Wars
+4ce548	Classic
+4ce550	Always
+4ce558	Princess Off.
+4ce564	Volunteers
+4ce574	Less
+4ce57c	Least
+4ce584	Information
+4ce590	None
+4ce598	On
+4ce5a0	Editing
+4ce64c	-
+4ce738	Restore All Faces\nArrival of Guns\nArrival of Christianity\nHonnōji Incident\nWoman Officer Mode\nVirtual Mode\n
+4ce7a0	Settings
+4cee7c	No %s selected
+4cee94	Conquer
+4cee9c	Orders
+4ceea4	              \eC0Horse%6u\n              \eC0Guns%6u
+4ceed8	G.Net\eC%x%6ld  \eC0Horse%6u\nR.Net\eC%x%6ld  \eC0Guns%6u
+4cef10	  Gold%8u  AP%4u\n  Rice%8u  Men%6u\n
+4cef40	%s %s Prov. %s
+4cef4c	%s Prov. %s
+4cef54	Off
+4cef58	Castle Tales
+4cef68	=====  Castles of the Warring States  =====
+4cf050	Hard Disk\nFloppy Disk
+4cf074	%s Game
+4cf084	Empty
+4cf090	%d:%u %s %-8s%13s%5s  Run %u
+4cf0b4	Slot %d will be %s.
+4cf0c4	loaded
+4cf0d0	saved
+4cf0dc	overwritten
+4cf0ec	Failed to create the file.
+4cf10c	Draft
+4cf120	From All Vassals\nBy Castle
+4cf154	Hired %u troops.
+4cf168	Hire how many
+4cf170	troops
+4cf178	%s%s will move to\n%s.\n
+4cf190	%s will dissolve and\nmerge into the 1st Corps.\n
+4cf1b4	%s gives up\ncommand of %s.
+4cf1d4	%s will dissolve and\nmerge into the 1st Corps.
+4cf1f4	Allot %s to %s?
+4cfc3c	-
+4cfc48	-
+4cfc54	-
+4cfc60	-
+4cfc6c	-
+4cfc78	-
+4cfc80	-
+4cfc8c	Trade
+4cfc94	Break Pact
+4cfc9c	Befriend
+4cfca8	Common Foe
+4cfcb4	Alliance
+4cfcc0	Take Lecture
+4cfccc	Give Lecture
+4cfcd8	Sell Rice
+4cfce0	Buy Treasure
+4cfcec	Buy Horses
+4cfcf8	Buy Guns
+4cfd04	Buy Rice
+4cfd0c	Move to Rear
+4cfd18	Move to Front
+4cfd24	Org. Guns
+4cfd30	Org. Cavalry
+4cfd3c	Org. Troops
+4cfd48	-
+4cfd54	-
+4cfd60	-
+4cfd70	-
+4cfd80	-
+4cfd8c	-
+4cfd9c	-
+4cfda8	-
+4cfdb4	-
+4cfdc0	-
+4cfdcc	Tobac.
+4cfdd4	-
+4cfde0	Spyglass
+4cfde8	-
+4cfdf4	Casket
+4cfdfc	Bible
+4cfe04	Cross
+4cfe0c	Painting
+4cfe14	-
+4cfe20	Globe
+4cfe28	Scent
+4cfe30	-
+4cfe3c	Scroll
+4cfe44	Surcoat
+4cfe4c	Sdl
+4cfe50	Armour
+4cfe58	Spr
+4cfe5c	Sword
+4cfe64	Vase
+4cfe6c	Kettle
+4cfe74	Caddy
+4cfe7c	Jar
+4cfe84	Bowl
+4cfe8c	Monk
+4cfe94	Swd.
+4cfe9c	Nin.
+4cfea4	Dead
+4cfeac	Wait
+4cfeb4	Ronin
+4cfebc	Reg.
+4cfec4	Captain
+4cfecc	General
+4cfed4	Cmdr.
+4cfedc	Elder
+4cfee4	Sr.Eld.
+4cfef4	S
+4cfef8	A
+4cfefc	B
+4cff00	C
+4cff04	D
+4cff08	E
+4cff0c	Mtd. Gunners
+4cff18	Call
+4cff20	Move
+4cff28	Organize
+4cff30	Alms
+4cff38	Build
+4cff40	Cultiv.
+4cff48	Thrt.
+4cff50	Break
+4cff58	Levy
+4cff60	Transport
+4cff68	Reappoint
+4cff70	Swap
+4cff78	Merge
+4cff80	Allot
+4cff88	Appoint
+4cff90	Punish
+4cff98	Betroth
+4cffa0	Retire
+4cffa8	Award
+4cffb0	Promote
+4cffb8	Contest
+4cffc0	Lecture
+4cffd0	Quit
+4cffd8	Settings
+4cffe0	Save
+4cffe8	Vassal
+4cfff0	Clans
+4cfff8	Military
+4d0000	Domestic
+4d0008	Council
+4d0010	War
+4d0018	Intrig.
+4d0020	Diplomacy
+4d0028	Goods
+4d0030	Staff
+4d0038	Watch
+4d0040	Options
+4d0048	Map
+4d0050	List
+4d0058	Sub
+4d0060	Winter
+4d0064	Autumn
+4d0068	Summer
+4d006c	Spring
+4d0070	Shikoku
+4d0078	San'yō
+4d0080	San'in
+4d0088	Hokuriku
+4d0090	Kōshin
+4d0098	Tōkai
+4d00a0	Tōhoku
+4d15a0	Cancel
+4d15a8	OK
+4d15b0	Mine
+4d15b8	Guns
+4d15c0	Horses
+4d15c8	Port
+4d15d0	Trade
+4d15d8	Draft
+4d15e0	Pop.
+4d15e8	Max F.
+4d15f0	Max C.
+4d15f8	Max Y.
+4d1600	Link
+4d1608	Ready
+4d1610	Lord
+4d1618	Castle
+4d192c	Castle List
+4d1934	Select Castle
+4d1964	Watch how it all ends?
+4d1978	The Realm United!
+4d1988	%u %s,\n%s has\nunited the realm!
+4d19b4	%s already holds\n%s rank or higher
+4d19dc	-
+4d1a8c	%s\nsorties from %s.
+4d1ad0	Type
+4d1ad8	Name
+4d1b6c	Treasure List
+4d1b78	Select Treasure
+4d1b84	-
+4d1b88	-
+4d1b8c	Hōei
+4d1b94	Genroku
+4d1b9c	Jōkyō
+4d1ba4	Tenna
+4d1bac	Enpō
+4d1bb4	Kanbun
+4d1bbc	Manji
+4d1bc4	Meireki
+4d1bcc	Keian
+4d1bd4	Shōhō
+4d1bdc	Kan'ei
+4d1be4	Genna
+4d1bec	Keichō
+4d1bf4	Bunroku
+4d1bfc	Tenshō
+4d1c04	Genki
+4d1c0c	Eiroku
+4d1c14	Kōji
+4d1c1c	Tenbun
+4d1d78	Troops%6u\nOfficers%4u\nReady%4u
+4d1d94	Pop.%6u\nDraft%4u
+4d1da8	Yield%6u\nComm.%6u\nFort.%6u\nSupp.%6u
+4d1dc8	Lord %-12s
+4d1dd4	Ungoverned
+4d1de0	 Pop.%5u\nDraft%4u
+4d1df4	Officers%4u\nReady%4u
+4d1e08	%4d
+4d1e10	%s %s
+4d1e1c	-
+4d1e20	Rice%2d.%d  Horse%3d\nMen%4d  %7s
+4d1e40	--   --
+4d1e48	Gun%3d
+4d1e58	Ironclad
+4d1e68	Cannon
+4d1e74	Guns
+4d1eac	%s rose slightly
+4d1ed0	%s rose to %d (+%d)
+4d1eec	%s's loyalty has fallen.
+4d1f04	Volunteer
+4d1f10	Set how much
+4d1f18	for each
+4d1f24	%s: volunteer
+4d1f54	Guns
+4d1f5c	Gold
+4d1f64	Commerce
+4d1f6c	Support
+4d1fa4	-
+4d1fac	-
+4d1fb4	-
+4d1fbc	-
+4d20c4	Folk
+4d20cc	-
+4d20d4	-
+4d20dc	%s was adopted by %s\nand renamed %s %s.
+4d2108	-
+4d2154	-
+4d21a0	-
+4d21ec	-
+4d2238	-
+4d2284	-
+4d22d0	-
+4d231c	-
+4d2368	-
+4d23b4	-
+4d2400	-
+4d244c	-
+4d2498	-
+4d24e4	-
+4d2530	-
+4d257c	-
+4d25c8	-
+4d2614	-
+4d2660	-
+4d26ac	-
+4d26f8	-
+4d2744	-
+4d2790	-
+4d27dc	-
+4d2828	-
+4d290c	-
+4d2958	-
+4d2a84	"Nobunaga no Yabou: Tenshouki with Power-Up Kit"
+4d2ab4	Please insert the CD-ROM of "Nobunaga no Yabou: Tenshouki with Power-Up Kit".
+4d2b00	Treasure
+4d2b0c	Officer
+4d2b18	Recruit
+4d2b28	Ask Politely\nInvite Normally\nPress Forcefully
+4d2bc8	Banish\nConfiscate
+4d2bf8	No one is worth recruiting
+4d2c0c	No eligible heir
+4d2c1c	No one to promote
+4d2c28	No one to reward
+4d2d30	Crp
+4d2d34	8th Corps
+4d2d40	7th Corps
+4d2d4c	6th Corps
+4d2d58	5th Corps
+4d2d64	4th Corps
+4d2d70	3rd Corps
+4d2d7c	2nd Corps
+4d2d88	1st Corps
+4d2dcc	===== Lives of the Officers =====
+4d2df4	\x7fArson\x7fTaunt
+4d2e00	Rumour\x7fEloq.
+4d2e0c	\x7fLure\x7f\x7fAgit.
+4d2e18	\x7fRally\x7f\x7fKill
+4d2e30	%4s%6s%4s  Ironclad
+4d2e44	Men%6s%4s    Cannon
+4d2e78	Stats
+4d2e80	Seat%16s
+4d2e8c	Serv.%3s
+4d2e98	%s Unit
+4d2eac	-----
+4d2ed0	Kin
+4d2eec	 Hd.
+4d2ef0	Face
+4d2ef4	Name
+4d2ef8	%s's wife
+4d2f00	%s's %s
+4d2f08	younger sister
+4d2f0c	elder sister
+4d2f10	%s's daughter
+4d2f1c	%-8s    %d
+4d2f2c	Treasure Tales
+4d2f48	Gr. %2d
+4d2f50	%s  Clan Info
+4d2f60	All
+4d2f64	  Troops%6u\n  Horses%6u\n  Guns%6u\n
+4d2f84	Gold Net\eC%x%6ld\n\eC0Rice Net\eC%x%6ld
+4d2fa8	  Troops%6u\n  Friend%6s\n  Court%6u\n
+4d2fc8	  Gold%7u\n  Rice%7u\nOfficers%5u
+4d2fe4	Corps  %s\nCastles%4u\nOfficers%4u
+4d300c	Seat %s
+4d3014	Christianity spread
+4d3048	-
+4d3058	-
+4d3064	-
+4d30a0	Female
+4d30a8	Male
+4d30b0	Life
+4d30b8	Sex
+4d30c0	Edit Face
+4d30c8	-
+4d30d0	-
+4d321c	Edit Officer
+4d3228	Create Officer
+4d3234	Town
+4d3238	From All Officers\nBy Castle
+4d3270	Create Officer\nEdit Officer\nEdit Princess\nRename Castle\nEdit Crest
+4d32b4	Is %s%s all right?
+4d32cc	800 x 600
+4d32dc	640 x 480
+4d33b8	Please choose the screen size.
+4d33d8	There is not enough memory to change the screen size. Close some Windows applications and try again.
+4d3450	There is not enough memory to run the game. Close some Windows applications and try again.
+4d34b4	DirectDraw could not be initialised.\nPlease check that DirectDraw is set up correctly\nand that it works on your hardware.
+4d3638	Settings
+4d3644	Eve of Sekigahara (1599)
+4d3664	Honnōji Incident (1582)
+4d3684	Anti-Nobunaga Net (1571)
+4d36a4	Battle of Okehazama (1560)
+4d36c4	Coming of Age (1546)
+4d36e4	Nobunaga's Birth (1534)
+4d3748	Start a New Game\nLoad a Game\nQuit Game\n
+4d3798	Loading data.\nPlease wait.
+4d37c8	Spc
+4d37cc	Aly
+4d37d0	Own
+4d37d4	Sel
+4d37d8	Rte
+4d37dc	For
+4d37e0	Dom
+4d37e4	Gun
+4d37e8	%s%s's army %s%sattacked\n%s.
+4d3808	Goaded into war, 
+4d381c	broke the alliance and\nat once 
+4d3840	Confirm
+4d3848	Warning!
+4d3850	Info
+4d3858	Yes or No
+4d3864	Is that all right?
+4d3874	Advice
+4d3880	Enter Number
+4d3890	No
+4d3894	Yes
+4d3898	INT %3u/%3u  CHA %3u  AMB %u
+4d38b8	age %u
+4d38c0	POL %3u/%3u  WAR %3u/%3u
+4d38e4	%-12s  Prisoner
+4d38f4	Recruit
+4d3900	Behead
+4d390c	Release
+4d399c	-
+4d39bc	-
+4d39dc	-
+4d39f8	The %s army advanced\non %s.
+4d3a14	-
+4d3a40	Sorting the list.\nPlease wait.
+4d3a78	Clr
+4d3a7c	Dn
+4d3a80	Up
+4d3a84	Brf
+4d3a88	Dtl
+4d3a8c	S
+4d3a90	L
+4d3fa0	-
+4badc4@4cb688	Item
+4badd8@4d1660	Off.
+4bb3b0@4bb3c8	Rank
+4bb7b0@409191	
+4bb7b0@492ecc	Prc
+4bb8b0@454aa7	
+4bb92c@4c8f28	Castle
+4bb92c@4d2dc4	Cst
+4bbbec@4c906c	Cann.
+4bbbec@4cb68c	Can.
+4bbc1c@4932e6	Guns
+4bc8b8@4cb704	Adv.
+4ce488@4ce6f8	Open
+4cff40@4d1310	Cultivate
+4cff48@4d12bc	Threaten

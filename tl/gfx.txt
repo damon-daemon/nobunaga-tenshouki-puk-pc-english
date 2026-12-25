@@ -1,0 +1,106 @@
+# Text drawn into graphics (tools/gfx.py): IMAGE<TAB>English. Unspaced letters are used when a word is wider than its room.
+# Top bar buttons, 32x32
+TAB:0	Map
+TAB:1	Sub
+TAB:2	Castle
+TAB:3	List
+TAB:4	Main
+TAB:5	Opt.
+TAB:6	Watch
+# Command buttons of the corps and castle panels, 32x32
+CMD:0	Educ.
+CMD:1	Staff
+CMD:2	Corps
+CMD:3	Goods
+CMD:4	Diplo.
+CMD:5	Intrig.
+CMD:6	War
+CMD:7	Counc.
+CMD:8	Fief
+CMD:9	Dom.
+CMD:10	Mil.
+CMD:11	Meet
+CMD:12	Tour
+# Castle panel, 24x24: picture / text switch, castle, officers
+ICON:0	Pic
+ICON:1	Txt
+ICON:2	Ofc
+BTN:CASTLE	Cas
+BTN:EDIT	Edit
+SEASON:0	Spr
+SEASON:1	Sum
+SEASON:2	Aut
+SEASON:3	Win
+# Sub-menu labels, 32x16
+SUB:0	Clans
+SUB:1	Corps
+SUB:2	Fief
+SUB:3	Vassal
+SUB:4	Treas.
+SUB:5	Titles
+SUB:6	Save
+SUB:7	Load
+SUB:8	Setup
+SUB:9	Quit
+SUB:10	Lect.
+SUB:11	Cont.
+SUB:12	Hire
+SUB:13	Promo
+SUB:14	Award
+SUB:15	Retire
+SUB:16	Betr.
+SUB:17	Punish
+SUB:18	Appt.
+SUB:19	Allot
+SUB:20	Merge
+SUB:21	Swap
+SUB:22	Reapp.
+SUB:23	Buy
+SUB:24	Sell
+SUB:25	Trans.
+SUB:26	Levy
+SUB:27	Ally
+SUB:28	Marry
+SUB:29	Break
+SUB:30	Thrt.
+SUB:31	Court
+SUB:32	Incite
+SUB:33	Plot
+SUB:34	Cultiv.
+SUB:35	Comm.
+SUB:36	Build
+SUB:37	Alms
+SUB:38	Draft
+SUB:39	Train
+SUB:40	Org.
+SUB:41	Move
+SUB:42	Call
+SUB:43	Urge
+SUB:44	Guide
+SUB:45	Scold
+SUB:46	Unit
+SUB:47	Sortie
+SUB:48	Auto
+SUB:49	Join
+SUB:50	Clans
+SUB:51	End
+# Battle: weather (right half of 32x16), panel labels, 戻 mark (16x16)
+WEATHER:0	Fair
+WEATHER:1	Dull
+WEATHER:2	Rain
+WEATHER:3	Snow
+WAR:DAIMYO	Clan
+WAR:CORPS	Corps
+WAR:SORTIE	Sent
+WAR:MEN	Men
+WAR:RICE	Rice
+WAR:NMEN	Troops
+WAR:NSORTIE	Sent
+WAR:BACK	Bk
+# Marks 16x16: seat, post, court title, learning grade
+MARK:0	HQ
+MARK:1	Po
+MARK:2	Ti
+MARK:3	Gr
+# Opening: "historical simulation game" line, 368x48
+LOGO:GENRE	HISTORICAL SIMULATION GAME

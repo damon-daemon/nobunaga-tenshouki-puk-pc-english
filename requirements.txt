@@ -1,0 +1,6 @@
+pillow>=10
+pefile>=2023
+# development helpers only (analysis, test harness)
+numpy>=1.24
+capstone>=5
+python-xlib>=0.33

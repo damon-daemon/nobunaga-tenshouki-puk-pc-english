@@ -1,0 +1,651 @@
+@14000
+...What is it?
+
+@14001
+Gah!!...
+
+@14002
+Father...!
+
+@14003
+Wh-what are you doing!?
+
+@14004
+What is it? Asking to see me so late at night...
+
+@14005
+...? For what reason?
+
+@14006
+!.........
+
+@14007
+{020664}, whose fame in war had resounded around {02060e64}, at last departed this world. A few days later a grand funeral was held, but the seat of {020166}, his heir and the chief mourner, remained empty...
+
+@14008
+Lord {020365}! Where is Lord {020166}!
+
+@14009
+Without a chief mourner, we cannot even begin the late lord's funeral.
+
+@14010
+That is... I have not the faintest idea where he is...
+
+@14011
+...And you call yourself Lord {020166}'s guardian?
+
+@14012
+He will come! He will surely come, so please wait a little longer...
+
+@14013
+...We can wait no longer. Let Lord {020266} offer the first incense.
+
+@14014
+Now, Lord {020266}...
+
+@14015
+Hm... My brother is a real nuisance...
+
+@14016
+Just as {020266} was about to stand up... {020166} at last appeared at the funeral. But he was not in mourning dress; he looked just like the "Fool" he always was...
+
+@14017
+What is this... ...To come here looking like that...
+
+@14018
+...Do not let Lord {020166} into the hall! Stop him!
+
+@14019
+Out of my way!!!
+
+@14020
+Move! Or I will cut you down!!
+
+@14021
+{020166} strode right in and stood before the memorial tablet of {020666}. His face was filled with anger with nowhere to go, and with grief. Those around him were struck speechless...
+
+@14022
+Old man... You went too soon...
+
+@14023
+...But from now on, I must protect the {020165} clan...
+
+@14024
+Old man... Watch over me!!
+
+@14025
+Ah!
+
+@14026
+What a thing to do...
+
+@14027
+!... Lord {020166}...
+
+@14028
+Having finished his unorthodox offering, {020166} swiftly left the hall.
+
+@14029
+After this affair, some of the retainers felt even more hostile to {020166}. Worried about how things would turn out, his guardian {020364} called at the residence of {020166}...
+
+@14030
+Lord {020166}...!
+
+@14031
+Lord {020166}, today you will hear what {020366} has to say.
+
+@14032
+Listen to {020364}?
+
+@14033
+...Very well. I will listen.
+
+@14034
+For the first time in his life {020166} listened to what {020366} had to say. Bewildered as he was at the change in him, {020366} earnestly admonished {020166}: about his clothes, about his manners...
+
+@14035
+I understand! I am no longer a child.
+
+@14036
+As head of the {020165} clan, I will take your words to heart!
+
+@14037
+You will hear me out...? Th-this {020366}... Hnn, hnn...
+
+@14038
+Don't weep, old man! I have been nothing but trouble to you so far, but...
+
+@14039
+From now on, be my right arm and serve me well!
+
+@14040
+Another lecture from the old man...? ...Enough! I'm tired of your sermons.
+
+@14042
+...There is no use giving him advice any more.
+
+@14043
+A few days later...
+
+@14044
+What!? The old man has cut his belly!?...
+
+@14045
+Bring my horse! To the old man's house!!
+
+@14046
+When {020166} rushed to the residence of {020366}, {020366} had already breathed his last...
+
+@14047
+Old man... Why did you die...
+
+@14048
+Old man, the only one in this world on my side... Ngh...
+
+@14049
+Lord {020166}... Lord {020166}...
+
+@14050
+Old man! Is that you, old man!!... Why did you cut your belly!
+
+@14051
+Lord {020166}... Forgive me for going before you...
+
+@14052
+From beyond the grave, I will watch over you, Lord {020166}...
+
+@14053
+Old man... I understand!
+
+@14054
+As head of the {020165} clan, I will become a man worthy of the name!
+
+@14055
+Watch over me... old man...
+
+@14056
+First, let us crush that whelp of the {020165} clan.
+
+@14057
+It was the 5th month of {021f}... {020264} left {02020e64} at the head of some 40,000 men, to fulfil the ambition he had long cherished: "to enter Kyōto and command the realm"...
+
+@14058
+Meanwhile, at {02010e64}, where word had come that {020266} was marching west, a council of war dragged on with no end in sight...
+
+@14059
+My lord, sally forth or hold the castle? Please decide quickly!!
+
+@14060
+...I'm sleepy... ...I'm going to bed. All of you, get some sleep too.
+
+@14061
+My lord!! ...Is this the end of the {020165} clan?...
+
+@14062
+With no conclusion reached, the council ended when {020166} left the room.
+
+@14063
+That night... {020166} suddenly leapt up as if he had made some decision, and began to dance "Atsumori"...
+
+@14064
+Man's life is fifty years... Compared with the heavens, it is but a dream, an illusion...
+
+@14065
+Bring my armour! We march!!
+
+@14066
+Wh-what!? His lordship has already set out!? We must hurry!!
+
+@14067
+With only five riders, {020166} dashed out of {02010e64}. The moment he reached Atsuta Shrine, he offered a prayer.
+
+@14068
+I now march out to crush {020264}'s ambition...
+
+@14069
+Did you hear that, men! The sound of armour and weapons came from deep in the shrine!!
+
+@14070
+The god of Atsuta is on our side too!!
+
+@14071
+Yeaaah!!
+
+@14072
+Now we go to strike down {020266}! Everyone, entrust your lives to me!
+
+@14073
+Meanwhile {020266} had taken the forts of Marune and Washizu, and was receiving the local farmers in high spirits.
+
+@14074
+We brought some victory wine for the lord of the {020265} clan, we did.
+
+@14075
+Oh, is that so? Thank you, I shall gladly accept it.
+
+@14076
+This battle is as good as won... Very well, let us rest here!
+
+@14077
+A feast in camp is rather elegant, is it not... No ceremony, drink up, drink up!
+
+@14078
+Report! {020264} is resting at Dengakuhazama right now!
+
+@14079
+Is that so!! Advance, men! Our target is Dengakuhazama!!
+
+@14080
+As if to ease the fierce heat, rain had begun to fall. When the army of {020166} reached Dengakuhazama, the men of {020266} had taken off their armour to cool down and were all but naked...
+
+@14081
+We... have won...
+
+@14082
+Listen well! Aim only for {020266}'s head! Do not seek any other glory!
+
+@14083
+What is all the noise? Are the foot soldiers drunk and brawling?...
+
+@14084
+Someone stop them... Hm? Hm!? Wh-what, what is it!?
+
+@14085
+Lord {020264}, prepare yourself!!
+
+@14086
+Wh-who are you!!
+
+@14087
+Mōri Shinsuke Hidetaka, of the {020165} army! Lord {020266}, your head is mine!
+
+@14088
+Gwaa!... H-here, of all places... Am I... to die...
+
+@14089
+Mōri Shinsuke Hidetaka has taken Lord {020264}'s head!!
+
+@14090
+Well done, Shinsuke!! Everyone! Raise a victory cry!!
+
+@14091
+Eii, eii!!
+
+@14092
+Thus {020164} defeated {020266} with the surprise attack of a lifetime. From then on, the name of {020164} spread across the land in an instant. No one called {020166} "the Fool" any more...
+
+@14093
+The {020265} clan is finished... From now on, we shall join hands with the {020165} clan.
+
+@14094
+I dislike war... I wish to live an elegant life apart from the realm.
+
+@14095
+I am tired today... {020166}, sorry to trouble you, but bring me some tea.
+
+@14096
+Certainly. Please wait a moment... ...Thank you for waiting.
+
+@14097
+Glug, glug... Phew. Truly the water of life. Sorry, but another cup.
+
+@14098
+Yes, sir... ...Here you are. Please drink.
+
+@14099
+Glug... glug... I feel I can breathe again. Sorry, but another cup.
+
+@14100
+Certainly... ...Thank you for waiting. Please, take your time.
+
+@14101
+Phew, slurp... Hm! This is fine tea!
+
+@14102
+The first cup was lukewarm so that I could drink it easily.
+
+@14103
+The second was a little hotter so that I could taste the tea somewhat.
+
+@14104
+The third was hot so that I could savour it at leisure...
+
+@14105
+To be this thoughtful even in making tea... Remarkable!
+
+@14106
+You honour me with your praise. I am most fortunate.
+
+@14107
+{020164} has newly built Ōsaka Castle!
+
+@14108
+Ha ha ha, a castle peerless in three lands, worthy of me, is complete!
+
+@14109
+From this day forth, this castle shall be named "Ōsaka Castle"!
+
+@14110
+Lord {020166}, today I had this dish prepared.
+
+@14111
+What is this?
+
+@14112
+It is a dish from overseas, and is called tempura.
+
+@14113
+Oho... Let me see. Mm! This is delicious!
+
+@14114
+I am glad it pleases you.
+
+@14115
+Bring more, and keep it coming!
+
+@14116
+...Lord {020166}, if you eat too much of it...
+
+@14117
+Silence! I've never had such delicious food.
+
+@14118
+That night... a sudden violent stomach pain struck {020166}!
+
+@14119
+S-someone! Is anyone there!
+
+@14120
+What is the matter!
+
+@14121
+M-my stomach hurts!
+
+@14122
+That is just what I warned you about!
+
+@14123
+Because you stuffed yourself with unfamiliar food...
+
+@14124
+...Uuugh... I am done for...
+
+@14125
+...{020164}, who had been so careful in all things, thus came to a sudden end...
+
+@14126
+Lord {020166}! Hold on...
+
+@14127
+It is no use for me... I thank you for all your help.
+
+@14128
+What are you saying now?
+
+@14129
+...There is just one regret I have...
+
+@14130
+?...
+
+@14131
+I wanted you to lend me your strength in the next world too...
+
+@14132
+But your family and mine follow different sects, so we go to different places...
+
+@14133
+I see... Then from today, I shall follow the same sect as Lord {020166}.
+
+@14134
+That way I can serve Lord {020166} for all eternity...
+
+@14135
+I am relieved to hear that...
+
+@14136
+But after the death of {020166}, {020266} soon went back to his old sect...
+
+@14137
+In the {020165} clan too, a struggle over the headship had arisen. {020166}, the head of the clan, disliked his heir {020266} and wished his second son Shioichimaru to succeed him. But {020166} himself did not see that this wish would lead to bloodshed...
+
+@14139
+I hear from your attendants that your health has been poor lately.
+
+@14140
+How about resting at a retreat for a while?
+
+@14141
+To receive such kind words from Father...
+
+@14142
+...{020266}. Is that sarcasm?
+
+@14143
+No... not at all... Then I shall take you at your word...
+
+@14144
+...What an unlovable fellow...
+
+@14145
+...But now the obstacle is gone. Is {020366} there!
+
+@14146
+You called for me?
+
+@14147
+As planned, I have sent {020266} to the retreat. Sweep away {020266}'s faction.
+
+@14148
+Understood. Leave it to me.
+
+@14149
+A few days later Saitō Harima-no-kami and Osai Yamato-no-kami, who were thought to side with {020266}, were killed on their way to the castle. It was clearly the work of the faction of Shioichimaru...
+
+@14150
+Lords Saitō and Osai have been cut down, they say... Surely we are next?...
+
+@14151
+Lord Tsukumi... It cannot be helped now.
+
+@14152
+That night...
+
+@14153
+...My lord, forgive me!
+
+@14154
+Forgive us, my lord. There is no other way!
+
+@14155
+Someone, anyone! An assassin!!
+
+@14156
+The attendants of {020166} noticed and cut the two men down, but Shioichimaru and his mother had died at once, and {020166} was mortally wounded. At the news {020266} rushed back from his retreat.
+
+@14157
+{020266}... Is that you, {020266}...?
+
+@14158
+Father... Why did this happen...
+
+@14159
+I... seem to have been wrong. ...I leave the headship to you...
+
+@14160
+...I understand. I shall raise the name of {020165} high.
+
+@14161
+Mm... ...{020266}... F-forgive your father...
+
+@14162
+Thus {020266} became the 21st head of the {020165} clan. {020364}, leader of Shioichimaru's faction, is said to have been beheaded where he fled.
+
+@14163
+New Year of {021f}... {020364}, a local lord who had once followed the {020165} clan and now served the {020465} clan, suddenly visited {02020e64}...
+
+@14164
+I have come to give you New Year's greetings. I trust Lord {020266} is in good health...
+
+@14165
+...Skip the greetings. State your business.
+
+@14166
+I have come because I wish to serve under the renowned Lord {020266}.
+
+@14167
+Granted... But move to {02020e64} at once.
+
+@14168
+I am most grateful. In that regard, I have a request.
+
+@14169
+Speak.
+
+@14170
+I must call my wife and children here. Please grant me a short leave.
+
+@14171
+Very well. Come straight back, mind you.
+
+@14172
+But {020366} did not return. When a messenger was sent, the reply was: "I cannot submit to the {020265} clan."
+
+@14173
+Enraged, {020266} invaded the lands of the {020365} and carried out the "Slaughter" that is famous in history.
+
+@14174
+He further ordered his retainers to invade the {020465} domain. In a panic, {020464} sued for peace. However...
+
+@14175
+No peace whatsoever! I will trample the {020465} castles underfoot!
+
+@14176
+{020266} replied by demanding the complete surrender of the {020465} clan. {020466} asked for milder terms, but every plea was refused...
+
+@14177
+...That whelp of the {020265} clan...
+
+@14178
+At a loss, {020466} asked {020166}, the father of {020266}, to intercede, and somehow made peace. A few days later he called on {020166} at his place of retirement to give his thanks.
+
+@14179
+Thank you for your trouble this time. I, {020466}, am deeply grateful.
+
+@14180
+Welcome. Come in, come in.
+
+@14181
+The talks went smoothly, and it was time for {020466} to leave. It was when {020166} and {020466} had walked side by side as far as the entrance!
+
+@14182
+I hear you meant to kill me in a night attack, did you not...!
+
+@14183
+Everyone! Hurry back to {020465} territory!!
+
+@14184
+{020466} took {020166} hostage and fled toward {020465} territory.
+
+@14185
+At that time, {020266} was out hawking...
+
+@14186
+What!? {020466} has my father!?... Everyone! After them!
+
+@14187
+Good, a little further and we are in {020465} territory... Hm? What is that...?
+
+@14188
+Is that {020266} there! Fire, and never mind me!
+
+@14189
+What are you doing! Hesitate, and you will leave a source of trouble for later!
+
+@14190
+Silence, will you be silent!
+
+@14191
+Father... ...Forgive me... Musketeers, forward!!
+
+@14192
+Fire!!!
+
+@14193
+...Ugh... This is the end... Farewell!!
+
+@14194
+Faaather!!
+
+@14195
+{020466} stabbed {020166} and then took his own life. It is said that {020266} had the hacked body of {020466} tied together with wisteria vines and hung on a cross...
+
+@14196
+Since losing his adopted heir in battle, {020166}, head of the {020165} clan, had indulged in scholarship and the arts, and gradually lost the trust of his retainers.
+
+@14197
+Meanwhile, the conflict between the chief elder {020264} and {020166}'s favourite {020364} grew fiercer by the day. Then one day...
+
+@14198
+My lord, open your eyes.
+
+@14199
+If you favour {020365} like this, the {020165} clan will surely fall!
+
+@14200
+Ugh, be quiet! I enjoy my life as it is, more than anything!
+
+@14201
+I don't even want to see your face! Begone!
+
+@14202
+...Is this the end of the {020165} clan?
+
+@14203
+From then on, rumours that {020266} was plotting a rebellion went round the {020165} clan. But {020166} would not listen to them. And {020266} made no move at all, and for a while nothing happened...
+
+@14204
+My lord, will you leave Lord {020265} as he is?
+
+@14205
+...What do you mean?
+
+@14206
+There are rumours that Lord {020265} is plotting a rebellion.
+
+@14207
+Leave it, leave it. I have no time for that.
+
+@14208
+...Is that all? Then, I have a renga gathering to attend.
+
+@14209
+A few days later...
+
+@14210
+My lord, terrible news! The army of Lord {020265} is attacking us!
+
+@14211
+...I see.
+
+@14212
+Anyway, let us flee.
+
+@14213
+But {020266}'s army closed in even on the place they fled to.
+
+@14214
+So this is the end.
+
+@14215
+My lord, I will hold them here. Quickly, go inside!
+
+@14216
+Mm.
+
+@14217
+...Thus the great house of {020165} was destroyed by the rebellion of {020264}.
+
+@14218
+The rebellion of {020266} was, in a sense, an open secret. Why, then, could {020166} not prevent it...?
+

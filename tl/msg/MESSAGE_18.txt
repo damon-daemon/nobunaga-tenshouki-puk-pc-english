@@ -1,0 +1,378 @@
+@18000
+Kaneishi Castle
+
+@18001
+The key strongpoint of Tsushima, with the harbour to the south and mountains on the other three sides. A provincial temple once stood here. The Sō enlarged it and lived here until the Meiji Restoration.
+
+@18002
+Nanao Castle
+
+@18003
+Home castle of the Hatakeyama of Noto. It was a typical mountain castle of the age and thought impregnable. But when Uesugi Kenshin attacked, strife among the retainers tore it apart from within, and it fell.
+
+@18004
+Shizuki Castle
+
+@18005
+Also called Hagi Castle. Mōri Terumoto built it in 1604, after he was defeated at Sekigahara and his lands cut down to Suō and Nagato. The Mōri of Chōshū lived here until the end of the shogunate.
+
+@18006
+Masuda Castle
+
+@18007
+Home castle of the Masuda of Iwami, also called Nanao Castle after the hill it stood on. It was abandoned when Motonaga, the 20th head, followed his lords, the Mōri, to Nagato.
+
+@18008
+Jinzai Castle
+
+@18009
+A castle in western Izumo, home of the Jinzai. It was one of the "Ten Flags of Izumo", the branch castles guarding the Amago seat of Gassan-Toda. It fell to Mōri Motonari and seems to have been abandoned.
+
+@18010
+Shiraga Castle
+
+@18011
+A castle in northern Izumo, home of the Matsuda, retainers of the Amago. As a key point for sending food to Gassan-Toda, it was the first target of the Mōri army. It was attacked, taken and torn down.
+
+@18012
+Oyama Castle
+
+@18012.1
+Kanazawa Castle
+
+@18012.2
+Oyama Gobō
+
+@18013
+Sakuma Morimasa, a retainer of the Oda, took over after the fall of the Kaga Ikkō uprising. He rebuilt and renamed Oyama Gobō, tearing down all its halls and pagodas to wipe out every trace of the sect.
+
+@18013.1
+Maeda Toshiie came here after the battle of Shizugatake, and repaired and renamed Oyama Castle. From then on the Maeda held a million koku, and lived here as the great lords of Hokuriku until the Meiji Restoration.
+
+@18013.2
+Also called Kanazawa Midō. The main stronghold of the Kaga Ikkō uprising, and a centre of war, politics and trade. In 1580 it was attacked, taken and occupied by the army of Shibata Katsuie.
+
+@18014
+Minato Castle
+
+@18015
+Home castle of the Minato Andō of Dewa. After their fall the Hiyama Andō moved in and took the name Akita. The Satake came next, but they built Kubota Castle, and this one was abandoned.
+
+@18016
+Hiyama Castle
+
+@18017
+Home castle of the Hiyama Andō of Dewa. When Akita (Andō) Sanesue was moved after Sekigahara, it passed to the Satake. In 1604 it was abandoned by order of the shogunate.
+
+@18018
+Tokuyama Hall
+
+@18019
+Home of the Kakizaki of Ezo, a mountain castle built on a plateau. In the time of Yoshihiro, the 5th head, Fukuyama Hall (Matsumae Castle) was built and became their seat, and this one was abandoned.
+
+@18020
+Hirado Castle
+
+@18021
+A castle in Hizen, built on a peninsula jutting out from the harbour. In 1702 Matsura Shigenobu, the 4th lord, was allowed to build it as a special exception to the one-castle rule. It was finished 4 years later.
+
+@18022
+Kokura Castle
+
+@18022.1
+Moji Castle
+
+@18023
+A castle near the Kanmon Strait. It was a vital point, and was fought over in the Sengoku period. In the Edo period the Ogasawara became its lords, to keep watch over the daimyo of Kyūshū.
+
+@18023.1
+Said to have been built at the end of the Heian period. In the Sengoku period the Mōri and the Ōtomo fought fiercely over it. It was abandoned in 1617.
+
+@18024
+Sanbonmatsu Castle
+
+@18025
+Also called Tsuwano Castle, home of the Yoshimi of Iwami. After they left with their lords, the Mōri, the Sakazaki held it, and then the Kamei, who lived here until the Meiji Restoration.
+
+@18026
+Yamabuki Castle
+
+@18027
+Built in the Kamakura period against the Mongols. It was vital to the defence of the Iwami silver mine, and was fought over in the Sengoku period. In the Edo period a magistrate's office replaced it.
+
+@18028
+Gassan-Toda Castle
+
+@18029
+Home castle of the Amago of Izumo. It was thought impregnable, and even drove off the great army of the Ōuchi. After the Amago fell, the Kikkawa, retainers of the Mōri, held it. It was abandoned after Sekigahara.
+
+@18030
+Kitanoshō Castle
+
+@18031
+A castle in Echizen, built by Shibata Katsuie, who came here after the fall of the Asakura. It is said to have rivalled Azuchi in size. It burned after Shizugatake. Yūki Hideyasu rebuilt it after Sekigahara.
+
+@18032
+Daishōji Castle
+
+@18033
+A castle in Kaga. The "Taiheiki" shows that it already existed in the age of the two Courts. It was abandoned under the one-castle rule, but the Daishōji domain was later founded here by a branch of the Maeda.
+
+@18034
+Sawata Castle
+
+@18035
+Also called Danpū Castle, home of the head Honma family, powerful local lords of Sado. Hino Suketomo, exiled in the Shōchū Incident, is said to have been imprisoned here.
+
+@18036
+Ōra Castle
+
+@18037
+A mountain castle in Shōnai, Dewa, home of the Daihōji. After their fall it was held by the Uesugi and then the Mogami. It was abandoned under the one-castle rule.
+
+@18038
+Sakenobe Castle
+
+@18039
+A castle in Dewa, built by Sakenobe Sadatsuna, a retainer of the Onodera. The Sakenobe later served the Mogami. When the Mogami lost their domain over a family feud, the castle was torn down.
+
+@18040
+Ōura Castle
+
+@18040.1
+Ishikawa Castle
+
+@18041
+A castle in Mutsu, built by the Ōura, lords of Tsugaru under the Nanbu. Tamenobu, who broke away from them, used it as his base to unite Tsugaru. It was abandoned under the one-castle rule.
+
+@18041.1
+A castle in Mutsu, also called Daibutsugahana Castle. The Nanbu built it to rule Tsugaru after they had conquered it. It later fell to Tsugaru Tamenobu and became a branch castle of the Tsugaru.
+
+@18042
+Najima Castle
+
+@18042.1
+Tachibanayama Castle
+
+@18043
+A castle at the mouth of the Tatara River in Chikuzen. Kobayakawa Takakage, lord of Tachibanayama, built it in 1587 and moved in. Kuroda Nagamasa held it later, but found it too small and gave it up.
+
+@18043.1
+A mountain castle near Hakata in Chikuzen, built by the Ōtomo in the age of the two Courts. The Ōtomo and the Mōri fought over it in the Sengoku period. It was abandoned after Hideyoshi's Kyūshū campaign.
+
+@18044
+Katsuyama Castle
+
+@18045
+A castle of the Ōuchi in Shimonoseki, Nagato. Ōuchi Yoshinaga held out here when the Mōri invaded, but it fell. After the end of the Ōuchi it became a Mōri base for defence against Kyūshū.
+
+@18046
+Odaka Castle
+
+@18047
+Home castle of Yukimatsu Masamori, a local lord of Hōki. It stood on a key route with Mt. Daisen behind it. The Amago took it in 1524, but later the Mōri seized it and Masamori was its lord once more.
+
+@18048
+Yabase Castle
+
+@18049
+A castle in Hōki. It belonged to Yukimatsu Masamori, but passed to the Amago in 1524. When the Amago declined, the Mōri took it, and Sugihara Morishige became its lord.
+
+@18050
+Masuyama Castle
+
+@18051
+Castle of the Jinbō, Deputy Constables of Etchū, built on a stronghold above sheer cliffs. Uesugi Kenshin invaded time and again. It later came under the Oda, and was abandoned in 1615.
+
+@18052
+Murakami Castle
+
+@18052.1
+Honjō Castle
+
+@18053
+After the Honjō left Echigo, Murakami Yoshiakira came here and greatly rebuilt and renamed Honjō Castle. Its lords changed several times, but the castle stood until the Meiji Restoration.
+
+@18053.1
+A castle in Echigo, built by Honjō Yukinaga in the Kamakura period. The Honjō, one of the Agakita clans, lived here until they moved to Aizu with Uesugi Kagekatsu at the end of the Sengoku period.
+
+@18054
+Yamagata Castle
+
+@18055
+A castle in Yamagata, Dewa, built by Shiba Kaneyori in the age of the two Courts. His descendants lived here under the name Mogami. When they lost their domain, hereditary vassals of the Tokugawa moved in.
+
+@18056
+Yokote Castle
+
+@18057
+A castle in Yokote, Dewa, built by Onodera Kagemichi in 1554. When the Onodera lost their domain after Sekigahara, it became a branch castle of the Satake of Akita.
+
+@18058
+Kakunodate Castle
+
+@18059
+A castle in Kakunodate, Dewa, home of the Tozawa. Tozawa Masamori was moved as a reward for siding with the Eastern Army at Sekigahara, and it became a branch castle of the Satake of Akita.
+
+@18060
+Namioka Castle
+
+@18061
+A flatland castle in Tsugaru, Mutsu. It was built in the Muromachi period and was home to the Kitabatake from then on. The Ōura attacked in 1578. The castle surrendered, and the Kitabatake were destroyed.
+
+@18062
+Seifukuji Castle
+
+@18063
+A castle in eastern Hizen, home of the Egami. The Shōni used it as a base to try to win back their power. When the Ryūzōji destroyed the Shōni, the castle came under the Ryūzōji.
+
+@18064
+Iwaya Castle
+
+@18065
+A mountain castle near Dazaifu in Chikuzen, built by Takahashi Akitane. The Ōtomo took it in 1568. It fell to a Shimazu attack in 1586, and Takahashi Shōun and all his men died fighting.
+
+@18066
+Nakatsu Castle
+
+@18066.1
+Kiidani Castle
+
+@18067
+A castle on the coast of eastern Buzen. Kuroda Yoshitaka made it his seat after Hideyoshi's Kyūshū campaign. He acted almost on his own in the war of Sekigahara, but was confirmed in his holdings.
+
+@18067.1
+Home castle of the Kii of Buzen. It was a mighty stronghold ringed by sheer cliffs. Even when Kuroda Kanbei attacked it on Hideyoshi's orders, it did not fall.
+
+@18068
+Kōnomine Castle
+
+@18068.1
+Yamaguchi Castle
+
+@18069
+A castle in Suō. Ōuchi Yoshinaga built it as the last redoubt of the Ōuchi mansion against a Mōri invasion. After the Ōuchi fell, Mōri wardens held it. It was abandoned in the Edo period.
+
+@18069.1
+A castle in Suō. It was built near the end of the shogunate, when the Chōshū domain moved its offices here from Hagi. Until the Meiji Restoration it was a key base for those who sought to topple the shogunate.
+
+@18070
+Setoyama Castle
+
+@18071
+A castle in Izumo, also called Akana Castle, and one of the "Ten Flags of Izumo". Its lords, the Akana, were retainers of the Amago but later came under the Mōri. It was abandoned after Sekigahara.
+
+@18072
+Ueshi Castle
+
+@18073
+Home castle of the Nanjō, local lords of Hōki, and one of the strongest there. They served the Mōri, then the Oda. Nanjō Mototada joined the Western Army at Sekigahara and lost his domain, and it was abandoned.
+
+@18074
+Tottori Castle
+
+@18075
+Home castle of the Yamana, Constables of Inaba. It later came under the Mōri. In 1581 it fell to Hashiba Hideyoshi, after a siege so cruel that it is known as the "Starving of Tottori".
+
+@18076
+Fuchū Castle
+
+@18077
+A castle in Echizen, built by Maeda Toshiie in 1575 after the fall of the Asakura. The Kimura, Aoki and Horio were later its lords, and the Honda ruled here from 1601.
+
+@18078
+Ōno Castle
+
+@18078.1
+Ichijōdani Castle
+
+@18079
+A castle in eastern Echizen. Its lord was Hideo, son of Oda Nobukatsu. He served Hideyoshi and was made lord of Ōno, but joined the Western Army at Sekigahara and lost his lands.
+
+@18079.1
+Home castle of the Asakura, south-east of Fukui in Echizen, in a valley open only to the north. So many men of culture lived in the town that it was called a "little Kyōto". It was abandoned when the Asakura fell.
+
+@18080
+Toyama Castle
+
+@18081
+A castle on the Jinzū River in Etchū, home of the Jinbō. With rivers all around it seemed to float on the water, so it was also called the "Floating Castle". It was later the seat of the Maeda of Toyama.
+
+@18082
+Zaōdō Castle
+
+@18082.1
+Yoita Castle
+
+@18083
+A castle in central Echigo, named after the shrine of Zaō Gongen here. Nagao Tamekage built it, and the Nagao and Uesugi ruled it. When the Uesugi were moved, the Hori came in.
+
+@18083.1
+A mountain castle in Echigo, home of Naoe Kanetsugu, a retainer of the Uesugi. Before Sekigahara his lord Kagekatsu was moved to Aizu. Kanetsugu went with him, and the castle was abandoned.
+
+@18084
+Saga Castle
+
+@18084.1
+Mizugae Castle
+
+@18085
+A castle in eastern Hizen, built by Nabeshima Naoshige from 1602. It had a five-storey keep. There were stone walls to the north and west of the main bailey, and moats and earthworks on the other sides.
+
+@18085.1
+A castle in Hizen, home of Ryūzōji Iekane, a vassal of the Shōni. Retainers of the Shōni took it from the Ryūzōji for a time, but Iekane won it back. From here the Ryūzōji rose to power.
+
+@18086
+Tonda-Wakayama Castle
+
+@18086.1
+Migitadake Castle
+
+@18087
+A mountain castle near Tokuyama in Suō. Sue Hiromori, a retainer of the Ōuchi, built it in the middle Muromachi period to guard his lord's seat. It fell when the Mōri invaded, and was torn down.
+
+@18087.1
+A mountain castle near Hōfu in Suō, said to date from the Kamakura period. It was home to the Migita, retainers of the Ōuchi. It surrendered when the Mōri invaded in 1557, and was Mōri land from then on.
+
+@18088
+Ogurayama Castle
+
+@18088.1
+Hinoyama Castle
+
+@18089
+Home of the Kikkawa, local lords of Aki. It was a key point on the border with Iwami. Its lord Okitsune adopted Motoharu, second son of Mōri Motonari, and so had his house taken from him.
+
+@18089.1
+A castle in Aki. Motoharu, Mōri Motonari's second son, was adopted by Kikkawa Okitsune and moved here from Ogurayama in 1550. He later had Okitsune murdered, and the Kikkawa came under the Mōri.
+
+@18090
+Takada Castle
+
+@18091
+A castle in Mimasaka, home of the Miura, powerful local lords. Its masters changed at a dizzying pace in the Sengoku period, as the Amago, Mimura, Ukita and Mōri fought over it.
+
+@18092
+Miyazu Castle
+
+@18093
+A castle in Tango, built by Hosokawa Fujitaka in 1580. His son Tadaoki lived here later. At the time of Sekigahara it was burned on Fujitaka's own orders, and abandoned.
+
+@18094
+Uozu Castle
+
+@18095
+A flatland castle in Uozu, Etchū, said to date from the age of the two Courts. Rivers lay to the south and east, Toyama Bay to the north and marshes to the west. The Uesugi, Jinbō and Oda held it in turn.
+
+@18096
+Biwajima Castle
+
+@18097
+A castle in Echigo, home of the Usami, retainers of the Uesugi. It was built on a natural bank formed in the bend of a river. It was abandoned in 1598.
+
+@18098
+Shibata Castle
+
+@18099
+A castle in Echigo, home of the Shibata, powerful local lords. Their head Shigeie turned against Uesugi Kagekatsu in 1581, and the castle fell. In 1598 it became the seat of the Mizoguchi of Shibata.
+

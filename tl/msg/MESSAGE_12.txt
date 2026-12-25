@@ -1,0 +1,273 @@
+@12000
+~
+
+@12000.1
+~
+
+@12001
+~
+
+@12001.1
+~
+
+@12001.2
+~
+
+@12002
+~
+
+@12002.1
+~
+
+@12002.2
+~
+
+@12002.3
+~
+
+@12002.4
+~
+
+@12003
+~
+
+@12003.1
+~
+
+@12003.2
+~
+
+@12004
+Accept the offer of {020164} to volunteer?
+
+@12005
+{C6}, let me carry out this task.
+
+@12005.1
+Forgive my boldness, but please give this task to me.
+
+@12005.2
+Please wait. By all means let me have this task.
+
+@12005.3
+No one but me is suited to this task.
+
+@12005.4
+I wish to be of use to you. Please send me.
+
+@12005.5
+Please leave this to me.
+
+@12005.6
+Give this task to me. I shall not fail your expectations.
+
+@12006
+...That task... to me...
+
+@12006.1
+...Please leave it to me...
+
+@12007
+I shall do my utmost to meet your expectations, {C6}.
+
+@12007.1
+I am most grateful. I shall set to work at once.
+
+@12007.2
+{C151}, just what I expected of {C6}. Leave it to me.
+
+@12007.3
+This is not something that can be left to anyone else.
+
+@12007.4
+I shall show you my skill. Watch closely.
+
+@12007.5
+I am glad to be of use to you, {C6}.
+
+@12007.6
+Just what I expected of {C6}. This is truly "the right man in the right place".
+
+@12008
+I am most grateful...
+
+@12008.1
+Then, at once...
+
+@12009
+I am sorry for overstepping my place. I shall take care from now on.
+
+@12009.1
+Next time, please be sure to give the order to me.
+
+@12009.2
+I shall strive so that next time {C6} will recognise my worth.
+
+@12009.3
+I only thought to be of some small use to {C6}...
+
+@12009.4
+So I still lack discipline. I must apply myself to my studies...
+
+@12010
+Next time, by all means...
+
+@12010.1
+Then, on another occasion...
+
+@12011
+So you are saying that I cannot be trusted...
+
+@12011.1
+It seems {C6} is never content without doing everything in person.
+
+@12011.2
+So you are saying that the burden is too heavy for me...
+
+@12011.3
+{C6}, living as you do now will make you ill.
+
+@12011.4
+...Is that so? I do not quite understand what you are thinking, {C6}...
+
+@12012
+Oh dear...
+
+@12012.1
+How bitter...
+
+@12012.2
+What a pity...
+
+@12013
+No more officers can be added.
+
+@12014
+Please choose the castle where the new officer will appear.
+
+@12015
+Please enter the {021a}.
+
+@12016
+Please choose the face to swap with.
+
+@12017
+Choose a type, eyes and a mouth, then choose a face.
+
+@12018
+Please choose the officer to edit.
+
+@12019
+Please choose the face to edit.
+
+@12020
+Please choose the castle to rename.
+
+@12021
+Please choose the crest to swap with.
+
+@12022
+Please choose the daimyo whose crest will be changed.
+
+@12023
+Please choose where to add it.
+
+@12024
+Please choose the castle type.
+
+@12025
+That data cannot be changed.
+
+@12026
+That crest is already in use.
+
+@12027
+Faces cannot be edited in Woman Officer Mode.
+
+@12028
+Gender cannot be edited in Woman Officer Mode.
+
+@12029
+Lifespans cannot be edited in Virtual Mode.
+
+@12030
+The Edit command is disabled.
+
+@12031
+The {021a} can have at most three characters.
+
+@12032
+Sets whether the "Edit" command can be used.\n[On] - The "Edit" command can be used.\n[None] - The "Edit" command cannot be used.\nChanges already made stay even when this is [None].
+
+@12033
+Changes how much information windows show.\n[Normal] - Everything is shown, as in the original Tenshōki.\n[Less] - Less than [Normal] is shown.\n[Least] - The least is shown.
+
+@12034
+Sets whether your officers volunteer to carry out commands.\n[On] - They volunteer.\n[None] - They do not volunteer, as in the original Tenshōki.
+
+@12035
+Sets whether a princess asks to become an officer when she appears.\n[Always] - She always asks.\n[Classic] - She may ask, depending on the situation, as in the original Tenshōki.\n[None] - She never asks.
+
+@12036
+Sets whether you watch the wars your clan takes part in.\n[Show] - Also always watch wars of the 2nd to 8th Corps.\n[Classic] - Always watch wars of the 1st Corps; choose [Show/Skip] each time for the 2nd to 8th Corps, as in the original Tenshōki.\n[Ask] - Choose [Show/Skip] each time for the 1st Corps too.
+
+@12037
+Changes how often computer daimyo attack other clans.\n[Warlike] - They attack more, as in the original Tenshōki.\n[Wise] - They attack less.
+
+@12038
+Changes how often computer daimyo use Intrigue commands on other clans.\n[Often] - They use Intrigue more.\n[Less] - They use Intrigue less, as in the original Tenshōki.
+
+@12039
+Changes how often officers die.\n[Often] - Officers die more easily. They may also fall in battle.\n[Less] - Officers die less easily, as in the original Tenshōki.
+
+@12040
+Changes how years are shown on the Strategy Screen.\n[Era] - Era name (e.g. Tenshō 10).\n[Western] - Western year (e.g. 1582), as in the original Tenshōki.
+
+@12041
+Changes where windows appear.\n[Mouse] - Always at the mouse cursor.\n[Last] - Where the window was the last time, as in the original Tenshōki.
+
+@12042
+Changes how the overview map works.\n[Linked] - Dragging the frame on the overview map scrolls the main map at the same time.\n[Free] - Turns this off, as in the original Tenshōki.
+
+@12043
+Opens the special functions:\n[Hear Sounds] - Plays the sound effects.\n[Restore All Faces] - Undoes all changes made with [Edit Face].\n[Arrival of Guns], [Arrival of Christianity] - Triggers the historical event.\n[Honnōji Incident] - Turns the historical event on or off.\n[Virtual Mode] - Gives every officer a personality different from history.\n[Woman Officer Mode] - Treats every officer as a woman officer.
+
+@12044
+You can listen to every sound effect used in the game.\nChoose the kind of sound in the first menu, then the sound you want to hear in the next.
+
+@12045
+Undoes all changes made with [Edit Face].\nAll faces edited in the dot editor will be lost.\nRestore the faces of all officers?
+
+@12046
+Triggers the historical event "Arrival of Guns".\nGuns and cannon can then be traded.\nLet guns arrive at once?
+
+@12047
+Guns have already arrived.
+
+@12048
+Triggers the historical event "Arrival of Christianity".\nTrade with the Europeans becomes possible. If "Arrival of Guns" has taken place, ironclads can be traded too.\nLet Christianity arrive at once?
+
+@12049
+Christianity has already arrived.
+
+@12050
+The historical event "Honnōji Incident" can be kept from happening even when its conditions are met.\nForbid the "Honnōji Incident"?
+
+@12051
+At present, the historical event "Honnōji Incident" will not happen even when its conditions are met.\nIf you change this back, it will happen as soon as they are.\nAllow the "Honnōji Incident"?
+
+@12052
+The "Honnōji Incident" has already happened.
+
+@12053
+Virtual Mode gives every officer a personality different from history.\nThe strategies and goals of daimyo and Corps Commanders will change.\nTurn on Virtual Mode?
+
+@12054
+Virtual Mode is on.\nReturn the officers' personalities to those of history?
+
+@12055
+Woman Officer Mode treats every officer as a woman officer.\nTheir faces and way of speaking will change to match.\nTurn on Woman Officer Mode?
+
+@12056
+Woman Officer Mode is on.\nReturn the male officers to normal?
+

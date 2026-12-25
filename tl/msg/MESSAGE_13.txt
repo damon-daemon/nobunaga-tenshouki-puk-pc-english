@@ -1,0 +1,777 @@
+@13000
+Lord {020164}, {021a} has come to see you.\nWill you meet?
+
+@13001
+Lord {020164}, please permit me to preach Christianity in your land!
+
+@13001.1
+I have come from far, far away to spread the teachings of Deus.
+
+@13001.2
+I wish to give light to the people of this land... Please let me preach.
+
+@13002
+I wish to spread the teachings of Deus to many more people.
+
+@13002.1
+To spread Christianity among the people of this land is my mission...
+
+@13002.2
+I hope that I can be of some small help to Lord {020166}...
+
+@13003
+Permit the preaching?
+
+@13004
+The people seem to take an interest in Christianity.
+
+@13005
+Christianity has spread further among the people.
+
+@13006
+Lord {020164}, I thank you very much.
+
+@13007
+This is a thing I obtained in Sakai. Please accept it.
+
+@13008
+You received {021b} from the missionary.
+
+@13009
+May God bless the people of this land too... Amen...
+
+@13010
+{021b} is rising in every castle.
+
+@13011
+The people would not listen to the missionary's words.
+
+@13012
+This hardship is a trial that God has given me... I will never be broken.
+
+@13012.1
+I will not give up! I came here to save as many people as I can...
+
+@13013
+The missionary {021a} seems to be visiting the {020165} clan.
+
+@13014
+{020264} seems to be plotting a rebellion. Do not let down your guard.
+
+@13014.1
+They say {020264} of the {020365} clan is plotting a rebellion.
+
+@13015
+It seems {020264} has secret dealings with the {020365} clan.
+
+@13015.1
+It seems {020264} hopes to enter the service of the {020365} clan.
+
+@13016
+It seems {020264} is thinking of bringing down your house.
+
+@13017
+It seems {020264} does not think of you as a lord.
+
+@13017.1
+{020264} does not treat a lord as a lord. Do not trust such a person.
+
+@13018
+It seems {020264} and you do not get along well.
+
+@13018.1
+They say {020264} and {020364} do not get along.
+
+@13019
+{020264} seems to be hot-blooded. Keep a tight rein.
+
+@13019.1
+They say {020264} of the {020365} clan is quick to lose their temper.
+
+@13020
+They say the padres give a present when their preaching succeeds.
+
+@13020.1
+The chance to become Shogun comes only once. Think it over very carefully.
+
+@13020.2
+Three heads are better than one. Work together and the work goes faster.
+
+@13020.3
+They say an officer given a title or a treasure may give up plotting rebellion.
+
+@13020.4
+A Regent's power is immense, for he may choose court titles freely.
+
+@13020.5
+Do not treat the eagerness of your officers lightly.
+
+@13020.6
+Think very carefully before you use Intrigue against an ally.
+
+@13020.7
+It is wise to pay your respects to your allies from time to time.
+
+@13020.8
+When you have no gold or rice, devote yourself to training abilities.
+
+@13020.9
+One versed in both horses and guns may learn the Mounted Gunner skill.
+
+@13020.10
+Do not entrust a large corps to an officer with little sense of duty.
+
+@13020.11
+Tea masters are strong at tea, swordsmen in tournaments, monks in debates.
+
+@13020.12
+If teacher and pupil do not get along, Education has little effect.
+
+@13021
+For tea, nothing beats Uji tea... Will you have a cup too?
+
+@13021.1
+I am worn out from walking. Pardon me, but may I rest here a while?
+
+@13021.2
+Tea utensils should be washed often, so that no dirt clings to them...
+
+@13022
+We travel the provinces to train ourselves, so there is nothing we do not know.
+
+@13022.1
+If I may, I would like to cross swords with you... What do you say?
+
+@13022.2
+One who practises the sword in times of peace is a true warrior.
+
+@13023
+We who serve the Buddha see through all things. It is useless to hide anything.
+
+@13023.1
+Clear the mind of all thought, and even fire is cool...
+
+@13023.2
+The bells of the Gion temple echo the impermanence of all things...
+
+@13024
+Keep in mind what we tell you. It may be of use one day.
+
+@13025
+The harsh rule of {020266}, head of the {020265} clan, had driven the people to the limit. {020166} and the others of the {020265} clan could only look on bitterly. Then one day...
+
+@13026
+{020166}, I am off to visit the {020365} clan.
+
+@13027
+From now on, we must deepen our friendship with the {020365} clan.
+
+@13028
+If I go in person, Lord {020365} will not turn me away.
+
+@13029
+Understood. Leave the home to me.
+
+@13030
+Thus {020266} set out for the {020365} clan...
+
+@13031
+Lord {020166}!
+
+@13032
+The chance has come! It is to save the people! Please decide!
+
+@13033
+Brother!
+
+@13034
+......... I have no choice, but...
+
+@13035
+Let us ask Father to stay on with the {020365} clan...
+
+@13036
+A few days later, {020266} set out for home in high spirits, but was stopped on the way by a troop of foot soldiers.
+
+@13037
+What is the meaning of this!? It is I, {020266}! Let me through, I say!
+
+@13038
+Forgive me, Father. There is no other way to protect the {020265} clan...
+
+@13039
+Damn you, {020166}... Repaying kindness with spite...
+
+@13040
+I will return without fail! I will show you!!
+
+@13041
+...Thus {020166} succeeded to the headship of the {020265} clan.
+
+@13042
+I have called you here today to hear everyone's opinion.
+
+@13043
+Lord Yoshimoto of the {020365} is dead, and they say his heir {020366} is a fool.
+
+@13044
+So before other lands start to invade, I mean to forestall them and raise an army.
+
+@13045
+I agree with my lord's opinion.
+
+@13046
+I agree as well.
+
+@13047
+Hm... Are there any other opinions?
+
+@13048
+I am against it! Attacking an ally goes against good faith!
+
+@13049
+To survive in this age of war, even good faith must be cast aside.
+
+@13050
+Your thinking is far too naive!
+
+@13051
+In the end only {020266} opposed the invasion of the {020365} clan. For his wife was a daughter of Imagawa Yoshimoto, and he was brother-in-law to {020366}, the head of that clan.
+
+@13052
+Days later, {020266} left his residence saying he would "watch the lantern festival," and headed for the residence of his guardian, {020464}.
+
+@13053
+Father has gone mad... In that case, there is no choice but to banish Father.
+
+@13054
+Please wait, Lord {020266}!
+
+@13055
+Do not stop me, {020466}. Father too once banished my grandfather.
+
+@13056
+What is wrong with my banishing Father!? I beg you, lend me your strength.
+
+@13057
+...I understand Lord {020266}'s resolve... I will cooperate...
+
+@13058
+Oh, is that so! You will do it!
+
+@13059
+Thus {020266} and {020466} began to plot {020166}'s banishment. ...But then...
+
+@13060
+...My lord, there is something I must tell you.
+
+@13061
+...Lord {020266} and my elder brother seem to be plotting a rebellion against you.
+
+@13062
+What!? ...Do you have proof?
+
+@13063
+...I obtained this letter...
+
+@13064
+It was a letter in {020266}'s own hand recording the plan to banish {020166}. It also recorded that {020466} had agreed to the plan.
+
+@13065
+Even if he is my own brother, I cannot forgive rebellion...
+
+@13066
+Please, forgive Lord {020266}. The whole fault is my brother's...
+
+@13067
+...Thus the rebellion was discovered before it began. Days later...
+
+@13068
+This matter was entirely my own decision, and has nothing to do with Lord {020266}...
+
+@13069
+...My lord, I am sorry that I could not be of use to you...
+
+@13070
+{020464} took all the blame for the rebellion and killed himself. And then...
+
+@13071
+Father... What you have done is somehow wrong...
+
+@13072
+...Somehow...
+
+@13073
+{020266} was confined in Tōkōji temple and died soon after. Some say it was illness, others that he took his own life.
+
+@13074
+...Then... my lord...
+
+@13075
+Continue to lend me your strength from now on.
+
+@13076
+...I will serve you with the feeling of being reborn!
+
+@13077
+{020566}, who had told {020166} of his brother {020466}'s plot, was allowed by {020166} to change his family name to "Yamagata" after this affair.
+
+@13078
+Thus the {020266} affair was settled for the time being, but resentment remained among the retainers.
+
+@13079
+{020166}, the young head of the {020165} clan, was troubled. On the surface the province was at peace, but his retainers quarrelled day after day over trifles. Then one day...
+
+@13080
+Well, well, Lord Kōiku. Welcome, welcome.
+
+@13081
+I hear Lord {020166} has disappeared.
+
+@13082
+!?... ...How do you know of that...?
+
+@13083
+A letter like this came addressed to me.
+
+@13084
+!... Let me read it... "To Master Tenshitsu Kōiku..."
+
+@13085
+Since I became lord of the domain at a young age, I have served with all my might...
+
+@13086
+...I have served with all my might until now.
+
+@13087
+But my retainers hardly listen to what I say.
+
+@13088
+As I cannot fulfil a lord's duties like this, I have decided to retire.
+
+@13089
+I have restored the {020165} clan this far, and have even been received at Court...
+
+@13090
+So I wish to follow the saying: 'When your merit is done and your name made, withdraw.'
+
+@13091
+From now on, if the hereditary retainers confer and run the government, all will go well.
+
+@13092
+I shall become a monk and watch over the {020165} clan from afar...
+
+@13093
+Lord {020166} seems greatly weary. Why not simply...
+
+@13094
+What are you saying! I will bring my lord back without fail!
+
+@13095
+...Now the {020165} clan will be fine...
+
+@13096
+Thus {020266} went after {020166}, and at last found him.
+
+@13097
+At last... I have found you...
+
+@13098
+No matter what Lord {020266} says, I have no intention of returning.
+
+@13099
+That will not do... You are still needed by the {020165} clan...
+
+@13100
+{020266} desperately persuaded {020166}. Then several hours passed.
+
+@13101
+...Very well! If you go so far, I will return.
+
+@13102
+Is that so! You will stay! Now the {020165} clan is safe.
+
+@13103
+But every retainer must submit a written oath of loyalty to me.
+
+@13104
+That is easily done. Leave it to me.
+
+@13105
+In the end, {020166} remained lord of the domain. After this incident, his retainers swore loyalty to {020166} even more than before...
+
+@13106
+A few days before his death, {020164} summoned his child {020366} and began to speak of something...
+
+@13107
+When I am dead, you must not go to war with {020264}.
+
+@13108
+{020266} is the bravest warrior in Japan. You could never beat him.
+
+@13109
+...But his sense of duty has no equal either. He never refuses a plea for help.
+
+@13110
+To preserve the {020165} clan, it is best to ask {020266} for aid.
+
+@13111
+This {020166}... ended up fighting him all my life, but...
+
+@13112
+Listen well. Deepen our friendship with {020266}, and never oppose him.
+
+@13113
+Yes! I, {020366}, have engraved your words on my heart, Father.
+
+@13114
+Meanwhile, {020264}, who heard of {020166}'s death...
+
+@13115
+What!? {020166} is dead, you say!
+
+@13116
+...Ah... He was my rival for many years, but...
+
+@13117
+He was truly a great commander... A fine general lost...
+
+@13118
+My lord, this is the perfect chance to conquer the {020165} clan.
+
+@13119
+Silence!!! Exploiting another's weakness is not my way!
+
+@13120
+Never let me hear such a thing again!!
+
+@13121
+It seems that something like friendship had been born in the hearts of {020166} and {020266}.
+
+@13122
+In the New Year of {021f}, a banquet to celebrate the new year was held at {020164}'s residence, and {020264} was invited.
+
+@13123
+Thank you for inviting me to such a banquet today...
+
+@13124
+Spare me the stiff greetings! Drink, drink!
+
+@13125
+When the banquet was at its height, {020166} had his retainers bring a huge cup and set it before {020266}.
+
+@13126
+Uhh... hic. Well, {020266}? Won't you try drinking from this cup?
+
+@13127
+Lord {020166}... You must be joking...
+
+@13128
+Wh-what!? Hic... You say you won't drink my sake!?
+
+@13129
+N-no, not at all...
+
+@13130
+Good! If you can drain this, I will give you whatever you want!
+
+@13131
+Do you truly mean it?
+
+@13132
+Enough! I am a samurai too! A samurai does not go back on his word!!
+
+@13133
+Then I would like the Nihongō, the spear you treasure, Lord {020166}...
+
+@13134
+Hic... Oh, you shall have it! Now, hic, drink!
+
+@13135
+Then...
+
+@13136
+Glug, glug... glug... glug...
+
+@13137
+......Pwah...
+
+@13138
+...Lord {020166}, will this do?
+
+@13139
+Mm, splendid!! As promised, the Nihongō is yours!
+
+@13140
+The next day... {020166}, who had drunk so much that he remembered nothing, heard from his retainers what had happened and rushed to the residence of {020266}.
+
+@13141
+Forgive me, {020266}. That was a joke made over sake.
+
+@13142
+Lord {020166}, you said a samurai does not go back on his word. Was that a lie?
+
+@13143
+Hmmmmm...
+
+@13144
+Thus {020264} won the famous spear Nihongō. The way {020266} drank that day has been handed down to later ages in the folk song "Kuroda-bushi"...
+
+@13145
+Useless, useless! Useless, useless, uselesss!!
+
+@13145.1
+Kieeeei!!
+
+@13145.2
+Kaaaah!!
+
+@13145.3
+Soryaaaa!!
+
+@13145.4
+Uoooooh!!
+
+@13145.5
+Haaaaah!!
+
+@13145.6
+Toryaaaa!!
+
+@13145.7
+Deeeei!!
+
+@13146
+Here in {021a}... {020164}, who had devised the "Swallow Cut" while wandering the provinces, had changed his name to "Ganryū" and served the {020365} clan as sword instructor. Then one day...
+
+@13147
+Lord {020366}... What did you wish to speak of?
+
+@13148
+One {020264} has challenged you to a duel with real swords.
+
+@13149
+{020266}!... Who has fought over sixty duels and never lost, they say...
+
+@13150
+The very same. Master Ganryū... What will you do?
+
+@13151
+Forgive me, Lord {020366}, but I accept that challenge.
+
+@13152
+There is no need to apologise. Master Ganryū is certain to win.
+
+@13153
+The witnesses will be chosen from our house... You must not lose.
+
+@13154
+The duel was to be held on Funajima, a small island in the strait between Buzen and Nagato, at the hour of the dragon (about 8 in the morning).
+
+@13155
+The day of the duel. {020266} did not come at the appointed hour. The hour of the snake was already drawing to its end (about 11 in the morning)...
+
+@13156
+.........He is late! What is {020266} doing!
+
+@13157
+Hm? That boat...
+
+@13158
+Are you {020166}?...
+
+@13159
+So you are {020266}...! ...Why are you late!
+
+@13160
+Did you lose your nerve! Or is it a trick! Either way it is cowardly.
+
+@13161
+I shall beat that rotten nature out of you with my Swallow Cut...!
+
+@13162
+...{020166}, you have already lost...
+
+@13163
+You have just thrown away your scabbard... Why would a man who will win do that...?
+
+@13164
+Enough talk!! Kieeeei!!
+
+@13165
+You are quite good... Your unbeaten name is not just for show...
+
+@13166
+So are you... I, {020266}, have never met so strong a foe in my life...
+
+@13167
+...But it is time to settle this... Here I come!!
+
+@13168
+...Come at me!
+
+@13169
+{020166} unleashed his secret technique, the "Swallow Cut". At the same moment {020266} raised his wooden sword, carved from an oar, and leapt into the air with the sun at his back...
+
+@13170
+Ugh, the sun is in my eyes...
+
+@13171
+Gwaah!!...
+
+@13172
+At the moment the sword of {020166} grazed the belly of {020266}, the wooden sword of {020266} split the brow of {020166}. {020166} crumpled onto the sand...
+
+@13173
+I-I have lost... B-but {020266}... I enjoyed it...
+
+@13174
+...So did I... {020166}...
+
+@13175
+S-some day I would like to fight you again... Will you accept...?
+
+@13176
+...I shall be waiting for you at any time...
+
+@13177
+...F-farewell... .........Guh!!
+
+@13178
+...Farewell, {020166}! I shall not forget you as long as I live!!
+
+@13179
+...From then on {020264} never again fought with a real sword, and devoted himself to the principles of swordsmanship. The fruit of this is "The Book of Five Rings", in five scrolls: Earth, Water, Fire, Wind and Void.
+
+@13180
+And Funajima, the scene of the duel, came to be called "Ganryūjima" after {020164}, who fell there...
+
+@13181
+We march now! Take {020166}'s head without fail!
+
+@13182
+It was the 8th month of {021f}... {020264}, who felt threatened by the advance of {020164} into northern Shinano, left {02020e64} to settle matters with {020166} and set up his headquarters on Saijōzan, south of Kaizu Castle.
+
+@13183
+So {020266} has come out to Kawanakajima again... This time I will settle it.
+
+@13184
+At the news that {020266} had raised an army, {020166} set out at once, brought his whole army into Kaizu Castle and held a council of war.
+
+@13185
+Now, how to drive back the army of {020266}... {020366}! Have you a good plan?
+
+@13186
+Yes... First, we split our troops in two and send one unit around behind the enemy...
+
+@13187
+After driving them down from Saijōzan, our main force lying in wait annihilates {020266}'s army.
+
+@13188
+Oho... So you mean to catch the army of {020266} between two fires.
+
+@13189
+Indeed... We call it the "Woodpecker Tactic."
+
+@13190
+Good! This time we use the plan of {020366}! Prepare to march!
+
+@13191
+Meanwhile, {020266} on Saijōzan...
+
+@13192
+More cooking smoke than usual rises from {020b64}... So you move at last, {020166}...
+
+@13193
+Scouts report that the {020165} army has split its troops in two.
+
+@13194
+Hmph... They mean to catch us in a pincer, but... it will not work!
+
+@13195
+We descend the mountain now! Leave the watch fires burning so the enemy does not notice!
+
+@13196
+Our target is {020166}'s head, at Hachimanbara in Kawanakajima!
+
+@13197
+In the thick fog {020266} disguised his headquarters on Saijōzan and began to march on the headquarters of {020166} at Hachimanbara.
+
+@13198
+As the night turned to dawn...
+
+@13199
+...? Something seems to be happening at the front guard...
+
+@13200
+M-my lord! I am terribly sorry!
+
+@13201
+Oh, {020366}. What has happened?
+
+@13202
+This {020366}'s plan... seems to have been seen through...
+
+@13203
+Meanwhile, the detached unit that headed for Saijōzan...
+
+@13204
+We were tricked! {020266} had already come down the mountain!
+
+@13205
+My lord is in danger! Everyone, hurry to Hachimanbara!!
+
+@13206
+The blame for this mistake is entirely mine... I shall atone with my life.
+
+@13207
+My unit will die to the last man, so send no aid. Only victory in the great battle...
+
+@13208
+What!? {020366} is dead!? And {020466} too!?...
+
+@13209
+Under the fierce assault of {020266}'s army, the {020165} army's senior retainers fell one after another. {020166} bore his grief and fought a desperate defence. Then several hours passed...
+
+@13210
+My lord!! {020566} has just arrived! I now join the fight!
+
+@13211
+The detached unit led by {020564} seems to have arrived!
+
+@13212
+So it ends here... {020666}! Tell the whole army to retreat at once!
+
+@13213
+I am going to strike down {020166} myself! Wait at Zenkōji!!
+
+@13214
+My lord!! Please come back!!
+
+@13215
+No sooner had {020266} leapt onto his horse than he shook off the retainers who tried to stop him and rode alone for the headquarters of {020166}...
+
+@13216
+Wh-who goes there!
+
+@13217
+{020166}! Prepare yourself!!
+
+@13218
+So you are {020266}!! Riding in alone, what nerve!
+
+@13219
+{020166}! I withdraw this time, but next time I will surely cut you down!!
+
+@13220
+Wash your neck and wait for me!
+
+@13221
+{020266} slashed at {020166} three times and was gone like the wind. This is the famous "three strokes, seven strokes" of Kawanakajima.
+
+@13222
+...Thus the Battle of Kawanakajima came to an end. The {020265} army had about 13,000 dead and wounded, the {020165} army about 12,000...
+
+@13223
+...And the {020165} army had lost {020364}, {020464} and many other senior retainers. It is said that after the battle {020166} clung to the body of {020466} and wept aloud...
+

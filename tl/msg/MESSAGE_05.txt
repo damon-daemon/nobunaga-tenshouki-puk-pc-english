@@ -1,0 +1,858 @@
+@5000
+Drought is striking many lands.
+
+@5001
+Long rains are damaging many lands.
+
+@5002
+Plague is raging across the land.
+
+@5003
+Famine has broken out in many places.
+
+@5004
+Heavy snow is falling in many lands.
+
+@5005
+Good harvests are being celebrated across the land.
+
+@5006
+It seems the harvests have failed in many places.
+
+@5007
+The people of {021a} have risen in revolt.
+
+@5008
+Wh-What? An earthquake!!
+
+@5009
+A typhoon is approaching.
+
+@5010
+There are no officers in {021a}, so we cannot persuade them.
+
+@5011
+Success! The people listened to reason.
+
+@5012
+Success! The rioters have been put down.
+
+@5013
+Success! The peasants went home satisfied.
+
+@5014
+The people's anger will not subside. {021a} has suffered from the revolt.
+
+@5015
+{021a} is nothing short of hell on earth...
+
+@5016
+The damage to {021a} seems great.
+
+@5017
+{021a} was also hit by the earthquake.
+
+@5018
+{021a} also suffered slight damage.
+
+@5019
+{021a} has suffered damage from strong winds.
+
+@5020
+The crops in {021a} have been badly damaged.
+
+@5021
+{021a} was struck head-on by the typhoon. The damage seems enormous.
+
+@5022
+Fortunately, there was no damage anywhere.
+
+@5023
+Lord {020164}, let us rally the monto and raise an uprising!
+
+@5024
+Raise an Ikkō uprising?
+
+@5025
+Call off the Ikkō uprising?
+
+@5026
+The revolt is spreading to {020b64} in {021564}.
+
+@5027
+An Ikkō uprising has broken out at {020b64} in {021564}!
+
+@5028
+Followers of the Ikkō sect, the time has come to unite and fight!
+
+@5029
+No Ikkō uprising broke out.
+
+@5030
+{020164} seized {021a} and became a daimyo.
+
+@5031
+{020164} seized {020b64} in {021564} and became a daimyo.
+
+@5032
+{020164} betrayed {021a} and declared independence.
+
+@5033
+{020164} of the {020365} clan has defected to the {020265} clan.
+
+@5034
+Lord {020264}, {020164} of the {020365} clan has come to you for help.
+
+@5035
+Lord {020264}, {020164} of the {020365} clan has come, as promised.
+
+@5036
+I am ashamed to show my face, but please take me into the {020265} clan.
+
+@5036.1
+I am sick of the {020365} clan. Please let me serve you.
+
+@5036.2
+I heard of the {020265} clan and left the {020365} clan to join you.
+
+@5037
+I have come to serve you.
+
+@5037.1
+I have hurried here at once.
+
+@5038
+As promised, I have come to serve under {C4}.
+
+@5038.1
+The time is ripe. I now leave the {020365} clan.
+
+@5038.2
+As promised, {020164} has left the {020365} clan and come to you.
+
+@5038.3
+I have kept you waiting. From today I am in your service, {C4}.
+
+@5039
+Take this person under your protection?
+
+@5040
+Lord {020164}, {020264} has run away.
+
+@5041
+{020164} left {021a} and became a ronin.
+
+@5042
+Lord {020264}, the ronin {020164} has come to {021a}.
+
+@5043
+{C4}, will you let bygones be bygones and take me into your service?
+
+@5043.1
+...Please take me into your service...
+
+@5043.2
+I heard of the {020265} clan and have come. Please take me in.
+
+@5043.3
+I thought only the {020265} clan could make use of my strength.
+
+@5043.4
+Please use me. I will surely be of service.
+
+@5044
+Take this person into your service?
+
+@5046
+Lord {020164}, the Princess's hair-dressing ceremony has ended safely.
+
+@5047
+Lord {020164}, the hair-dressing ceremony of Princess {020266} has ended without mishap.
+
+@5048
+{C7}, the castle seems short of hands and in trouble...
+
+@5049
+I have long wondered if I could be of some help to {C7}...
+
+@5049.1
+I have wished to end this age of war as soon as possible...
+
+@5049.2
+I have looked forward to this day with all my heart...
+
+@5050
+Please think of me as one of your officers, and use me as you will...
+
+@5051
+Appoint {020164} as an officer?
+
+@5052
+{C7}, I will show you work to rival any man's.
+
+@5053
+So I too must live as a woman of the warring states...
+
+@5054
+Name the princess yourself?
+
+@5055
+A name, is it?
+
+@5056
+Princess {021a}, is it?
+
+@5056.1
+\sA good name.
+
+@5056.2
+\sA charming name.
+
+@5056.3
+\sA lovely name.
+
+@5057
+She was named Princess {021a}.
+
+@5058
+Lord {020164}, Lady {020264} has arrived as your bride.
+
+@5059
+I am unworthy, but I hope to be of good service.
+
+@5060
+{020164} fell ill and passed away.
+
+@5061
+The Imperial Court has allowed you to succeed to {021a}.
+
+@5062
+The Imperial Court did not allow you to succeed to the title.
+
+@5063
+{020164} has joined your service in {021a}.
+
+@5064
+{020166} has come of age. From now on you are a true member of the {020265} clan.
+
+@5064.1
+I am {020164}. I will serve the {020265} clan until my life ends.
+
+@5064.2
+I am {020164} of {021a}. I will surely be of use.
+
+@5064.3
+I am {020164}. I have come to serve the {020265} clan.
+
+@5065
+Ah, {C7}. It has been a while.
+
+@5066
+Today I have bought this {021a} for you, {C7}.
+
+@5067
+Oh yes... I put the payment on account, so I leave the rest to you.
+
+@5068
+Ah... I am {020164}, thankful for your patronage.
+
+@5069
+Today I have come to collect the price of {021a}.
+
+@5070
+Yes... received in full. I look forward to your continued custom.
+
+@5071
+How will you persuade them?
+
+@5072
+How much will you give?
+
+@5073
+The typhoon has weakened and died out.
+
+@5074
+The typhoon seems to have passed at last.
+
+@5075
+The soldiers of {020164} will be organised.
+
+@5076
+That name is already in use.
+
+@5077
+Yes, my lord!
+
+@5078
+Yes, here.
+
+@5079
+It was the 8th month of 1543 (Tenbun 12). A foreign ship drifted ashore on the island of Tanegashima in Satsuma. A red-haired, blue-eyed man came out of the ship, and in his hand he carried a single black rod.
+
+@5080
+A black rod that spat fire with a roar and destroyed things far away: the "gun." Its power quickly spread across the land, and it became a weapon no battle could do without...
+
+@5081
+The trade in guns is now possible!
+
+@5082
+May the love and light of God fill the people of Zipangu...
+
+@5083
+In the 7th month of 1549 (Tenbun 18), the Jesuit missionary Francis Xavier landed in Satsuma. Nanban religion and culture spread across the land...
+
+@5084
+The Jesuits have begun spreading Christianity! Nanban trade is now possible!
+
+@5085
+Lord {020164}, an envoy has come from the Imperial Court.
+
+@5086
+Welcome. ...And what business brings you today?
+
+@5087
+We recommend you for Seii Taishōgun. Please accept.
+
+@5088
+Accept the Imperial Court's request?
+
+@5089
+What?! ...I humbly accept.
+
+@5090
+His Majesty also earnestly wishes for peace in the realm. We count on you.
+
+@5091
+It is too heavy a burden for me. I am sorry, but I must decline.
+
+@5092
+Lord {020164}, how very regrettable.
+
+@5093
+{020164} has become {021a}.
+
+@5094
+As the conflict between the {020265} and {020465} clans sank into a quagmire, {020164}, a retainer of the {020265}, made a proposal to his lord {020266}.
+
+@5095
+Let us take {020466}'s daughter, Princess {020566}, as {020366}'s bride.
+
+@5096
+They say Princess {020566} is {020466}'s pride and joy. Surely that is impossible?
+
+@5097
+Leave it to me. I will surely settle the matter.
+
+@5098
+Accept the advice of {020164}?
+
+@5099
+You may be right... Very well, try it.
+
+@5100
+Thank you. I will propose it to the {020465} clan at once.
+
+@5101
+I cannot make peace with the likes of {020466} after all.
+
+@5102
+Is that so...
+
+@5103
+The sudden marriage proposal perplexed the {020465} clan, for {020266}'s heir {020366} was known as the "great fool" for his conduct.
+
+@5104
+Hmm... To think the groom would be that great fool...
+
+@5105
+...What answer will you give?
+
+@5106
+Consent to the marriage of Princess {020566} and {020364}?
+
+@5107
+...Very well, I accept. Summon {020566}.
+
+@5108
+...Yes, my lord.
+
+@5109
+My dear {020566}, wed to that fool... Ugh, it gives me goosebumps.
+
+@5110
+Quite so, my lord.
+
+@5111
+Father, what is the matter?
+
+@5112
+{020566}, I have decided to marry you into the {020265} clan.
+
+@5113
+What?! The {020265} clan, that one...
+
+@5114
+Yes. You shall be the wife of the fool.
+
+@5115
+...Father is scheming again, aren't you?
+
+@5116
+If {020366} is the fool they say, stab him at once with this dagger.
+
+@5117
+...The point of this blade might turn toward you, Father. If that suits you...
+
+@5118
+...Well said! That is my girl, the daughter of the "Viper"!
+
+@5119
+Thus {020566} went to be the bride of {020364}.
+
+@5120
+I am sorry, my lord. They refused.
+
+@5121
+Heisuke, what is it you wish to say?
+
+@5122
+My lord, why not once take the measure of Lord {020266} yourself?
+
+@5123
+Hold the audience with {020264}?
+
+@5124
+Hmm... Perhaps I should see my son-in-law's foolishness once.
+
+@5125
+Understood. I will make arrangements at once.
+
+@5126
+I am busy. I have no time to idle about with my son-in-law.
+
+@5127
+I hear Father wishes to meet you...
+
+@5128
+What? So you knew already.
+
+@5129
+What do you intend to do?
+
+@5130
+Consent to the meeting with {020164}?
+
+@5131
+I have decided to meet the Viper. I am a fool, after all.
+
+@5132
+I will not meet him. After all, he is the Viper.
+
+@5133
+What?! It may be Father's scheme. Please stop!
+
+@5134
+Do not worry. I will make the Viper's eyes pop.
+
+@5135
+Meanwhile, at Shōtokuji, the meeting place, {020166} had already arrived and was only waiting for {020266}.
+
+@5136
+Now then... Let me glimpse my son-in-law's face first. Heisuke, accompany me!
+
+@5137
+{020166} slipped into a shack by the highway and waited for {020266}'s procession.
+
+@5138
+My lord, Lord {020266}'s procession is coming.
+
+@5139
+Oh, is it? Let me see... Hm? Huh! This is...
+
+@5140
+Son-in-law... When did he raise such an army? He is not to be trusted.
+
+@5141
+...But what is that outfit he wears?
+
+@5142
+Heisuke! ...I am sick of this. I am going back to the castle!
+
+@5143
+What now? My lord, you could simply meet him in plain dress.
+
+@5144
+...True. I am not much in the mood anyway...
+
+@5145
+{020166}'s party returned to Shōtokuji without {020266} noticing. An hour later, at the meeting...
+
+@5146
+Son-in-law, sorry to keep you waiting... ...!
+
+@5147
+To think a single outfit could change one's impression so much...
+
+@5148
+...Lord {020265}, this is Lord {020166}.
+
+@5149
+I see.
+
+@5150
+Neither spoke, and the meeting ended without incident.
+
+@5151
+On the way home after parting from {020266}, Heisuke spoke to the thoughtful {020166}.
+
+@5152
+He was a fool just as the rumours said, wasn't he?
+
+@5153
+Heisuke... Your eyes are knotholes. ...When I die...
+
+@5154
+...my sons will surely end up tethering their horses at my son-in-law's gate...
+
+@5155
+Is... Is that true?!
+
+@5156
+Sadly... it is.
+
+@5157
+My sons and my son-in-law differ far too much in ability...
+
+@5158
+...Perhaps it is not so bad to entrust my dream to my son-in-law...
+
+@5159
+.........
+
+@5160
+A few days later, {020166}'s words reached {020366}'s ears.
+
+@5161
+What?! I will one day be a vassal of that fool?!
+
+@5162
+Who said such a thing?! ...Father?!
+
+@5163
+Grrr... This is mockery beyond all bounds.
+
+@5164
+It was the first New Year since {020164} moved his seat to {020b64}. The Zen monk Takuhiko visited {020b64} at {020166}'s invitation.
+
+@5165
+Lord {020166}, I am delighted to find you in such good health...
+
+@5166
+...Master, greetings aside, have you thought of a new name for this castle?
+
+@5167
+Yes, I have thought of several. Please choose whichever you like.
+
+@5168
+Let me see... Hm? Master, what is the origin of the name "Gifu"?
+
+@5169
+It comes from the saying, "King Wen of Zhou rose at Mount Qi and settled the realm."
+
+@5170
+How auspicious! From today this place is "Gifu"!
+
+@5171
+{020b64} was renamed Gifu Castle.
+
+@5172
+{020164} seems to have begun building a new castle.
+
+@5173
+Welcome. I hear you have something to tell me today...
+
+@5174
+Lord {020166}, this is an ideal place to build a castle.
+
+@5175
+It will cost 10000 gold. What do you say?
+
+@5176
+Accept the advice of Okabe Mataemon?
+
+@5177
+I leave it to you! Build a castle worthy of "Rule the Realm by Force"!
+
+@5178
+I will surely build a splendid castle! Please be patient for a year.
+
+@5179
+I still have things to do. I have no gold to spare for a castle.
+
+@5180
+Lord {020166}, the castle is complete. Please have a look.
+
+@5181
+Hm, what a splendid castle!
+
+@5182
+In hope of peace and paradise, I name this castle "Azuchi Castle"!
+
+@5183
+Here is {020164}'s seat, {020d64}... {020166} had resolved on something and was preparing his army.
+
+@5184
+As the departure drew near, {020166} composed his resolve in verse.\n"Now is the time\n   to rule beneath the heavens\n       in the fifth month"...
+
+@5185
+Everyone, we march now. Our destination is...
+
+@5186
+...Honnōji! My enemy is at Honnōji!!!
+
+@5187
+...? What is that noise...? Have the servants got drunk and started a brawl...?
+
+@5188
+...! No, this is different! Ranmaru! Ranmaru, are you awake?!
+
+@5189
+Someone seems to have entered the temple. Go and see!
+
+@5190
+Understood!
+
+@5191
+...Hm? That banner... a bellflower crest on pale blue... ...{020166}!!
+
+@5192
+My lord, soldiers have burst in! It seems to be {020166}'s army...
+
+@5193
+So it is... Oran, it seems our lives end tonight.
+
+@5194
+"Man's life is fifty years... Against the heavens, it is like a dream, an illusion"...
+
+@5195
+Looking back... it was quite an enjoyable life...
+
+@5196
+...Then there is nothing for it.
+
+@5197
+I will return to the fool I once was and fight to my heart's content!!
+
+@5198
+I, Ranmaru, will follow you to the ends of hell, my lord!
+
+@5199
+Let us go, Oran!!
+
+@5200
+Yes, my lord!!
+
+@5201
+Thus {020264} vanished into the raging flames of Honnōji. He was {020228} years old.
+
+@5202
+Meanwhile, at Myōkakuji, {020366}...
+
+@5203
+What?! ...Honnōji was attacked by {020166}'s army?!
+
+@5204
+And Father?! ...His whereabouts are unknown?! ...Curse you, {020166}!!
+
+@5205
+Everyone! We meet {020166}'s army at {020b64}!!
+
+@5206
+{020366} held {020b64} against {020166}'s army, but, outnumbered, he took his own life.
+
+@5207
+With {020264}'s death, the realm fell into chaos again. Who will restore order? {020464}?\n   {020564}?\n      ...or {020164}?
+
+@5208
+...No one knows the answer...
+
+@5209
+{020664} became a daimyo at {020c64}.
+
+@5210
+{020664} became independent at {020c64} and allied with {020464}.
+
+@5211
+{020664} became independent at {020c64} and allied with {020564}.
+
+@5212
+{020664} became a vassal of {020464}.
+
+@5213
+{020664} became a vassal of {020564}.
+
+@5214
+{020664} became a vassal of {020164}.
+
+@5215
+With which daimyo will you continue the game?
+
+@5216
+{020664}: is that all right?
+
+@5217
+Some years after {020264} became head of the {020265} clan, {020164}, who had driven {020266} into a life of endless banquets, began to act to achieve his own ambition...
+
+@5218
+Oh, {020166}. You come at a good time. Here, have a drink.
+
+@5219
+...Please clear the room.
+
+@5220
+Why? Everyone is having such a good time.
+
+@5221
+My lord!
+
+@5222
+All right, all right... They have all left. What is it?
+
+@5223
+...With respect, my lord, I ask you to retire.
+
+@5224
+...?! Why?! Why must I retire?!
+
+@5225
+If you consider your own conduct, it is only natural...
+
+@5226
+I will not retire! I do not wish to see your face! Begone!
+
+@5227
+Understood... Forgive me.
+
+@5228
+That night, {020166}'s army attacked {020266}'s mansion. Drunk with sake, {020266} was driven out helplessly.
+
+@5229
+Curse you, {020166}... I will never forget this grudge.
+
+@5230
+Thus {020164} seized real power in the {020265} clan and achieved his ambition.
+
+@5231
+The conflict between father and son in the {020165} clan finally reached its peak. {020266} took his mother's old surname, Isshiki, and openly raised the banner against his "father" {020166}...
+
+@5232
+I am Isshiki {020266}! Now is the time to avenge Toki Yorinari!
+
+@5233
+{020266}, hm... ...Well, no matter. Heisuke, are you there?!
+
+@5234
+I will now write my will. Deliver it to my son-in-law.
+
+@5235
+...My lord! This letter...
+
+@5236
+I will give Mino to that fool. Understand? Be sure to deliver it!
+
+@5237
+...Understood! I will, even at the cost of my life...
+
+@5238
+There... ...Son-in-law... Please look after {020466}...
+
+@5239
+...I should cross the Sanzu River before nightfall...
+
+@5240
+Thus {020164}, the great schemer of his age, closed his turbulent life...
+
+@5241
+Just before his death, {020464} recalled what he had told his sons {020264} and {020364}, and his grandson {020164}...
+
+@5242
+Listen well. Hear what I am about to say as my last will.
+
+@5243
+Understood.
+
+@5244
+Yes!
+
+@5245
+{020166}... Break this arrow.
+
+@5246
+? ...Yes. It is easy.
+
+@5247
+Now... make it three arrows and break them.
+
+@5248
+??? ...Yes. ...I cannot. They will not break.
+
+@5249
+{020266} and {020366}, you break them too.
+
+@5250
+...I cannot.
+
+@5251
+...I cannot either.
+
+@5252
+{020166}, do you understand what this means?
+
+@5253
+Breaking one arrow is easy, but three do not break easily.
+
+@5254
+...The same is true of our {020465} clan.
+
+@5255
+...Listen, {020166}. Fulfil your duty as head of the {020465} clan with distinction.
+
+@5256
+Yes! I will take it to heart.
+
+@5257
+{020266}, help {020166}... and do it well.
+
+@5258
+...Y-Yes! I, {020266}, will surely...
+
+@5259
+I rely on you too, {020366}.
+
+@5260
+I have heard your words and will surely obey.
+
+@5261
+Monkey! Fetch my sandals. We are going hawking.
+
+@5262
+Sorry to keep you waiting. Please put them on.
+
+@5263
+Good work. ...Hm...! These sandals are warm.
+
+@5264
+Monkey!! You must have sat on them!
+
+@5265
+Never, my lord!
+
+@5266
+I feared your feet would freeze, so I kept them warm in my bosom.
+
+@5267
+Is that so... An admirable attitude. I commend you.
+
+@5268
+I am most grateful!
+

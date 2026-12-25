@@ -1,0 +1,1047 @@
+@4000
+There are no enemy units nearby.
+
+@4001
+Confuse which unit?
+
+@4002
+~
+
+@4002.1
+~
+
+@4003
+~
+
+@4004
+~
+
+@4004.1
+~
+
+@4004.2
+~
+
+@4005
+~
+
+@4005.1
+~
+
+@4006
+Damn
+
+@4006.1
+Blast
+
+@4007
+~
+
+@4007.1
+~
+
+@4008
+Gentlemen
+
+@4008.1
+Men
+
+@4008.2
+Everyone
+
+@4009
+Wh-what is this! Men, don't panic! Don't panic!
+
+@4009.1
+Don't panic! Why are you all flustered? Do something!
+
+@4009.2
+I-I've been hit! Like this, I can't move...
+
+@4009.3
+Confusion at a time like this! Has Heaven forsaken {020166}?
+
+@4009.4
+Confusion, now! At this crucial moment! Do something, quickly!
+
+@4010
+{C4006}... if it has come to this, friend or foe makes no difference. Fight whoever is in reach!
+
+@4010.1
+Our side is in utter chaos! The men are in a frenzy and won't listen...
+
+@4010.2
+What dreadful confusion... I cannot stop the men... let come what may.
+
+@4010.3
+Can you not hear {020166}'s orders! D-don't move on your own!
+
+@4011
+Tea drunk after confusing the enemy tastes especially fine...
+
+@4011.1
+{C151}, look at {020266} flap about. What a disgrace!
+
+@4011.2
+{020266}'s unit is confused! Now is our chance to win!
+
+@4011.3
+{C151}... {020266} has taken the bait!
+
+@4012
+{020266}'s unit is in chaos... though it looks rather fearsome.
+
+@4012.1
+{020266}... in a frenzy. {C4008}, do not let your guard down.
+
+@4012.2
+{C151}... {020266} seems to have lost all sense.
+
+@4013
+As expected of {020266}. Not so easily confused...
+
+@4013.1
+{020266}... not even my art could break your ranks...
+
+@4014
+{020164}'s unit is confused and cannot move.
+
+@4015
+{020164}'s unit is in chaos and cannot be given orders.
+
+@4016
+{020164}'s unit has recovered from confusion.
+
+@4017
+{020164}'s unit has gone from confused to chaos. It cannot move.
+
+@4018
+{020164}'s unit has gone from chaos to confused. It cannot be given orders.
+
+@4019
+Ooh... the ship is sinking! Curse you, {C8}! Well done... glub glub...
+
+@4019.1
+Aah! My... my ship is sinking... how could... glug gurgle...
+
+@4020
+Oh no, the cannon is broken! ...Are foreign wares always this short-lived...?
+
+@4020.1
+The cannon is broken already! Hmph... I seem to have been sold cheap junk.
+
+@4021
+The gate has opened.
+
+@4022
+Open the gate?
+
+@4023
+Our unit's morale is already high... there is no need to inspire them
+
+@4023.1
+, I should think.
+
+@4023.2
+, my lord.
+
+@4024
+Inspire the soldiers to raise Morale?
+
+@4025
+Man's life is fifty years... compared with the heavens below, it is but a dream, an illusion...
+
+@4025.1
+You wretches! Know that the water you just drank was your last.
+
+@4025.2
+I, {020166}, hold all your lives in my hands... fight to the fullest!
+
+@4025.3
+Rise up, all of you! Rise up and show the spirit of the warrior!
+
+@4025.4
+Win merit and the reward is yours to name... {020166} promises it.
+
+@4025.5
+Win and it is paradise... lose and it is hell... then there is only one road.
+
+@4025.6
+The fight begins now! Show the enemy the true strength of {020166}'s unit!
+
+@4025.7
+Men, do not flinch! Think you have lost and you have... believe you will win and you will.
+
+@4025.8
+Men, once more... once more, lend your strength to this {020166}
+
+@4025.9
+, I beg of you.
+
+@4025.10
+, now!
+
+@4026
+Good... our unit's morale has risen.
+
+@4026.1
+{C154}, the men's morale is up.
+
+@4027
+How can this be! Our unit's spirit has dropped...
+
+@4027.1
+Damn... I have only dulled the men's morale.
+
+@4028
+Hm, no effect...? Only I got fired up.
+
+@4028.1
+Oh... nobody is listening to me...
+
+@4029
+{020164}'s unit's morale has risen.
+
+@4030
+{020164}'s inspiring words heartened those around as well.
+
+@4031
+No officer has promised to defect.
+
+@4032
+Incite which officer?
+
+@4033
+{020264} is in no state to defect.
+
+@4034
+{020264}: is that all right?
+
+@4035
+As promised, I side with Lord {020266}!
+
+@4035.1
+{C151}, I have waited for those words! I side with Lord {020266}.
+
+@4036
+{C151}, what madness! As if I would betray my lord!
+
+@4036.1
+{C151}, my defecting was only an act, an act! Fool {020266}!
+
+@4037
+{020264} has defected to the {020165} clan.
+
+@4038
+{020264} refused the {020165} clan's offer.
+
+@4039
+\nChestooo!
+
+@4039.1
+\nKaaaatsu!!
+
+@4040
+Let those far off hear my name, and those near see my blade! {C4039}
+
+@4040.1
+Small fry, keep away from me! {C4039}
+
+@4040.2
+Come near me if you dare! {C4039}
+
+@4041
+Not enough Mobility.
+
+@4042
+Rally the unit?
+
+@4043
+Wah! You, what are you doing! ...Gwaah! ...Curse you, one of {020266}'s assassins... ugh
+
+@4043.1
+What... a spear from under my feet! Damn... this is {020266}'s... dirty work... ugh
+
+@4043.2
+Ugh! What is this pain... a poisoned arrow! Then {020266}... ugh
+
+@4043.3
+Hm! Sinister black-clad figures... so {020266}'s assassins... s-strong... waah!
+
+@4044
+Perish in the darkness.
+
+@4044.1
+Again I have dirtied my hands... {C4}... rest in peace...
+
+@4044.2
+Tea drunk after assassinating an enemy tastes especially fine, too...
+
+@4044.3
+The assassination of {020266} is a success! See, a unit that has lost its general collapses...
+
+@4044.4
+So this is {020266}'s end... how anticlimactic.
+
+@4045
+No good... the assassin finds no opening...
+
+@4045.1
+\sAs expected of {C4}...
+
+@4045.2
+\s{020266}... well played.
+
+@4046
+Who shall I kill...
+
+@4046.1
+So you mean to kill... and whom?
+
+@4047
+No, it is useless... even they will not fall for the same trick twice.
+
+@4047.1
+It would be pointless to try... a method once used will never work twice.
+
+@4048
+There are no enemies that can be targeted for assassination.
+
+@4049
+A trick once used will not work twice. Agitation is impossible...
+
+@4050
+Agitate, and gamble on what may happen?
+
+@4051
+How feeble... the agitation failed...
+
+@4052
+There are no enemies nearby.
+
+@4053
+Provoke which unit?
+
+@4054
+cur
+
+@4054.1
+wench
+
+@4055
+{020266} is a coward... pity the soldiers who serve such a useless officer.
+
+@4055.1
+Come at me, {C8}... {C154}, brave only in the mouth... {C151}
+
+@4055.2
+{C151}, {020266} is a craven... seems too frightened of me to move.
+
+@4056
+Greetings, incompetent {C7}. I have come to pay my respects today... you spineless {C4054}!
+
+@4056.1
+Why, {C7}... no, shall I call you the greatest coward in the land?
+
+@4057
+Curse you, {C8}! Your prattling ends here. Wash your neck and wait for me!
+
+@4057.1
+Even if it is a trap, I can bear it no longer... follow me, men!
+
+@4057.2
+Even if I walk right into the enemy's trap, I will avenge this insult... Follow me!
+
+@4058
+Fool, {020266}! Taunting is your specialty... I will not fall for it.
+
+@4058.1
+Hurling such foul abuse... {C8}! It is useless. Get lost!
+
+@4058.2
+That is {020266}'s favourite taunt... I will not be caught by that!
+
+@4059
+Hm, can we no longer draft emergency troops...?
+
+@4059.1
+An emergency draft can be done only once...
+
+@4060
+Adding any more soldiers to our unit
+
+@4060.1
+\sis not possible...
+
+@4060.2
+\sis not possible, my lord...
+
+@4061
+Oh no, what a thing... there is not a single man worth using as a soldier.
+
+@4062
+Hold an emergency draft?
+
+@4063
+Around %s, about %u troops
+
+@4063.1
+\swere rounded up.
+
+@4063.2
+\shave been rounded up.
+
+@4064
+No good... there is no castle left to return to.
+
+@4065
+Really retreat?
+
+@4066
+Men, retreat! ...Dear me, no time even for tea.
+
+@4066.1
+Regroup! For now, retreat!
+
+@4066.2
+It is over... a pity, but we withdraw! Men, fall back!
+
+@4066.3
+...Of the thirty-six stratagems, fleeing is best...
+
+@4066.4
+Life comes before all else. For now, withdraw!
+
+@4067
+{020164} Corps morale is falling for lack of rice.
+
+@4068
+In the {020164} Corps morale has fallen and soldiers are deserting.
+
+@4069
+...The corps' rice has run out... the men's morale can only fall.
+
+@4070
+%s: deploy the {020164} unit.
+
+@4071
+The main bailey has fallen to the enemy. We cannot sortie.
+
+@4072
+No officer is available to sortie.
+
+@4073
+Give orders to which unit?
+
+@4074
+No unit can be given orders.
+
+@4075
+{C7}'s peril is the peril of your {C1}... I will support the {020265} army.
+
+@4075.1
+{020164}, in the name of justice, will assist Lord {020266}!
+
+@4075.2
+This {020164} stands with Lord {020266}!
+
+@4076
+Which side will you take?
+
+@4077
+Take the side of %s?
+
+@4078
+End your orders?
+
+@4079
+You will become an enemy of the {020165} army.\nIs that all right?
+
+@4080
+{020164}'s forces sided with {020264}.
+
+@4081
+The outcome at that castle is already decided.
+
+@4082
+Retreat into the castle?
+
+@4083
+Charge into the castle?
+
+@4084
+The siege of %s begins.
+
+@4085
+Returning to the field battle.
+
+@4086
+Set fire to what?
+
+@4087
+Take this!
+
+@4087.1
+I will wrap you in crimson flames!
+
+@4087.2
+I will let you taste purgatory's fire while you still live!
+
+@4087.3
+I will turn you all to charcoal. Prepare yourselves!
+
+@4088
+No skills can be used.
+
+@4089
+Attack?
+
+@4090
+Attack which unit?
+
+@4091
+Call off the attack?
+
+@4092
+First into the main bailey! {020164} claims this castle!
+
+@4092.1
+The honour of being first into the main bailey goes to {020164}!
+
+@4092.2
+{020265} clan officer {020164} -- first into the main bailey!
+
+@4093
+New strength for unifying the realm surges within me.
+
+@4093.1
+I feel I have grown a notch as an officer.
+
+@4093.2
+A new art of service has awakened.
+
+@4093.3
+Strength I have never felt before wells up within me.
+
+@4094
+No officer has sortied. Decide who will sortie.
+
+@4095
+The units of %s will keep to defence and not take the field. Is that all right?
+
+@4096
+%s can send out %u units during a siege.
+
+@4097
+From %s, units cannot sally forth during a siege. Is that all right?
+
+@4098
+No officers sortie from %s.
+
+@4099
+That is the list of officers sent out.
+
+@4100
+The %s forces took %s. The %s Corps has won the castle.
+
+@4101
+The %s forces held %s.
+
+@4102
+{020164} has returned to {021a}.
+
+@4103
+{020164} was freed and has returned to {021a}.
+
+@4104
+{020164} has retreated to {021a}.
+
+@4105
+{020164} has nowhere to go and has become a ronin.
+
+@4106
+{020164} has been taken prisoner, so the prisoner must be released.
+
+@4107
+With no daimyo for {021a}, {020164} has been released.
+
+@4108
+Everything will be delegated.\nIs that all right?
+
+@4109
+This is the end...
+
+@4110
+I will not give you the Hiragumo or this grey head!
+
+@4111
+{020164} packed the Hiragumo with gunpowder and lit it!
+
+@4112
+...{020164} died in a spectacular explosion, clutching the Hiragumo.
+
+@4113
+{020164} smashed the Hiragumo, then applied moxa to the crown of the head!
+
+@4114
+...{020164} took their own life with the moxa still burning on the head.
+
+@4115
+You will move from %s to the field battle map.\nIs that all right?
+
+@4116
+You cannot leave the castle from this position.
+
+@4117
+{020166}'s agitation threw {020264}'s unit into chaos.
+
+@4118
+By mishap, {020166}'s agitation threw {020264}'s unit into chaos.
+
+@4119
+By mishap, {020166}'s agitation threw the agitator's own unit into chaos.
+
+@4120
+{020166}'s agitation drew in those all around, one after another, and led everyone into chaos.
+
+@4121
+What have I done... I should never have agitated so rashly.
+
+@4121.1
+Truly terrible is the power of agitation... even my own unit...
+
+@4122
+{020166}'s agitation came to the notice of {020264}, and the enraged {020266} let out a rallying shout.
+
+@4123
+{020166}'s agitation came to the notice of {020264}, and {020266} let out a rallying shout to encourage {020166}.
+
+@4124
+Frustrated that the agitation was not going well, {020166} tried a rallying shout.
+
+@4125
+For some reason, {020166}'s agitation provoked {020264}'s unit.
+
+@4126
+{020166}'s agitation stirred the hearts of the common soldiers nearby and made an emergency draft possible.
+
+@4127
+{020166}'s agitation urged those around to set fires.
+
+@4128
+As a result, {020166}'s agitation powerfully encouraged the agitator's own soldiers.
+
+@4129
+{020166}'s agitation heartened not only the agitator's own soldiers but the officers around as well.
+
+@4130
+{020166}'s agitation worked as self-suggestion and raised their fighting strength.
+
+@4131
+{020166}'s agitation awakened {020166}'s hidden abilities.
+
+@4132
+Through agitation, {020164} has learned the %s skill.
+
+@4133
+{020166}'s agitation raised the fighting spirit of every officer on the field.
+
+@4134
+{020166}'s agitation sapped the fighting spirit of every officer on the field.
+
+@4135
+Hm, I feel the will to keep fighting this war yet.
+
+@4135.1
+Very well, then. I will fight on until it is settled once and for all!
+
+@4136
+What are we fighting so desperately for, anyway?
+
+@4136.1
+I cannot go on dragging this fight out any longer.
+
+@4137
+Thanks to {020166}'s agitation, the remaining turns increased by %s.
+
+@4138
+Thanks to {020166}'s agitation, the remaining turns decreased by %s.
+
+@4139
+{020166}'s agitation stirred the hearts of the peasants around.
+
+@4140
+You samurai never understand our hardships at all.
+
+@4140.1
+I can't take any more. Let's show the strength of us peasants!
+
+@4140.2
+Fields are a peasant's treasure. We won't forgive anyone who tramples them, whoever they are!
+
+@4141
+Why, Lord {020266}! Please, take your ease and have some sake.
+
+@4141.1
+Lord {020266} is sure to win. Come, let's raise a toast!
+
+@4141.2
+With Lord {020266} as our lord, we peasants can rest easy. Here, have a cup first.
+
+@4142
+Offered sake by the peasants, {020264}'s unit fell into confusion.
+
+@4143
+Take it as small comfort that it was your own {C1} who caught you. Resign yourself.
+
+@4143.1
+You undutiful child! I will catch you and beat some sense into you!
+
+@4144
+To think it would come to this... {C4} has fallen far.
+
+@4144.1
+You were still no match for your {C1}... Resign yourself.
+
+@4145
+If you must be caught anyway, better by your own {C1} of the same blood.
+
+@4146
+Resign yourself, {020266}. It is better than being cut down by a common soldier.
+
+@4146.1
+{020264} has been captured by {020164}!
+
+@4146.2
+{020264} captured! I look forward to my reward!
+
+@4146.3
+{C151}, the finest deed goes to me, who captured {020264}!
+
+@4147
+{020264} has been captured by {020166}, head of the {020165} clan!
+
+@4147.1
+I have captured {020264}. Who is next?
+
+@4147.2
+{020264} captured by me, {020164}!
+
+@4147.3
+{020264} captured! I look forward to my reward!
+
+@4148
+{020164} has risen to {021a}.
+
+@4149
+{020164} has mastered "{021a}".
+
+@4150
+It is best to hold {021a} and wait for them.
+
+@4151
+I say we hold {021a} and meet them there.
+
+@4152
+My lord, did you summon me?
+
+@4153
+No... {020166} was happy... let it stay so for all eternity...
+
+@4154
+...Take {020166} with you even to the land of the dead.
+
+@4155
+No! I wish to go with Lord {020266}!
+
+@4156
+My lord, my lord!!...
+
+@4157
+Let me go to Lord {020266}!
+
+@4158
+Now that Lord {020266} is gone, I have no reason left to live!
+
+@4159
+{020166} will resent you, brother, for as long as I live!!
+
+@4160
+{020166}... it seems my martial fortune has run out at last.
+
+@4161
+...I have given you nothing but hardship... forgive me.
+
+@4162
+...That cannot be! You will flee the castle with our daughters.
+
+@4163
+The girls have only you to rely on... I beg you, live.
+
+@4164
+Stubborn woman...! I alone am enough to carry through with obstinacy!
+
+@4165
+Listen well! Take the girls and flee the castle!
+
+@4166
+Someone! Escort {020166} to Lord {020366}'s camp!
+
+@4167
+{020166}... forgive my selfishness...
+
+@4168
+...Farewell!!
+
+@4169
+{020166}... you have suffered much... I am glad you are safe.
+
+@4170
+You are my dear sister... I cannot do such a thing.
+
+@4171
+Burn the banner of Fūrinkazan into your eyes as a parting gift to the underworld.
+
+@4172
+Feel the righteous wrath of Bishamonten!
+
+@4172.1
+You will regret standing before {020164} in the next world.
+
+@4172.2
+Men, charge! Scatter every enemy who stands in our way!
+
+@4172.3
+{020266}, take this as a parting gift to the underworld!
+
+@4172.4
+{C151}, I will turn you to field dust! Men, follow me!
+
+@4173
+{020266}, there is no escape! Attack!
+
+@4173.1
+We will wrap them up and crush them! Attack!
+
+@4173.2
+{020266} is now a rat in a sack! Crush them!
+
+@4174
+I will show you the might of the guns that herald a new age! First squad, forward, fire!
+
+@4174.1
+They wander out before us, oblivious... Fire!
+
+@4174.2
+Not yet... let them come closer... Now, fire!
+
+@4174.3
+They have come all this way to be targets... Fire!
+
+@4174.4
+I will give them a storm of bullets! Commence firing!
+
+@4175
+I can see {020264} flapping about in panic. Fire!
+
+@4175.1
+This one shot will announce our victory! Fire!
+
+@4175.2
+A shot with everything I have! Fire!
+
+@4176
+Damn! I nearly struck down {C4} with my own hands!
+
+@4176.1
+Of all things, to turn my blade on my own lord...
+
+@4176.2
+Wh-what is this!? Calm down, men! Those are our allies!
+
+@4176.3
+What, {C7}! Men, calm down!
+
+@4176.4
+Men, calm down! That is {C7}'s unit!
+
+@4177
+How does it feel, {C4}, to be struck down by your hated {C1}!
+
+@4177.1
+If the pheasant had not cried, it would not have been shot... what a fool!
+
+@4177.2
+Spitting at heaven... that is just what this is! Fool!
+
+@4177.3
+The weaker the dog, the louder it barks, they say... all bark and no bite.
+
+@4178
+{C4} ran away... the coward! I will cut the ties between {C161}!
+
+@4178.1
+Where did you go, {020266}! Afraid, coward! ...Damn, how galling...
+
+@4178.2
+Hurling abuse and then vanishing... curse you, {020266}...
+
+@4178.3
+To fall for {020266}'s taunt... I must have lost my composure...
+
+@4179
+Damn! My unit is not infantry, so it cannot draft troops...
+
+@4180
+All friendly castles on the field have fallen, so {020164} retreats.
+
+@4181
+The war ends.
+
+@4182
+The {021a} side has taken every castle.\n{C4181}
+
+@4183
+Only neutral officers are left on the battlefield.\n{C4181}
+
+@4184
+The {021a} side has no one left to attack.\n{C4181}
+
+@4185
+There is no deployment point, so {020164}'s unit is returned outside the castle.
+
+@4186
+No more units can take the field.
+
+@4187
+Without soldiers there is no one to inspire.
+
+@4188
+If it is by the hand of {C4}, I have no regrets...
+
+@4188.1
+If my head is of use to {C4}, I offer it gladly.
+
+@4188.2
+Those of the same blood fighting each other... How ugly it is...
+
+@4189
+Oh
+
+@4189.1
+Ah
+
+@4190
+Six Coins banner
+
+@4190.1
+Hollyhock banner
+
+@4190.2
+Fūrinkazan banner
+
+@4190.3
+Eiraku Coin banner
+
+@4190.4
+Thousand Gourds standard
+
+@4190.5
+Daiichi Daiman Daikichi banner
+
+@4190.6
+Paper Lantern banner
+
+@4190.7
+Pinwheel banner
+
+@4190.8
+Paper Umbrella banner
+
+@4191
+{C4189}... My {C4190}... Curse you, {020266}...
+
+@4192
+H-how bitter...
+
+@4192.1
+Do I die here...?
+
+@4193
+Aah!
+
+@4193.1
+Ugh!
+
+@4193.2
+Gwah!
+
+@4193.3
+Gyah!
+
+@4193.4
+Guh!
+
+@4194
+Never in my life have I tasted such terror... {C4193}
+
+@4194.1
+I was a great fool to stand against {020266}... {C4193}
+
+@4194.2
+Next time, I hope to be born in an age of peace... {C4193}
+
+@4195
+{020164} was killed in battle by {020264}.
+
+@4196
+~
+
+@4197
+It may be the way of this war-torn world, but how sad it is...
+
+@4197.1
+If my opponent shares my {020165} blood, I have no regrets...
+
+@4197.2
+{C4}, your head shall be of use to me.
+
+@4198
+Rest in peace... {020264}...
+
+@4198.1
+I have taken the head of {020264}...
+
+@4199
+If you please.
+
+@4199.1
+I pray you.
+
+@4199.2
+See to it!
+
+@4199.3
+Got that!?
+
+@4199.4
+Do it well!
+
+@4199.5
+I ask it of you.
+
+@4200
+{C151}, go and spread my name in the next world. {C4199}
+
+@4200.1
+So even {020264} is now no more than a head. How fleeting this world is...
+
+@4200.2
+{C151}, regret that you lived in the same age as I!
+
+@4201
+{020164} is here! Prepare yourselves, one and all!!
+
+@4202
+That is the banner of the Demon Shimazu... So my luck has run out too.
+

@@ -1,0 +1,186 @@
+@22000
+Sayama Castle
+
+@22000.1
+Takaya Castle
+
+@22001
+It stood east of Sayama Pond in south-western Kawachi. It was the seat of the Sayama domain, whose first lord was Ujimori, son of Hōjō Ujinori. Guarded by pond and river, it was a natural stronghold.
+
+@22001.1
+A castle in central Kawachi, home of the Hatakeyama, the Constables. Emperor Ankan's tomb was its main bailey. Feuds over the succession often changed its lord, and Miyoshi Chōkei's meddling made it worse.
+
+@22002
+Shigisan Castle
+
+@22003
+A castle on Mt. Shigi, on the border of Yamato and Kawachi, built by Matsunaga Hisahide as his seat in 1551. Hisahide turned against Oda Nobunaga in 1577, and it was attacked and fell.
+
+@22004
+Toba Castle
+
+@22005
+A castle in northern Shima. Kuki Yoshitaka became its lord in 1560, rebuilt it on a large scale and made it the base of the Kuki navy. It seemed to float on the sea, and its main gate faced the water.
+
+@22006
+Okazaki Castle
+
+@22007
+A castle in southern Mikawa, home of the Matsudaira. Tokugawa Ieyasu was born here. After Okehazama the Imagawa withdrew and Ieyasu became its lord. His eldest son Nobuyasu came in 1570.
+
+@22008
+Nirayama Castle
+
+@22009
+A castle in northern Izu. Hōjō Sōun built it, and it was the most important Hōjō base in Izu from then on. Hideyoshi attacked it in 1590. It put up a fierce fight, but surrendered.
+
+@22010
+Tanegashima Castle
+
+@22011
+A castle on Tanegashima, an island off the Ōsumi Peninsula at the southern tip of Kyūshū, held by the Tanegashima from the Kamakura period. A Portuguese ship drifted here in 1543, bringing the first guns.
+
+@22012
+Wakayama Castle
+
+@22012.1
+Saika Castle
+
+@22013
+A castle in northern Kii, built by Hideyoshi in 1585. A senior retainer of his brother Hidenaga was put in as warden. Tokugawa Yorinobu came in 1619, and it became the seat of the Tokugawa of Kii.
+
+@22013.1
+A castle at Wakanoura in western Kii, base of the Saika band. Led by Saika Magoichi, they helped Honganji against Oda Nobunaga. They later surrendered in Hideyoshi's Kii campaign.
+
+@22014
+Yoshida Castle
+
+@22015
+A castle in Toyohashi, Mikawa. It was held by the Imagawa, but after Yoshimoto's death Tokugawa Ieyasu attacked, and it fell in 1564. Sakai Tadatsugu became its lord and led the men of eastern Mikawa.
+
+@22016
+Hamamatsu Castle
+
+@22016.1
+Hikuma Castle
+
+@22017
+A castle on a low hill in Tōtōmi, built by Tokugawa Ieyasu in 1577. When he was moved to the Kantō the Horio came in. After Sekigahara it was home to the Matsudaira and other Tokugawa kin.
+
+@22017.1
+A castle in western Tōtōmi, a key point on the Tōkaidō near the Tenryū River. It was held by the Imagawa. Tokugawa Ieyasu came in 1570, and lived here until he built Hamamatsu Castle.
+
+@22018
+Sunpu Castle
+
+@22019
+A castle in western Suruga, home of the Imagawa, Constables of Suruga. After their fall it went to the Takeda, and Tokugawa Ieyasu came in 1582. It was later the castle to which Ieyasu retired.
+
+@22020
+Tateyama Castle
+
+@22020.1
+Inamura Castle
+
+@22021
+A castle in southern Awa, built by Satomi Yoshiyasu as his seat in 1590. It was torn down in 1614, when the Satomi lost their lands and were exiled to Hōki.
+
+@22021.1
+A castle in Awa, built by the Satomi in the middle Muromachi period and home to them from then on. Around Yoshitaka's time, strife over the succession often changed its lord.
+
+@22022
+Ōtaki Castle
+
+@22022.1
+Kururi Castle
+
+@22023
+A castle in southern Kazusa, built by the Mariyatsu. It later came under the Satomi. When Tokugawa Ieyasu came to the Kantō, his retainer Honda Tadakatsu became its lord.
+
+@22023.1
+A castle in southern Kazusa, home of the Takeda, local lords, who gave it up to Satomi Yoshitaka. The Hōjō often attacked it after that, but were driven off each time, proof of how strong it was.
+
+@22024
+Kakegawa Castle
+
+@22024.1
+Takatenjin Castle
+
+@22025
+A castle in eastern Tōtōmi, home of the Asahina, retainers of the Imagawa. They took in Imagawa Ujizane and fought the Tokugawa in 1568. Yamanouchi Kazutoyo came in 1590 and carried out great works.
+
+@22025.1
+A castle in south-eastern Tōtōmi, one of the strongest in the Tōkai. It lay on a key route, and is thought to be the work of the Imagawa. Takeda Katsuyori took it in 1574, but Ieyasu later won it back.
+
+@22026
+Tanabe Castle
+
+@22026.1
+Iwamuro Castle
+
+@22027
+A castle in western Kii. In 1606 the Asano built Minato Castle to replace Suzaki Castle, which had been washed away in a storm. The Andō came later and built Tanabe Castle.
+
+@22027.1
+A castle in north-western Kii, held by Hatakeyama Takamasa, Constable of Kawachi. In 1569 his retainers Yusa Nobunori and Yasumi Naomasa drove him out, and he made his stand here.
+
+@22028
+Azuchi Castle
+
+@22030
+Kannonji Castle
+
+@22032
+Hachiman Castle
+
+@22034
+Ōsaka Castle
+
+@22036
+Ishiyama Honganji
+
+@22037
+Forerunner of Ōsaka Castle and head temple of the Ikkō sect, also called Ishiyama Castle. The Ikkō followers fought Oda Nobunaga for 11 years, but left in 1580. The castle burned down at the same time.
+
+@22038
+Ishiyama Castle
+
+@22040
+Muromachi Palace
+
+@22042
+Nijō Castle
+
+@22044
+Fushimi Castle
+
+@22046
+Oyama Gobō
+
+@22048
+Oyama Castle
+
+@22050
+Kanazawa Castle
+
+@22052
+Nagashima Ganshōji
+
+@22054
+Nagashima Castle
+
+@22056
+Tsutsujigasaki Hall
+
+@22058
+Kōfu Castle
+
+@22060
+Gifu Castle
+
+@22062
+Inabayama Castle
+
+@22064
+Kawate Castle
+

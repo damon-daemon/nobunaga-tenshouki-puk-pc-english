@@ -1,0 +1,426 @@
+@20000
+Kannabe Castle
+
+@20001
+A mountain castle in eastern Bingo, by the Bitchū border. The Amago held it as a base for their advance into San'yō, and fought the Mōri over it time and again. It became Mōri land in 1549.
+
+@20002
+Okayama Castle
+
+@20003
+A castle in western Bizen, in the middle of the Okayama plain. It was home to the Ukita, and also called "Crow Castle" for its black walls. Kobayakawa Hideaki moved in after Sekigahara.
+
+@20004
+Toishi Castle
+
+@20005
+A castle in south-western Bizen, vital to war and trade. It was home to Kanemitsu Munetaka, a retainer of the Matsuda, Deputy Constables of Bizen. Ukita Naoie took it in 1570.
+
+@20006
+Kaibara Castle
+
+@20006.1
+Yakami Castle
+
+@20007
+A castle in western Tanba. Oda Nobukane came here in 1598. He joined the Western Army at Sekigahara, but was confirmed in his holdings. His line later died out, and the shogunate took it over.
+
+@20007.1
+A mountain castle in Tanba, home of the Hatano. It fell to Akechi Mitsuhide in 1579. Maeda Geni and others held it after Sekigahara, but it was soon abandoned.
+
+@20008
+Nagahama Castle
+
+@20008.1
+Imahama Castle
+
+@20009
+A castle on the east shore of Lake Biwa in Ōmi, built by Hashiba Hideyoshi to rule the old Azai lands. It was important as the northern guard of Azuchi, and a large castle town grew up around it.
+
+@20009.1
+A castle on the east shore of Lake Biwa in Ōmi. It is said to have been built by Sasaki Dōyo and held by the Imahama, vassals of the Rokkaku. Hashiba Hideyoshi later rebuilt it and renamed it Nagahama.
+
+@20010
+Ōgaki Castle
+
+@20011
+A castle in western Mino. It lay on the vital Mino road from the east to the Kinai, so it was the main base of the Western Army at Sekigahara. It has an unusual four-storey keep.
+
+@20012
+Kawate Castle
+
+@20012.1
+Inabayama Castle
+
+@20012.2
+Gifu Castle
+
+@20013
+Home castle of the Toki, Constables of Mino. When Saitō Dōsan drove out its lord Yorizumi in 1527, his brother Yoriaki moved in. But in 1542 Yoriaki too was banished by Dōsan.
+
+@20013.1
+A castle in southern Mino. It was a mighty mountain castle on top of Mt. Kinka, looking down on the Nagara River. It was built in the Kamakura period, and later became the seat of Saitō Dōsan.
+
+@20013.2
+A castle in Mino. When Oda Nobunaga took Inabayama Castle in 1567 and moved his seat here, he renamed it after an old tale from China. It fell in the war of Sekigahara, and was torn down.
+
+@20014
+Hayashi Castle
+
+@20014.1
+Fukashi Castle
+
+@20015
+Home castle of the Ogasawara, Constables of Shinano. Beaten by Takeda Shingen in 1548, its lord Nagatoki gave up the castle and fled to the Murakami. The Takeda later tore it down.
+
+@20015.1
+A castle in central Shinano, built in 1504 by a retainer of the Ogasawara. The Takeda took it and used it as a forward base to conquer Shinano. It was later renamed "Matsumoto Castle".
+
+@20016
+Katsurao Castle
+
+@20016.1
+Ueda Castle
+
+@20016.2
+Toishi Castle
+
+@20017
+A castle on the Chikuma River in northern Shinano, home of the Murakami. Its lord Yoshikiyo fought the Takeda well, but lost the branch castles around it. He left it and turned to the Uesugi for help.
+
+@20017.1
+A castle in northern Shinano, home of the Sanada, on a stronghold above the Chikuma River. Great Tokugawa armies came twice, in 1585 and 1600, but the Sanada held it and drove them off.
+
+@20017.2
+A castle in Ueda, Shinano, an outpost of Murakami Yoshikiyo that was thought impregnable. Takeda Shingen attacked it in 1550, but was so badly beaten that his retreat is known as the "Rout of Toishi".
+
+@20018
+Shiga Castle
+
+@20018.1
+Komoro Castle
+
+@20019
+A castle in eastern Shinano, by the Kōzuke border, home of the Kasahara, local lords. Takeda Shingen attacked it in 1547, and it fell after a siege of some 10 days.
+
+@20019.1
+A castle on the Chikuma River in eastern Shinano, built in 1543 by Yamamoto Kansuke on Takeda Shingen's orders. It lay on a key route, and Shingen used it as his base to conquer the Kantō.
+
+@20020
+Utsunomiya Castle
+
+@20021
+A castle in Shimotsuke, home of the Utsunomiya. The Uesugi, Hōjō and Takeda all invaded, but its lord Kunitsuna held them off. When the Utsunomiya were banished, Gamō Hideyuki moved in.
+
+@20022
+Karasuyama Castle
+
+@20023
+A castle in Nasu, Shimotsuke, home of the Nasu. Their head Sukeharu sided with the Hōjō in Hideyoshi's Odawara campaign, so his lands were taken from him, and Narita Ujinaga became its lord.
+
+@20024
+Komine Castle
+
+@20025
+A castle in Shirakawa, Mutsu, built by the Yūki in 1340. It was a key point known as the gateway to Ōshū. After Hideyoshi's Ōshū settlement the Gamō and Uesugi held it as part of Aizu.
+
+@20026
+Uto Castle
+
+@20026.1
+Furufumoto Castle
+
+@20027
+A castle in central Higo, home of the Uto. After Hideyoshi's Kyūshū campaign Konishi Yukinaga built it anew. Katō Kiyomasa seized it in 1600.
+
+@20027.1
+A mountain castle by the Kuma River in Yatsushiro, Higo, a branch castle of the Sagara. When their head Yoshihi died in battle in 1581, the Shimazu put in a warden and ruled Higo from here.
+
+@20028
+Togamure Castle
+
+@20029
+A castle in south-eastern Bungo, home of the Saeki, retainers of the Ōtomo. The Ōtomo lost their lands in 1593, and its lord Koresada went to serve the Tōdō, so it was abandoned.
+
+@20030
+Ōzu Castle
+
+@20031
+A castle in western Iyo, said to have been built by the Kōno, powerful local lords, around the time of the Genpei War. Later a branch of the Utsunomiya came as Constables of Iyo, and lived here for 8 generations.
+
+@20032
+Himeji Castle
+
+@20033
+Also called "White Heron Castle". Hashiba Hideyoshi made it his seat after he had conquered Harima. After the Toyotomi fell Ikeda Terumasa came in, and all but finished the castle that stands today.
+
+@20034
+Ōtsu Castle
+
+@20034.1
+Sakamoto Castle
+
+@20035
+A castle on the south-west shore of Lake Biwa in Ōmi, on a key route from Kyōto to the east. Its lord Kyōgoku Takatsugu sided with the East at Sekigahara. 15,000 men of the West attacked, and it surrendered.
+
+@20035.1
+A castle in Ōmi, built by Akechi Mitsuhide in 1572. The town flourished at the gates of Enryakuji on Mt. Hiei. After Yamazaki, Akechi Hidemitsu killed himself here and it went up in flames.
+
+@20036
+Umayabashi Castle
+
+@20037
+A castle in southern Kōzuke. From 1560 it was Uesugi Kenshin's base for invading the Kantō. The Uesugi, Hōjō and Takeda fought over it, and after the fall of the Takeda the Oda joined in too.
+
+@20038
+Karasawayama Castle
+
+@20039
+A castle in western Shimotsuke, home of the Sano. It is said to have been built by Fujiwara no Hidesato, who beat Taira no Masakado in 940. The Uesugi and Hōjō invaded, but the Sano held out to the end.
+
+@20040
+Ōdate Castle
+
+@20041
+A castle in southern Mutsu, built by the Iwaki in 1407. It used a river as a natural moat. The Iwaki were moved after Sekigahara, and it was abandoned soon after.
+
+@20042
+Minamata Castle
+
+@20043
+A castle in southern Higo, near the Satsuma border, held by the Sagara. It was attacked by the Shimazu in 1581 and surrendered, and the Sagara gave up Minamata to the Shimazu.
+
+@20044
+Matsumae Castle
+
+@20044.1
+Yuzuki Castle
+
+@20045
+A castle in eastern Iyo, also read "Masaki". Katō Yoshiakira built it in 1587. It was a flatland castle, with the sea to the west and plains on the other sides. The Western Army attacked it at Sekigahara.
+
+@20045.1
+A castle near Matsuyama in Iyo, built by the Kōno in the age of the two Courts. In Hideyoshi's Shikoku campaign of 1585 Kobayakawa Takakage besieged it, and it surrendered. It was abandoned in 1602.
+
+@20046
+Butsuden Castle
+
+@20047
+A castle on a key route at the eastern end of Iyo. Doi Yoshimasa, a retainer of the Kōno, built it in 1337. He took a Buddha hall that stood there into the castle, hence the name.
+
+@20048
+Marugame Castle
+
+@20048.1
+Amagiri Castle
+
+@20049
+A castle on the Inland Sea in western Sanuki. Ikoma Chikamasa built it in 1597 to defend the province. It was torn down under the one-castle rule, but Kyōgoku Tadataka later rebuilt it.
+
+@20049.1
+A mountain castle in western Sanuki, home of the Kagawa, retainers of the Hosokawa. They adopted Chikamasa, second son of Chōsokabe Motochika, but Hideyoshi invaded and the castle was abandoned.
+
+@20050
+Miki Castle
+
+@20051
+A castle in central Harima, home of the Bessho, on a key route between the Kinai and Chūgoku. Hashiba Hideyoshi attacked it in 1578, and it surrendered after a siege of 20 months.
+
+@20052
+Tanba-Kameyama Castle
+
+@20053
+A castle on a low hill in Tanba. Akechi Mitsuhide took it and rebuilt it with timber from nearby shrines and temples. It was later renamed Kameoka, so as not to be confused with Kameyama in Ise.
+
+@20054
+Fushimi Castle
+
+@20054.1
+Nijō Castle
+
+@20054.2
+Muromachi Palace
+
+@20055
+A castle in Yamashiro, built by Toyotomi Hideyoshi in 1592. In the war of Sekigahara Torii Mototada held it for Tokugawa Ieyasu against the Western Army, but it fell after fierce fighting.
+
+@20055.1
+A castle in the centre of Kyōto, home of Ashikaga Yoshiaki, the 15th Shogun. In 1573 he turned against Oda Nobunaga and shut himself in, but it soon fell, and the Muromachi shogunate came to an end.
+
+@20055.2
+The mansion of Ashikaga Yoshiteru, 13th Muromachi Shogun. In 1565 Matsunaga Hisahide, in league with the Miyoshi Trio, attacked and it burned. Yoshiteru fought hard with his treasured swords, but was killed.
+
+@20056
+Sawayama Castle
+
+@20057
+A castle east of Lake Biwa in Ōmi, where the Nakasendō and Hokkoku roads cross. It was home to the Isono, retainers of the Azai, and later to Ishida Mitsunari. It fell after Sekigahara and was abandoned.
+
+@20058
+Inuyama Castle
+
+@20059
+A castle by the Kiso River, on the border of Owari and Mino. Oda Nobuyasu, Deputy Constable of Owari, built it in 1537. In 1564 it was taken by his own kinsman Nobunaga.
+
+@20060
+Takashima Castle
+
+@20060.1
+Uehara Castle
+
+@20061
+A castle on the east shore of Lake Suwa in Shinano, built by Hineno Yoshiaki in 1592. It is famous as a "floating castle" jutting out into the lake. The Suwa later became its lords again.
+
+@20061.1
+A castle by Lake Suwa in Shinano, home of the Suwa, powerful local lords. Takeda Shingen attacked it in 1542, in Yorishige's time, and it surrendered. The Takeda held it from then on.
+
+@20062
+Takasaki Castle
+
+@20062.1
+Minowa Castle
+
+@20063
+A castle in central Kōzuke. When Tokugawa Ieyasu came to the Kantō he gave this area to Ii Naomasa. In 1598 Naomasa built Takasaki Castle, gave up Minowa Castle and moved here.
+
+@20063.1
+A castle in central Kōzuke, home of the Nagano, powerful local lords. It fell to Takeda Shingen, and became his base for moving into the Kantō. His retainer Naitō Masatoyo was its lord.
+
+@20064
+Oyama Castle
+
+@20065
+A castle in southern Shimotsuke, home of the Oyama, powerful local lords. It is famous as the place where Tokugawa Ieyasu heard that Ishida Mitsunari had risen, and held a council just before Sekigahara.
+
+@20066
+Hitoyoshi Castle
+
+@20067
+A castle in southern Higo, held by the Sagara from the Kamakura period to the Meiji Restoration. Great rebuilding began in Yoshihi's time, and the castle took on its present form in 1639.
+
+@20068
+Nobeoka Castle
+
+@20068.1
+Kadogawa Castle
+
+@20069
+A castle in Agata, northern Hyūga. A river was its outer moat. It had a high stone wall known as the "Slayer of a Thousand" and a three-storey keep. It was later the seat of the Nobeoka domain.
+
+@20069.1
+A castle in northern Hyūga. It was one of the "Three Castles of Agata" among the 48 castles of the Itō. The Mera, their retainers, lived here to check the Tsuchimochi, the local lords next door.
+
+@20070
+Uwajima Castle
+
+@20070.1
+Matsuba Castle
+
+@20071
+A castle in western Iyo, said to date from the time of Fujiwara no Sumitomo's revolt. Tōdō Takatora finished a full-scale castle in 1595. It was later the seat of the Date of Uwajima.
+
+@20071.1
+A castle in eastern Uwa, Iyo, home of the Saionji, who were granted an estate here in 1236. It was a stronghold of steep, bare rock, but later became Chōsokabe land.
+
+@20072
+Azuchi Castle
+
+@20072.1
+Hachiman Castle
+
+@20072.2
+Kannonji Castle
+
+@20073
+A castle on the east shore of Lake Biwa in Ōmi, built by Oda Nobunaga. It was a giant castle with a magnificent keep, and its fame reached far-off Europe. Nobukatsu burned the keep after Honnōji.
+
+@20073.1
+A castle east of Lake Biwa in Ōmi. Toyotomi Hidetsugu built it in 1585, moving the town here from Azuchi. Kyōgoku Takatsugu came later, but was soon moved, and it was abandoned.
+
+@20073.2
+A castle east of Lake Biwa in Ōmi, home of the Rokkaku. It was a vast castle of over 100 baileys. It resisted Oda Nobunaga's army on its march to Kyōto, and was attacked and fell.
+
+@20074
+Iwamura Castle
+
+@20075
+A castle in eastern Mino, built by the Tōyama in the Kamakura period, on a key route between Shinano and Mino. In 1575 Akiyama Nobutomo held it for the Takeda, but it surrendered to an Oda attack.
+
+@20076
+Kiso-Fukushima Castle
+
+@20077
+A castle in western Shinano, home of the Kiso, built in the early Muromachi period. Its lord Yoshimasa served the Takeda and then the Oda, but angered Hideyoshi and was banished from Kiso.
+
+@20078
+Hirai Castle
+
+@20079
+A castle in southern Kōzuke, home of the Kantō Kanrei Uesugi Norimasa. He fled to Nagao Kagetora in Echigo, and the Hōjō moved in. Kagetora won it back in 1552. It was later torn down.
+
+@20080
+Oshi Castle
+
+@20081
+A castle in north-eastern Musashi, home of the Narita, retainers of the Hōjō. It floated on an island in a vast marsh called Oshinuma. It held out against Hideyoshi's army until Odawara fell.
+
+@20082
+Yūki Castle
+
+@20083
+A castle in northern Shimōsa, home of the Yūki. In the battle of Yūki, which began in 1439, it stood a siege of a year on behalf of the Ashikaga of the Kantō, and proved almost impregnable.
+
+@20084
+Ōta Castle
+
+@20085
+A castle in Hitachi, home of the Satake, Constables of Hitachi. It was their seat for 20 generations and more than 460 years. When they were moved to Akita after Sekigahara, it was abandoned.
+
+@20086
+Izumi Castle
+
+@20087
+A castle in northern Satsuma, by the Higo border, held by the Shimazu from the Kamakura period. It has a complex layout of many baileys. After Sekigahara brave Yamada Arinobu guarded the border here.
+
+@20088
+Motoyama Castle
+
+@20089
+A castle in Nagaoka, northern Tosa, home of the Motoyama. They were powerful lords, among the "Seven Constables" of Tosa, but the Chōsokabe attacked and the castle was given up.
+
+@20090
+Hakuchi Castle
+
+@20091
+A castle in northern Awa, at the centre of Shikoku, close to Sanuki and Iyo. It was home to the Ōnishi, powerful local lords. The Yoshino River runs south of it, and boats could moor at the castle.
+
+@20092
+Sanuki-Takamatsu Castle
+
+@20092.1
+Sogō Castle
+
+@20093
+A sea castle on the Inland Sea in northern Sanuki, built by Ikoma Chikamasa in 1587. Its moats were filled with sea water. It was later home to the Matsudaira, a branch of the Tokugawa of Mito.
+
+@20093.1
+A castle in eastern Sanuki, home of the Sogō, kinsmen of the Miyoshi of Awa. It fell to Chōsokabe Motochika in 1584. Sogō Nagayasu won it back the next year, but it was abandoned when he died in battle.
+
+@20094
+Itami Castle
+
+@20095
+A castle in western Settsu, home of the Itami from the Kamakura period on. It was the first castle in Japan with a "tenshu" keep. When the Itami fell, Araki Murashige moved in and renamed it Arioka.
+
+@20096
+Shōryūji Castle
+
+@20097
+A castle near Kyōto in Yamashiro, home of Iwanari Tomomichi of the Miyoshi Trio. Hosokawa Fujitaka later repaired it. Akechi Mitsuhide came here after Honnōji, but it fell in the battle of Yamazaki.
+
+@20098
+Kiyosu Castle
+
+@20099
+A castle in central Owari, home of the Shiba, Constables of Owari. Oda Nobunaga moved in and made it his seat in 1555. His second son Nobukatsu was lord here later. It was abandoned in 1609.
+

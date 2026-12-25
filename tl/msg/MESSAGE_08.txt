@@ -1,0 +1,1071 @@
+@8000
+If {020266} goes in person
+
+@8000.1
+If my lord goes in person
+
+@8001
+Leave it to me. I, {020166}, will bring them here without fail.
+
+@8002
+{C8000}, even {020464} will open their heart.
+
+@8002.1
+With {C13} as envoy, success is certain.
+
+@8002.2
+...There is no doubt of success...
+
+@8002.3
+With {C13}, we shall surely bring {020464} in.
+
+@8002.4
+With {C13}, fetching the likes of {020464} will be easy.
+
+@8002.5
+Invoke the {020265} name and {020464} will surely come.
+
+@8002.6
+I, {020164}, guarantee {C13}'s success.
+
+@8002.7
+With {C13}'s calibre, success is certain.
+
+@8002.8
+There is no way the person my lord chose himself could fail.
+
+@8002.9
+With {C13}, we shall surely bring {020464} in.
+
+@8003
+Even if {020266} goes in person
+
+@8003.1
+Even if my lord goes in person
+
+@8004
+This is too heavy a burden for me. Please let me decline.
+
+@8005
+{C8003}, {020464}'s heart will not be moved.
+
+@8005.1
+However able {C13} is, with this fund...
+
+@8005.2
+...It is impossible... Please stop...
+
+@8005.3
+{020464} is no easy man. Perhaps wait for another chance...
+
+@8005.4
+It will fail, I think... with {C13} as envoy and this little fund...
+
+@8005.5
+That {020464} will surely not take service.
+
+@8005.6
+{020464} is too heavy a burden for {C13}.
+
+@8005.7
+Even welcoming a man needs the right moment. This time...
+
+@8005.8
+That {020466} could only be won by someone as glib as I am.
+
+@8005.9
+Please stop. {020464} has no wish to serve our house.
+
+@8006
+Who will be the envoy?
+
+@8007
+Whom will you recruit?
+
+@8008
+No envoy has been chosen.
+
+@8009
+No officer to recruit has been chosen.
+
+@8010
+{020164} has become a retainer.
+
+@8011
+{020164} refused to enter service.
+
+@8012
+Please lend us a hand for our house.
+
+@8013
+I am sorry, but I have no wish to become a retainer of the {020365} clan.
+
+@8014
+Such a courteous invitation for one like me... I gladly enter your service.
+
+@8015
+Even though I bow my head this far, it is no use?
+
+@8016
+As expected of {C7}! Now the {020365} clan is secure.
+
+@8017
+I shall accept only the kind thought. Please leave.
+
+@8018
+I will work so well that people say, "The {020365} clan has {020166}."
+
+@8019
+Will you serve us? Rewards as much as you like.
+
+@8020
+How shameful, to think you can buy a man's heart with gold and goods.
+
+@8021
+Understood. I will become the {020365} clan's most richly rewarded man.
+
+@8022
+Do you say you cannot see the feeling behind these gifts?
+
+@8023
+That is the spirit one needs to cross an age of strife. Most reassuring.
+
+@8024
+I see it clearly: the common folk, sobbing...
+
+@8025
+Born into this world, what is a life without winning fame?
+
+@8026
+I came in person, so surely you will serve us?
+
+@8027
+Why must I serve the {020365} clan?
+
+@8028
+Of course. I was about to come to you myself.
+
+@8029
+What? You say you have no wish to serve our house?
+
+@8030
+From now on, serve as a retainer of the {020365} clan and work to your fullest.
+
+@8031
+The words of those who lack manners are nothing to fear.
+
+@8032
+With me aboard, you may rest easy as on a great ship.
+
+@8033
+I have heard of {C7}'s fame. By all means, join us...
+
+@8034
+Obvious flattery only sours my mood.
+
+@8035
+That Lord {020365} even knows of me...
+
+@8036
+It is not flattery. I speak from the heart.
+
+@8037
+A man of {C7}'s calibre, naturally word reaches our ears.
+
+@8038
+Lies and falsehood poison the heart. Go home at once.
+
+@8039
+I am moved. I will gladly serve you.
+
+@8040
+I came to offer a foothold for spreading {C7}'s name across the land.
+
+@8041
+Surely you do not mean for me to take service?
+
+@8042
+You say to try my strength in the {020365} clan?
+
+@8043
+A once-in-a-thousand-years chance to use your talent. Decide!
+
+@8044
+Indeed... only our {020365} clan can make full use of {C7}'s ability.
+
+@8045
+Me, in the {020365} clan? A wasted treasure... Please give up.
+
+@8046
+I understand... I humbly accept that foothold.
+
+@8047
+I wish to invite someone like you to our house.
+
+@8047.1
+I wish to invite a person such as yourself to our house.
+
+@8048
+The one who wants is carefree... but the one who is wanted is greatly troubled.
+
+@8049
+Having it put that way, I can hardly refuse.
+
+@8050
+All because {C7}'s ability stands out above the rest.
+
+@8051
+I am relieved. {C7} is a person who understands the human heart
+
+@8051.1
+, truly.
+
+@8052
+Clumsy flattery is just as troublesome. Please leave...
+
+@8053
+I am of little talent, but I shall serve with all my being.
+
+@8054
+My lord... you are not yet of an age to retire.
+
+@8054.1
+...The time has not yet come... Please reconsider...
+
+@8054.2
+Nonsense. My lord is still young.
+
+@8054.3
+Surely you can still serve as active lord... Please reconsider...
+
+@8055
+The headship cannot be passed on unless a blood relative is in the main castle.
+
+@8056
+From now on, {020164} will command {021a}.
+
+@8057
+Whom will she marry?
+
+@8058
+No retainer can be betrothed.
+
+@8059
+{020164} has joined the clan's kin.
+
+@8060
+You have no retainers.
+
+@8061
+Really banish {020164}?
+
+@8062
+{020164} was banished and became a ronin.
+
+@8063
+mark my words
+
+@8063.1
+you will see
+
+@8063.2
+I swear it
+
+@8063.3
+I promise
+
+@8064
+One day you will regret this, {C8063}... Remember it...
+
+@8065
+From whom will you confiscate?
+
+@8066
+What will you confiscate?
+
+@8067
+No officer to confiscate from has been chosen.
+
+@8068
+No officer holds a treasure.
+
+@8069
+Really confiscate {021a}?
+
+@8070
+{021a} was confiscated.
+
+@8072
+To {C8071}, a retainer is no more than a vessel to put treasures in
+
+@8072.1
+, I see...
+
+@8072.2
+, is that it?
+
+@8072.3
+, I see...
+
+@8072.4
+, it seems.
+
+@8073
+Promoted to {021a}.
+
+@8074
+Each of them was promoted.
+
+@8075
+~
+
+@8075.1
+~
+
+@8076
+~
+
+@8076.1
+~
+
+@8077
+With this I can truly be of use to you, {C6}.
+
+@8077.1
+I intend to go on serving you with all my loyalty, {C6}.
+
+@8077.2
+I shall go on working my fingers to the bone for you, {C6}.
+
+@8077.3
+With such a splendid lord, I am the happiest person in Japan.
+
+@8077.4
+...For this day I have worked hard, day after day...
+
+@8078
+I am honoured...
+
+@8078.1
+I am most grateful...
+
+@8078.2
+Rank to Give
+
+@8079
+You do not have enough gold to give.
+
+@8080
+You do not have enough rice to give.
+
+@8081
+You do not own that.
+
+@8082
+Only one can be given.
+
+@8083
+{021a} has not been decided yet.
+
+@8084
+The highest rank among those you hold cannot be given.
+
+@8085
+There is only one rank, so it cannot be given.
+
+@8086
+{021a} was given.
+
+@8087
+Appointed to {021a}.
+
+@8088
+Loyalty is now {021f}.
+
+@8089
+Everyone's loyalty has risen.
+
+@8090
+Loyalty did not rise.
+
+@8091
+Our corps will grow stronger.
+
+@8092
+I am happy just to have seen your face, {C6}.
+
+@8092.1
+What I received from you today, {C6}, shall be handed down for generations.
+
+@8092.2
+This is more than my work deserves...
+
+@8092.3
+{C151}, {C6} saw right through to what I wanted.
+
+@8092.4
+{C6} is the greatest lord in Japan. How happy I am.
+
+@8093
+I am honoured...
+
+@8093.1
+I am most grateful...
+
+@8094
+Was my work worth no more than this...?
+
+@8094.1
+If that is what you think, {C6}, then so be it...
+
+@8094.2
+Do you mean that my service is still not enough...?
+
+@8094.3
+...Rather than complain here, I shall show it by my deeds...
+
+@8094.4
+I know it is not my place to object to the decisions of {C6}, but...
+
+@8095
+What a pity...
+
+@8095.1
+Is this all...?
+
+@8096
+{020264} has retired and passed the headship to {020164}.
+
+@8097
+Please make the required entries.
+
+@8098
+Which item will you {021a}?
+
+@8099
+No trade amount has been entered.
+
+@8100
+No treasure has been selected.
+
+@8101
+{020164} already owns {021a}.
+
+@8102
+That item cannot be traded any further.
+
+@8103
+That item cannot be traded.
+
+@8104
+The transaction ended without incident.
+
+@8105
+It seems the merchant has been angered. He is unlikely to trade with us for a while.
+
+@8106
+Why, {020264}! What brings you here today?
+
+@8107
+Frankly, I would like you to sell me about {0220} of {021a}
+
+@8107.1
+, if I may.
+
+@8108
+Frankly, it is {021a}
+
+@8108.1
+\sI am after.
+
+@8108.2
+\syou must sell me.
+
+@8108.3
+\sI desire.
+
+@8108.4
+\sI would like to buy.
+
+@8109
+In that case, how about {021f} gold?
+
+@8110
+Understood. I will buy at that price.
+
+@8110.1
+Agreed. Here is the payment. Now hand over the goods quickly.
+
+@8110.2
+No objection. I shall buy at that price.
+
+@8110.3
+Agreed. Arrange for the goods at once.
+
+@8110.4
+Understood. Please arrange for the goods at once.
+
+@8111
+would lose face
+
+@8111.1
+will be scolded by my lord
+
+@8112
+I am sorry. At this rate I {C8111}.
+
+@8112.1
+Are you making a fool of me? I cannot buy at such a price!
+
+@8112.2
+...What a shameful price. I shall not ask you again.
+
+@8112.3
+I am sorry, but I cannot accept such a price...
+
+@8113
+{0221} gold
+
+@8113.1
+, if you please. How does that sound?
+
+@8113.2
+\sis all I have. Can you not do something?
+
+@8113.3
+\swould still be no loss to you.
+
+@8113.4
+\sis what I would like. How about it?
+
+@8114
+Lord {020365} and I go back a long way... I will settle at that price.
+
+@8115
+Even so, that is a bit much... How about {021f} gold?
+
+@8116
+...I am sorry. I am a busy man... Please leave.
+
+@8117
+I see... It cannot be helped. Excuse me.
+
+@8117.1
+What a thickheaded fellow. If so, there is no point staying. Farewell.
+
+@8117.2
+How shameful. Nothing more to say, it is pointless...
+
+@8117.3
+No deal? It cannot be helped. I will take my leave.
+
+@8118
+{021a} cannot be sold.
+
+@8119
+Frankly, I have {0220} of {021a} here;
+
+@8119.1
+\sbuy it.
+
+@8119.2
+\sI want to sell it.
+
+@8120
+Frankly, it is {021a}
+
+@8120.1
+\sI want to sell.
+
+@8120.2
+\syou must buy.
+
+@8120.3
+\sI want you to buy.
+
+@8120.4
+\sI would like to sell.
+
+@8121
+Understood. Thank you for such a good price.
+
+@8121.1
+Oh, is that so? I will have the goods ready at once. Gold first.
+
+@8121.2
+Good, good. At that price I am satisfied.
+
+@8121.3
+Understood. I will arrange for the goods at once.
+
+@8122
+I am sorry. Please consider this matter closed.
+
+@8122.1
+Are you mocking me? At such a price I would lose heavily.
+
+@8122.2
+...What a shameful price. I will not deal with you. I am leaving.
+
+@8122.3
+...I cannot accept. Forget this deal. Farewell.
+
+@8123
+{0221} gold
+
+@8123.1
+, if you please. How does that sound?
+
+@8123.2
+\sor nothing will satisfy me. Can you not do something?
+
+@8123.3
+\swould still be no loss to you.
+
+@8123.4
+\sis what I would like. How about it?
+
+@8124
+Select the corps whose supplies will change.
+
+@8125
+Supplies cannot be transported unless the corps commander's castle is linked by a supply line.
+
+@8126
+There is only one corps.
+
+@8127
+You have no supplies to transport.
+
+@8128
+No corps has been selected.
+
+@8129
+Supplies were transported.
+
+@8130
+Needs must
+
+@8130.1
+, I fear...
+
+@8130.2
+, you know.
+
+@8130.3
+, as they say.
+
+@8130.4
+, I suppose...
+
+@8131
+The people will grieve...
+
+@8131.1
+The people will surely grieve...
+
+@8131.2
+The common folk will be in tears.
+
+@8131.3
+The people will grieve, I think...
+
+@8132
+You cannot levy any more.
+
+@8133
+Levied {021f} rice. Support fell by {0220}.
+
+@8134
+Levied {021f} rice. Support fell in every castle.
+
+@8135
+How much will you levy?
+
+@8136
+No goods to trade have been entered.
+
+@8137
+The supplies have not been changed.
+
+@8138
+Lord {020364}, {020164} has found out that we used {021a} against them.
+
+@8139
+Lord {020164}, it seems that {020264} of the {020365} clan has used {021a} against us.
+
+@8140
+Someone seems to be visiting {020164}.
+
+@8140.1
+Target Castle Target Officer
+
+@8141
+This castle has no officer to incite.
+
+@8142
+No target castle has been entered.
+
+@8143
+{021a} cannot be incited.
+
+@8144
+Lord {020164}, {020264} has defected to another clan.
+
+@8145
+{020164} has become a retainer.
+
+@8146
+{020164} promised to defect.
+
+@8147
+It seems {020264} of the {020365} clan is visiting {020164}.
+
+@8148
+{020164} fled the {020365} clan and joined the {020265} clan.
+
+@8149
+{020164} of the {020365} clan, who went to the {020265} clan to incite defection, was lured away instead.
+
+@8150
+{020164} flatly refused the invitation to defect.
+
+@8151
+you
+
+@8151.1
+Lord {020265}
+
+@8151.2
+you
+
+@8152
+Lord {020265}
+
+@8152.1
+you
+
+@8153
+Lord {020265}
+
+@8153.1
+you
+
+@8154
+you
+
+@8154.1
+Lord {020265}
+
+@8154.2
+yourself
+
+@8155
+said
+
+@8155.1
+said
+
+@8155.2
+stated
+
+@8155.3
+said
+
+@8156
+perhaps
+
+@8156.1
+maybe
+
+@8156.2
+perhaps
+
+@8156.3
+maybe
+
+@8156.4
+maybe
+
+@8157
+In that case,
+
+@8157.1
+Then,
+
+@8157.2
+Well then,
+
+@8157.3
+Well then,
+
+@8157.4
+So,
+
+@8158
+allegiance
+
+@8158.1
+allegiance
+
+@8158.2
+fealty
+
+@8159
+will you
+
+@8159.1
+will you
+
+@8159.2
+would you
+
+@8159.3
+shall you
+
+@8159.4
+will you
+
+@8160
+If you must serve someone anyway, do you not think I am better than {020466}?
+
+@8160.1
+Serving the {020465} clan will do {C8154} no good.
+
+@8161
+True, my lord does not make much use of me...
+
+@8161.1
+It is as {C7} {C8155}, {C8156}...
+
+@8162
+Even leaning in your favour, I cannot think Lord {020266} surpasses my lord.
+
+@8162.1
+You tell me to change sides? {C151}, laughable.
+
+@8163
+{C151}, but more than that, is it not {C7} who is discontent with {020365}?
+
+@8164
+Would you consider taking service anew?
+
+@8164.1
+{C8157} you will come over to the {020365} clan
+
+@8164.2
+, won't you?
+
+@8164.3
+, will you?
+
+@8164.4
+, then?
+
+@8164.5
+, I take it?
+
+@8164.6
+, is that right?
+
+@8165
+That is only because your eyes are clouded, {C5}. Look at the truth properly!
+
+@8165.1
+No matter what, you will not lend the {020365} clan your strength
+
+@8165.2
+... is that so.
+
+@8165.3
+... I see.
+
+@8165.4
+... so be it.
+
+@8165.5
+... is that so.
+
+@8165.6
+... then so be it.
+
+@8166
+...True, I am not content with my present treatment... {020465}
+
+@8166.1
+\sshall have my allegiance.
+
+@8166.2
+\sclan -- shall I stake my fate on it?
+
+@8166.3
+\sshall have my allegiance!
+
+@8166.4
+\swill have my cooperation.
+
+@8166.5
+\sclan will have my strength.
+
+@8167
+At the very least it is far more comfortable than with the {020465}.
+
+@8167.1
+{020464} is no vessel to match me.
+
+@8167.2
+There is no comparing my lord with a lowly sort like {020465}.
+
+@8167.3
+Stay? I am nothing without the {020365} clan.
+
+@8167.4
+Unfortunately I am the most loyal man of the {020365} clan.
+
+@8168
+From now on Lord {020365} is my master. Until the appointed day,
+
+@8168.1
+\splease wait for me.
+
+@8168.2
+\swait with your neck stretched long.
+
+@8168.3
+\spray wait for me.
+
+@8168.4
+\splease wait a while.
+
+@8168.5
+\swait a while.
+
+@8169
+I will leave the {020465} clan right now, so please show me the way.
+
+@8170
+I understand from how Lord {020265} has acted so far... Please leave...
+
+@8170.1
+It is the same as {C7} not changing {C8158}.
+
+@8171
+{C154}, {C8159} serve our house? I am most grateful.
+
+@8172
+It seems we both have firm loyalty to our own houses.
+
+@8172.1
+Officer Target Castle Target Officer Goal Castle
+
+@8173
+No {021a} has been entered.
+
+@8174
+There are no target castles.
+
+@8175
+No officer can carry out {021a}.
+
+@8176
+{020164} cannot carry out {021a}.
+
+@8177
+This castle has no target officers.
+
+@8178
+This plot does not need it.
+
+@8179
+There is no castle to choose as the goal.
+
+@8180
+Lord {020164}, the people of {021a} are fleeing and the population has become {021f}.
+
+@8181
+Lord {020164}, strange rumours have spread in {021a}. Support fell to {021f}.
+
+@8182
+Lord {020164}, I sense unrest in {021a}. Perhaps a prelude to an uprising...
+
+@8183
+Lord {020164}, {020264} was fed strange rumours and loyalty fell to {021f}.
+
+@8184
+Lord {020164}, a grave matter... {020264} was assassinated by {020364}.
+
+@8184.1
+{020264} was assassinated by {020364}.
+
+@8185
+Lord {020164}, someone seems to have set fire to {021a}.
+
+@8186
+But it was put out quickly and no great harm was done.
+
+@8187
+The fire was slow to be put out and part of the castle wall burned down.
+
+@8188
+Disaster! The fire has leapt to the castle town and become a blaze.
+
+@8189
+The people are flowing out of {021a} into {021b}.
+
+@8190
+Succeeded in luring people to {021b}; the population of {021a} is now {021f}.
+
+@8191
+Unrest has spread among the people of {021a}. Support became {021f}.
+
+@8192
+Something unsettling is spreading in {021a}. They seem to be plotting an uprising.
+
+@8193
+{020264} harbours doubts about {020164}.
+
+@8194
+The {020165} clan's {021a} has slain {020264}!
+
+@8195
+Set fire to {021a} and burned down a corner of it.
+
+@8196
+The fire set in {021a} has leapt to the castle town and become a blaze.
+
+@8197
+Succeeded in turning the {020265} corps' eyes toward {021b}.
+
+@8198
+Unfortunately the people could not be stirred.
+
+@8199
+Failed to mislead the people of {021a}.
+
+@8200
+{020264}'s trust in {020164} was firm.
+
+@8201
+{020264} was formidable and the kill failed.
+
+@8202
+To think Lord {020364} was cut down in return...
+
+@8203
+Set fire to {021a}, but no damage resulted.
+
+@8204
+Could not turn the {020265} corps' spearhead aside.
+
+@8205
+with poison by
+
+@8205.1
+in a night attack by
+
+@8206
+{020264} of the {020465} clan was killed {C8205} {020164} of the {020365} clan.
+
+@8207
+{020164} of the {020365} clan tried to assassinate {020264} of the {020465} clan, but was struck down instead and died.
+

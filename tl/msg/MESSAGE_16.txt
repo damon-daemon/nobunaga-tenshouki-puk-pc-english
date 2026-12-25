@@ -1,0 +1,300 @@
+@16000
+Izumi-no-kami Kanesada
+
+@16001
+A sword by Kanesada, a smith of Seki in Mino, said to have been used by Takeda Nobutora in his youth. Sword lovers rank him with Seki no Magoroku, and his blades have been prized since old times.
+
+@16002
+Heshikiri
+
+@16003
+The sword of Oda Nobunaga. A tea server fled under a shelf, and Nobunaga pressed the blade through shelf and man alike, hence the name. It went from Nobunaga to Hideyoshi, then to Kuroda Nagamasa.
+
+@16004
+Urizane Sword
+
+@16005
+A favourite sword of Uesugi Kenshin, said to have been given to him by Emperor Go-Nara when he went up to Kyōto and visited the court. It is one of the "35 Blades of Kagekatsu" treasured by Uesugi Kagekatsu.
+
+@16006
+Kagehide
+
+@16007
+A favourite sword of Date Masamune. In the Korean campaign he chased a fleeing general and split his head in two, and the blade went on to cut the horse's saddle. So it is also called "Saddle Cutter".
+
+@16008
+Kaijōtō
+
+@16009
+A favourite sword of Uesugi Kenshin: a blade by Kunimune of Bizen hidden in a natural staff some 5 shaku long. Kenshin is said to have climbed with it on his pilgrimage to Mt. Kōya.
+
+@16010
+Hoshizukiyo Masamune
+
+@16011
+The sword Takeda Shingen wore at Kawanakajima, said to be a gift from the Shogun Ashikaga Yoshiteru. After the fall of the Takeda it went to Matsudaira Tadateru, and then to the Tokugawa of Mito.
+
+@16012
+Raikiri
+
+@16013
+The sword of Tachibana Dōsetsu, first called "Chidori". When lightning struck, he cut at what looked like the thunder god. He lost the use of his legs but lived, and so named it "Lightning Cutter".
+
+@16014
+Amakuni
+
+@16015
+A sword of the Yamanouchi Uesugi, the Kantō Kanrei, by Amakuni, a smith of Yamato called the "father of the Japanese sword". Uesugi Norimasa gave it to Uesugi Kenshin along with the post of Kantō Kanrei.
+
+@16016
+Takenomata Kanemitsu
+
+@16017
+A sword of Uesugi Kenshin, said to have been worn at Kawanakajima. It was later presented to Toyotomi Hideyoshi. After the siege of Ōsaka a ronin carried it off, and it was never seen again.
+
+@16018
+Bizen Osafune Kanemitsu
+
+@16019
+Said to have been the sword of Takeda Nobutora. It is by Kanemitsu, a smith of Osafune in Bizen. The first Kanemitsu was such a master that he is counted among the "Ten Disciples of Masamune".
+
+@16020
+Tonbogiri
+
+@16021
+The long spear used all his life by Honda Tadakatsu, the fierce general praised as "too good for Ieyasu". A dragonfly that landed on the blade was cut in two at once, hence the name "Dragonfly Cutter".
+
+@16022
+Nihongō
+
+@16023
+A spear that Hideyoshi gave Fukushima Masanori on the Odawara campaign. Mori Tahei, a retainer of Kuroda Nagamasa, won it by drinking, so it is also "Nomitori". The tale is sung in "Kuroda Bushi".
+
+@16024
+Single-Hook Spear
+
+@16025
+A favourite spear of Katō Kiyomasa. When he hunted a tiger in the Korean campaign, it is said to have bitten off one of the hooks at the sides of the spear, leaving only a single hook.
+
+@16026
+Cross-Bladed Spear
+
+@16027
+A spear said to have been used by Katō Kiyomasa at Shizugatake. Hooked blades point down from both sides of its double-edged head. One is said to have broken on a foe in the Amakusa uprising.
+
+@16028
+Omodaka Spear
+
+@16029
+A type of spear in common use in the Sengoku period. Small blades are set on both sides of the head, pointing the opposite way to those of a cross-bladed spear.
+
+@16030
+Black Lacquer Five-Plate
+
+@16031
+Armour by the Myōchin of Kamakura in Sagami, called "Yukinoshita-dō" after the place. Date Masamune and his retainers were fond of it, so it is also known as "Sendai-dō".
+
+@16032
+Gold-Scale Many-Colour Armour
+
+@16033
+A dō-maru of gilded scales laced with cords of four colours. It was one of the gifts Oda Nobunaga sent to seek an alliance with Uesugi Kenshin, on learning that Takeda Shingen was marching west.
+
+@16034
+Gold Lacquer Armour
+
+@16035
+Armour covered all over in gold. Tokugawa Ieyasu is said to have worn it at the time of Okehazama, when Imagawa Yoshimoto ordered him to bring supplies into Ōdaka Castle in Owari.
+
+@16036
+Blue Hinomaru Armour
+
+@16037
+Armour with a great rising sun in blue cord at the centre of its dō-maru. Tokugawa Ieyasu took it when Ōsaka Castle fell and gave it to his son Yoshinao. It was then handed down by the Tokugawa of Owari.
+
+@16038
+Smoked-Leather Sugake Armour
+
+@16039
+Armour said to have been owned by Uesugi Kenshin. The surface of the helmet is gilded. The sleeves with it come from another suit, and are said to have been a gift from Oda Nobunaga.
+
+@16040
+White-Laced Sugake Armour
+
+@16041
+Armour said to have been given to Date Masamune by Toyotomi Hideyoshi after the Odawara campaign. Its notched, lacquered scales are covered in silver leaf and laced with white cord.
+
+@16042
+Red-Laced Small Haramaki
+
+@16043
+Said to be the first armour Tokugawa Ieyasu wore. Imagawa Yoshimoto is said to have had it made in Nara for his son Ujizane or for Ieyasu. Fine black scales are laced with crimson cord.
+
+@16044
+Blue-Laced Red-Hem Armour
+
+@16045
+Armour that Toyotomi Hideyoshi gave to Wakizaka Yasuharu. The "hem" is the skirt of the armour. Its great feature is that both body and skirt use raised scales of lacquer over iron plate.
+
+@16046
+Ladder Two-Plate Cuirass
+
+@16047
+Armour owned by Sanada Masayuki, and much like that of Takenaka Hanbei. It is a typical leather-covered cuirass of the Momoyama period, with a ladder drawn at the centre of the body.
+
+@16048
+Nanban Cuirass Armour
+
+@16049
+Armour brought by the Europeans. The "modern armour" of the Sengoku period took its cue from such suits, and was made to let men move quickly and fight better in groups.
+
+@16050
+Matsukaze
+
+@16051
+The beloved horse of Maeda Keiji. Uncommonly fast, fearless and superb in battle, it was so big that it ran with ease even with the huge Keiji on its back. No one knows if it really existed.
+
+@16052
+Taishaku Kurige
+
+@16053
+The beloved horse of Katō Kiyomasa. Taishaku is Taishakuten, a god who guards Buddhism with Bonten. It was a big horse, 6 shaku 3 sun tall, when the average of the age was about 4 shaku.
+
+@16054
+Hōjō Tsukige
+
+@16055
+The beloved horse of Uesugi Kenshin. "Tsukige" is a coat colour, a grey with a touch of red. In the Sengoku period it was called "kamō", and a horse with a black muzzle was called "sen".
+
+@16056
+Kurokumo
+
+@16057
+The beloved horse of Takeda Shingen. It was so fierce that even Shingen's doubles could not ride it. Shingen always took two or three spare horses with him to war.
+
+@16058
+Hoshizaki
+
+@16059
+A horse that Toyotomi Hideyoshi gave to his retainer Tomita Tomonobu. In the battle of Komaki and Nagakute, Tomonobu went to Oda Nobukatsu as an envoy and did much to bring about peace.
+
+@16060
+Polka-Dot Jinbaori
+
+@16061
+A surcoat said to have been owned by Date Masamune. Dots of five colours, large and small, are scattered on imported purple wool. The Date crest is sewn on the back in gold thread.
+
+@16062
+Lightning Maki-e Saddle
+
+@16063
+A saddle said to have been owned by Sanada Nobuyuki. Its great feature is the maki-e on its surface, which looks like the woven pattern of silk cloth. The surface is finished with lacquer.
+
+@16064
+Brocade Jinbaori
+
+@16065
+A surcoat said to have been owned by Kuroda Nagamasa. As the name says, the whole surcoat is sewn with gold thread. It is now kept in the Fukuoka Art Museum.
+
+@16066
+Reed Maki-e Saddle
+
+@16067
+A saddle said to have been owned by Toyotomi Hideyoshi. It is decorated with maki-e, a technique unique to Japan. Another maki-e saddle, said to have been Ōtomo Sōrin's, also survives.
+
+@16068
+Crossed-Sickle Crest Jinbaori
+
+@16069
+A surcoat said to have been owned by Kobayakawa Hideaki. Two big crossed sickles are drawn on "rasha", a woollen cloth that was imported from Portugal from the end of the Muromachi period.
+
+@16070
+Tale of Genji
+
+@16071
+A long tale by Murasaki Shikibu, a lady writer of the Heian period, of the life of Hikaru Genji at court. Superb in structure and its portrayal of feelings, it had a boundless influence on later literature.
+
+@16072
+Tales of Ise
+
+@16073
+A tale told in poems about the loves of one man, written in the middle of the Heian period. Its hero is said to be modelled on Ariwara no Narihira, famed as one of the handsomest men of the age.
+
+@16074
+Kokin Wakashū
+
+@16075
+Japan's first imperial anthology of poetry, compiled by Ki no Tsurayuki and others for Emperor Daigo. The passing on of its secrets from master to pupil is called "Kokin Denju".
+
+@16076
+Tale of the Heike
+
+@16077
+A war tale of the rise and fall of Taira no Kiyomori and his clan. It was chanted to music by lute priests. Its opening line, "The sound of the Gion Shōja bells", is famous.
+
+@16078
+Taiheiki
+
+@16079
+A war tale of the strife between the Northern and Southern Courts, told from the Southern side. Warlords read it as a book of tactics. Kikkawa Motoharu is known to have copied it all out in camp.
+
+@16080
+Kojiki
+
+@16081
+The first history compiled in Japan. It tells how the land was united, from the age of the gods to the reign of Empress Suiko. The "Heavenly Rock Cave" is one of its best-known tales.
+
+@16082
+The Art of War
+
+@16083
+A Chinese book of war, one of the Seven Military Classics, and famous as the one warlords loved best. The "Fūrin Kazan" on Takeda Shingen's banner is a quotation from Sunzi.
+
+@16084
+Six Secret Teachings
+
+@16085
+The Liu Tao, a Chinese book of war, one of the Seven Military Classics. It gathers old sayings on politics, tactics and strategy in six volumes. A "tao" is a leather bag for keeping books of war.
+
+@16086
+Three Strategies
+
+@16087
+A Chinese book of war, one of the Seven Military Classics, known for short as the "Sanryaku". It sets out the rules of politics, command and strategy in three volumes. With the Liu Tao it makes up the "Rikutō Sanryaku".
+
+@16088
+Romance of the Three Kingdoms
+
+@16089
+A long novel that runs from the Peach Garden Oath to the uniting of China under the Western Jin. It follows the official history, but adds many popular tales to make the story more exciting.
+
+@16090
+Records of the Historian
+
+@16091
+A history by Sima Qian, a historian who served Emperor Wu of the Former Han. One of the 24 Histories, it covers China from ancient times to Emperor Wu in 130 volumes.
+
+@16092
+Water Margin
+
+@16093
+The tale of 108 heroes and rogues, demon kings reborn, who are led by fate to gather at Liangshan Marsh, and perish. It is one of the Four Great Novels of China.
+
+@16094
+Divine Comedy
+
+@16095
+A religious poem by the Italian poet Dante. It tells of the author's own journey through a vision of the Last Judgement, from Hell (Inferno) to the eternal Heaven (Paradiso).
+
+@16096
+The Travels of Marco Polo
+
+@16097
+The travels of the Italian Marco Polo, telling what he saw and heard in Yuan China. It was the first to tell Europe of Japan, which it called "a land rich in gold and pearls".
+
+@16098
+Aesop's Fables
+
+@16099
+A translation of Aesop's Fables, by an unknown hand. It was printed on the press that the missionary Valignano brought to Japan. The text is spoken Japanese, written in Roman letters.
+

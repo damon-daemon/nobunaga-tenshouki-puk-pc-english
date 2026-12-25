@@ -1,0 +1,34 @@
+# Never commit Koei's data: game files, extracted text, dumps, build output
+orig/
+script/
+build/
+release/
+dump/
+*.s5
+*.S5
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.tte
+*.TTE
+*.xdelta
+*.wav
+*.WAV
+hook/dict.h
+
+# Local environment and AI-session notes
+.venv/
+__pycache__/
+*.pyc
+CLAUDE.md
+notes/
+
+# Claude Code local state
+.claude/
+
+# This project
+*.N6P
+*.NB6
+*.95
+*.PAK

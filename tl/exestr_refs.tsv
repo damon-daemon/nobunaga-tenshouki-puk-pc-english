@@ -1,0 +1,1423 @@
+# TENSHOU.EXE strings (tools/exestr.py survey): VA<TAB>slot<TAB>flags<TAB>refs (VA:kind)
+4b8308	4	ARR	
+4b8a08	4	ARR	
+4b8c08	4	ARR	
+4bad00	8	-	4bad68:ptr
+4bad08	8	-	4bad64:ptr,4d1afc:ptr
+4bad10	8	-	42fab6:push,4bad60:ptr
+4bad18	8	-	4bad58:ptr,4bb3bc:ptr
+4bad20	8	-	41854d:push,4bad54:ptr
+4bad28	8	-	42fa7e:push,4bad50:ptr
+4bad30	4	-	4bad4c:ptr
+4bad34	4	-	492f40:push,4bad48:ptr
+4bad38	4	-	40d094:push,4bad44:ptr,4bfa54:ptr,4cb1d8:ptr,4cb67c:ptr,4cbba4:ptr
+4bad3c	4	-	40d052:push,49e174:mov,4bad40:ptr,4bfa50:ptr,4cb1a8:ptr,4cb678:ptr,4cbb74:ptr
+4bad6c	8	-	40114a:push,414932:push,41771e:push,4181f5:push,41a3e9:push,42ee65:push,436ce6:push,4450e1:push,45536b:push,45f668:push,4717d8:push,4751bc:push,478787:push,496e3e:push,49dcdf:push,4a10c9:push,4a9d69:push
+4bad74	8	-	401125:push,4176f9:push,4181cd:push,41a3c1:push,42ee46:push,436caf:push,4450bc:push,455346:push,45f63e:push,4717a1:push,47517b:push,47875f:push,496e16:push,49dcb1:push,4a10a9:push,4a305e:push,4a9d46:push
+4bad84	12	-	40145e:push,42f282:push
+4bad90	8	-	4014ef:push,4931b9:mov,4bbd20:ptr,4c8f7c:ptr
+4bad98	12	-	4014b6:push,402080:push,43974b:mov
+4bada8	8	-	401601:push
+4badb4	8	-	401a33:push,401aa0:push
+4badbc	8	-	401dbc:mov,4228d4:push,4d1204:ptr
+4badc4	8	-	401db5:mov,44fa5e:push,4bbdb0:ptr,4cb688:ptr,4d1200:ptr
+4badcc	12	-	401d85:push
+4badd8	8	-	401d5b:push,409088:push,4090de:push,40af0f:push,4bbd84:ptr,4cb160:ptr,4cbb2c:ptr,4d1660:ptr,4d2bbc:ptr
+4bade0	8	-	4baeac:ptr,4d2bb0:ptr
+4bade8	12	-	4baea8:ptr
+4badf4	8	-	4bae98:ptr,4baea4:ptr
+4badfc	12	-	4bae94:ptr
+4bae08	8	-	4bae90:ptr
+4bae10	12	-	41814e:push,45fb99:push,4bae8c:ptr,4baea0:ptr,4bc64c:ptr,4bfa58:ptr,4cf118:ptr,4d2ba8:ptr
+4bae1c	8	-	4bae88:ptr,4d12cc:ptr,4d1550:ptr
+4bae24	12	-	4bae84:ptr,4d1544:ptr
+4bae30	12	-	4bae80:ptr,4d1540:ptr
+4bae3c	12	-	4bae7c:ptr,4d153c:ptr
+4bae48	12	-	4bae78:ptr,4d1538:ptr
+4bae54	12	-	4bae74:ptr,4d1534:ptr
+4bae60	12	-	4bae70:ptr,4d1530:ptr
+4baf3c	44	-	402237:push
+4baf68	28	-	40243e:push,46f5a8:push
+4baf84	44	-	4023e4:push
+4bafb0	8	-	402314:movm,4bbdb8:ptr,4cd50c:ptr,4d12c8:ptr,4d152c:ptr
+4bafb8	8	-	4030d3:push,48e7bd:push
+4bafc0	40	-	40308d:push
+4bafe8	52	-	4049f6:push
+4bb01c	12	-	404884:push,404c9d:push,404d2d:push
+4bb028	8	-	4bb358:ptr
+4bb030	8	-	4bb354:ptr
+4bb038	8	-	4bb350:ptr
+4bb040	8	-	4bb33c:ptr
+4bb048	8	-	4bb338:ptr
+4bb050	8	-	4bb334:ptr
+4bb058	8	-	4bb330:ptr
+4bb060	8	-	4bb328:ptr,4cbea8:ptr
+4bb068	4	-	4bb324:ptr,4cbea4:ptr
+4bb06c	4	-	4bb320:ptr,4cb700:ptr,4cbea0:ptr
+4bb070	4	-	4bb31c:ptr,4cbe9c:ptr
+4bb074	8	-	4bb318:ptr,4cbe98:ptr
+4bb08c	8	-	4bb308:ptr,4cbe88:ptr
+4bb094	8	-	4bb2e8:ptr,4ca82c:ptr,4cbe70:ptr
+4bb09c	8	-	4bb2e4:ptr
+4bb0a4	8	-	4bb2e0:ptr
+4bb0ac	8	-	4bb2dc:ptr
+4bb0b4	8	-	4bb2d8:ptr
+4bb0bc	8	-	4bb2d0:ptr
+4bb0c4	8	-	4bb2cc:ptr
+4bb0cc	12	-	4bb2c8:ptr
+4bb0d8	12	-	4bb2c4:ptr
+4bb0e4	8	-	4bb2c0:ptr
+4bb0ec	8	-	4bb2bc:ptr
+4bb0f4	12	-	4bb2b8:ptr
+4bb100	12	-	4bb2b4:ptr
+4bb10c	12	-	4bb2b0:ptr
+4bb118	12	-	4bb2ac:ptr
+4bb124	12	-	4bb2a8:ptr
+4bb130	12	-	4bb2a4:ptr
+4bb13c	8	-	4bb2a0:ptr
+4bb144	8	-	4bb29c:ptr
+4bb14c	8	-	4bb298:ptr
+4bb154	8	-	4bb294:ptr
+4bb15c	8	-	4bb290:ptr
+4bb164	8	-	4bb28c:ptr
+4bb16c	8	-	4bb288:ptr
+4bb174	8	-	4bb284:ptr
+4bb17c	8	-	4bb280:ptr
+4bb184	8	-	4bb278:ptr,4ca824:ptr
+4bb18c	8	-	4bb274:ptr
+4bb194	8	-	4061c7:push,45c5fb:push,4bb270:ptr,4bb2ec:ptr,4ca828:ptr,4cbe74:ptr
+4bb250	36	MID	40572e:other
+4bb254	32	MID	406335:other
+4bb360	24	-	407f6c:push
+4bb378	4	-	406379:push
+4bb37c	4	-	406344:push
+4bb380	32	-	407f8f:push
+4bb3a0	8	-	4bb3e0:ptr,4d1b14:ptr
+4bb3a8	8	-	4bb3d4:ptr,4d1b08:ptr
+4bb3b0	4	-	4bb3c8:ptr,4bc8d0:ptr
+4bb408	8	-	40832d:mov,427c02:push,42851f:push,4cb220:ptr,4d12c0:ptr
+4bb410	12	-	408352:push
+4bb41c	12	-	408fcd:mov
+4bb428	12	-	408fc6:mov
+4bb434	8	-	41a8b0:mov,4bb544:ptr
+4bb43c	8	-	41a8a9:mov,4627bd:push,464530:push,4bb540:ptr
+4bb444	8	-	4bb53c:ptr
+4bb44c	8	-	4bb538:ptr
+4bb454	8	-	4bb530:ptr,4c90e4:ptr,4d141c:ptr,4d3144:ptr
+4bb45c	8	-	4bb52c:ptr,4bbdc0:ptr,4c90b4:ptr,4d140c:ptr,4d3134:ptr
+4bb464	8	-	4bb528:ptr,4bbdc8:ptr,4c909c:ptr,4d1404:ptr,4d312c:ptr
+4bb46c	8	-	4bb524:ptr
+4bb474	8	-	4bb520:ptr
+4bb47c	8	-	4bb51c:ptr,4bbd78:ptr,4d1328:ptr,4d14d0:ptr
+4bb484	8	-	4bb518:ptr,4c9090:ptr,4d1400:ptr,4d3128:ptr
+4bb48c	12	-	4bb510:ptr
+4bb498	12	-	4bb50c:ptr
+4bb4a4	12	-	4bb508:ptr
+4bb4b0	8	-	4bb504:ptr
+4bb4b8	12	-	4bb500:ptr
+4bb7b0	4	-	409191:push,492ecc:push,4be6b8:ptr,4d13e4:ptr,4d2bb8:ptr
+4bb88c	8	-	40cfe8:push
+4bb894	20	-	40d07d:push
+4bb8a8	4	-	40d0bb:push
+4bb8ac	4	-	40d227:push,40d2a7:push
+4bb8b0	8	-	40d36a:push,453c4d:push,45410a:push,454aa7:push,4c8f1c:ptr,4cb148:ptr,4d1184:ptr,4d11f4:ptr,4d1648:ptr
+4bb8b8	8	-	40d623:push
+4bb8c0	12	-	40d60d:push
+4bb8cc	8	-	40d5a5:push
+4bb8d4	8	-	40d54f:push
+4bb8dc	12	-	40d539:push
+4bb8e8	8	-	40d4f5:push
+4bb8f0	8	-	40d4ca:push,40d4ee:push
+4bb8f8	8	-	40d486:push
+4bb900	8	-	40d47f:push
+4bb908	8	-	40d45d:push
+4bb910	8	-	40d3e6:push
+4bb918	12	-	40d3cb:push
+4bb924	8	-	40d3ad:push,48b94c:push
+4bb92c	4	-	40d6e0:push,46c651:push,46d113:push,46d2d2:push,4c8f28:ptr,4d2dc4:ptr,4d3258:ptr
+4bb930	4	-	40d6cc:push,4d3264:ptr
+4bb934	8	-	40d6b8:push,4d3268:ptr
+4bb93c	4	-	40d6a4:push,4d325c:ptr
+4bb940	8	-	40d690:push,4d3260:ptr
+4bb94c	4	-	40da8a:mov,40dac0:mov,40daf6:mov,40db36:push
+4bb950	4	-	40db06:mov
+4bb954	4	-	40daff:mov
+4bb9b8	68	-	410b29:push
+4bb9fc	16	-	4109d3:push
+4bba0c	8	-	411b80:push
+4bba14	8	-	411a63:push
+4bba1c	8	-	411a50:push
+4bba24	8	-	411e1a:push
+4bba2c	8	-	411cf4:push
+4bba34	8	-	411ce1:push
+4bba3c	8	-	4131b9:push
+4bba44	8	-	413181:push,4131be:push
+4bba4c	8	-	41317c:push
+4bba54	8	-	413e68:push
+4bba5c	8	-	413e59:mov,4bf058:ptr
+4bba64	8	-	413e54:push,4bf05c:ptr
+4bba70	68	-	4142f8:push
+4bbab4	60	-	4141ba:push
+4bbaf0	56	-	41414c:push
+4bbb28	8	-	4140b7:movm
+4bbb30	8	-	414041:movm
+4bbb38	8	-	414093:movm,4d114c:ptr
+4bbb40	8	-	414068:movm
+4bbb48	8	-	413ffd:push
+4bbb50	8	-	413fee:mov,47f4f9:push
+4bbb58	8	-	413fe9:push,4bf0e8:ptr
+4bbb60	8	-	413fb9:movm,4d112c:ptr
+4bbb68	8	-	413f9a:movm,4d113c:ptr
+4bbb70	12	-	4bbf94:ptr
+4bbb7c	12	-	4bbf90:ptr
+4bbb88	12	-	414db1:push,4bbfa0:ptr,4cbc28:ptr
+4bbb94	12	-	414d41:push,4bbf9c:ptr,4cbc1c:ptr
+4bbba0	12	-	414c9d:push,495345:mov,4bbf98:ptr,4cbc10:ptr
+4bbbac	8	-	4bbf78:ptr
+4bbbb4	8	-	4bbf74:ptr
+4bbbbc	8	-	4bbf68:ptr,4bbf70:ptr,4ce62c:ptr
+4bbbc4	8	-	4bbdd0:ptr
+4bbbcc	8	-	4bbdcc:ptr,4c90d8:ptr,4d1418:ptr,4d3140:ptr
+4bbbd4	8	-	4bbdc4:ptr,4c90c0:ptr,4d1410:ptr,4d3138:ptr
+4bbbdc	8	-	4bbdbc:ptr,4c90a8:ptr,4d1408:ptr,4d3130:ptr
+4bbbe4	8	-	4bbdac:ptr,4c9078:ptr,4cb690:ptr
+4bbbec	8	-	45fdaa:push,4bbda8:ptr,4c906c:ptr,4cb68c:ptr,4d20ac:ptr
+4bbbf4	8	-	4bbd9c:ptr
+4bbbfc	8	-	4bbd98:ptr
+4bbc04	8	-	4bbd88:ptr,4bf9f0:ptr,4d16b4:ptr
+4bbc0c	8	-	45fc52:push,4932ff:mov,4bbd7c:ptr,4c9018:ptr,4d132c:ptr,4d14d4:ptr
+4bbc14	8	-	419059:mov,43077a:mov,45fd6c:push,49332d:mov,4bbd64:ptr,4c9060:ptr,4d3114:ptr
+4bbc1c	8	-	4932e6:mov,4bbd60:ptr,4bbda4:ptr,4c9054:ptr,4cb190:ptr,4cb664:ptr,4cb684:ptr,4cbb5c:ptr,4d1388:ptr,4d3110:ptr
+4bbc24	8	-	4932b0:mov,4bbd5c:ptr,4bbda0:ptr,4c9048:ptr,4cb178:ptr,4cbb44:ptr,4d1384:ptr,4d310c:ptr
+4bbc2c	8	-	493280:mov,4bbd58:ptr,4c903c:ptr,4d1380:ptr,4d3108:ptr
+4bbc34	8	-	4bbd44:ptr,4bbd80:ptr,4c9030:ptr
+4bbc3c	8	-	493257:mov,4bbd40:ptr,4c8fe8:ptr,4d1488:ptr
+4bbc44	8	-	45fcb0:push,493216:mov,4bbd3c:ptr,4c8fc4:ptr,4d1484:ptr
+4bbc4c	8	-	4931d2:mov,4bbd38:ptr,4c8fa0:ptr,4d1480:ptr
+4bbc54	8	-	4bbd1c:ptr,4d117c:ptr
+4bbc5c	8	-	4bbd18:ptr,4d1268:ptr,4d1508:ptr
+4bbc64	8	-	4bbd00:ptr,4bf9f4:ptr,4d16cc:ptr
+4bbc6c	8	-	4bbcfc:ptr,4bf9ec:ptr,4d1314:ptr,4d14c0:ptr,4d169c:ptr
+4bbc74	8	-	4bbcf8:ptr,4bf9e8:ptr,4d1684:ptr
+4bbc7c	8	-	4bbca0:ptr,4bbcc0:ptr,4bbce0:ptr
+4bbc84	8	-	4bbc9c:ptr,4bbcbc:ptr,4bbcdc:ptr,4ce5e0:ptr
+4bbc8c	8	-	4bbc98:ptr,4bbcb8:ptr,4bbcd8:ptr
+4bbf80	16	-	415af4:push
+4bbfa8	20	-	416239:mov
+4bbfc0	20	-	416244:mov
+4bbfd4	8	-	4148d6:push
+4bbfdc	8	-	41487f:push
+4bbfe4	12	-	414c43:push,4cbbf8:ptr
+4bbff0	44	-	414bfb:push
+4bc01c	20	-	414bbf:push
+4bc030	12	-	414fa5:push
+4bc03c	8	-	415402:push
+4bc044	12	-	4153ea:push
+4bc058	12	-	415538:push
+4bc064	16	-	4157ef:push
+4bc074	44	-	415bd7:push,415cb8:push,4a0dc8:push
+4bc0a0	52	-	415e00:push
+4bc0d4	48	-	415ddd:push
+4bc104	40	-	416368:push
+4bc12c	28	-	416354:push
+4bc148	32	-	4161b7:push
+4bc168	16	-	416191:push
+4bc178	8	-	41660d:push
+4bc180	16	-	4166fa:push
+4bc190	16	-	4166e4:push
+4bc1a0	12	-	4166a6:mov
+4bc1ac	12	-	41669f:mov,4d1528:ptr
+4bc1e0	24	-	417080:push,417282:push,417654:push,417676:push
+4bc1f8	36	-	416baf:push,416bef:push
+4bc2bc	32	-	4170b0:push
+4bc2dc	40	-	41708a:push
+4bc360	40	-	4173dc:push
+4bc388	32	-	4173d7:push
+4bc3bc	64	-	417595:mov
+4bc3fc	96	-	4175a3:mov
+4bc45c	52	-	417547:mov
+4bc490	40	-	417536:mov
+4bc4b8	108	-	417659:push
+4bc524	92	-	41767b:push
+4bc5a0	28	-	4179ef:push
+4bc5c0	12	-	417a64:mov
+4bc5cc	28	-	417c42:push
+4bc5e8	24	-	417bf4:push
+4bc600	8	-	418076:push,445b74:push,46105c:push
+4bc608	12	-	4184a1:push
+4bc614	24	-	418565:push
+4bc62c	8	-	418539:push
+4bc634	12	-	4bc650:ptr
+4bc640	8	-	4bc648:ptr
+4bc740	32	-	419070:push
+4bc760	16	-	4bc7e4:ptr
+4bc770	16	-	4bc7e0:ptr
+4bc780	20	-	4bc7dc:ptr
+4bc794	20	-	4bc7d8:ptr
+4bc7a8	12	-	4bc7d0:ptr,4bc7d4:ptr
+4bc7ec	12	-	41a5d2:push
+4bc7f8	8	-	41a5a8:push,422cbf:push,494dec:push,498f16:push,49df00:push,4a106f:push
+4bc800	12	-	41a538:push
+4bc80c	8	-	41a4e1:push
+4bc814	12	-	41a48d:push
+4bc824	8	-	41a869:push
+4bc82c	4	-	41a852:push
+4bc840	8	-	41ab7d:mov,49e84e:mov
+4bc848	12	-	41aeb1:push
+4bc854	16	-	41b304:push
+4bc884	16	-	41d036:push
+4bc894	4	-	4bc8fc:ptr,4d1d70:ptr
+4bc898	4	-	4bc8f8:ptr,4d1d6c:ptr
+4bc89c	4	-	4bc8f4:ptr,4d1d68:ptr
+4bc8a0	4	-	4bc8f0:ptr,4d1d64:ptr
+4bc8a4	4	-	4bc8ec:ptr,4d1d60:ptr
+4bc8a8	4	-	4bc8e8:ptr,4d1d5c:ptr
+4bc8ac	4	-	4bc8e4:ptr,4d1d58:ptr
+4bc8b0	4	-	4bc8e0:ptr,4d1d54:ptr
+4bc8b4	4	-	4bc8d8:ptr
+4bc8b8	4	-	4bc8d4:ptr,4cb704:ptr
+4bc8bc	4	-	4bc8cc:ptr
+4bc8c0	4	-	4bc8c8:ptr
+4be520	36	-	4233b6:push
+4be544	32	-	4233a1:push
+4be564	8	-	4be6e0:ptr
+4be56c	8	-	4be6dc:ptr
+4be574	8	-	4be6d8:ptr
+4be57c	8	-	4be6d0:ptr
+4be584	8	-	4be6cc:ptr
+4be58c	8	-	4be6c8:ptr
+4be594	12	-	4be6bc:ptr
+4be5a0	8	-	424e4e:movm,4be630:ptr,4be6c4:ptr
+4be5a8	12	-	424e40:movm,4be62c:ptr,4be6c0:ptr
+4be5b4	12	-	4be628:ptr
+4be5c0	16	-	4be620:ptr
+4be5d0	16	-	4be61c:ptr
+4be5e0	12	-	4be618:ptr
+4be638	20	-	42468e:push
+4be650	36	-	424899:push
+4be70c	36	-	4241ef:push
+4be730	20	-	42401f:push
+4be748	12	-	424e47:movm,49533e:mov,4cb13c:ptr
+4be754	12	-	424e39:movm
+4be760	8	-	424e32:movm,475d18:mov,4cbc04:ptr
+4be768	8	-	425475:push
+4be770	5	MID	427409:push,46d109:other
+4bee38	12	-	4279b3:push
+4bee44	12	-	42799a:push
+4bee50	44	-	427b7a:push
+4bee7c	8	-	427be6:push,4284fb:push,4cb154:ptr,4cbb20:ptr,4d1168:ptr,4d11f8:ptr
+4bee84	12	-	427bca:push,4284d7:push
+4bee90	12	-	427bae:push,4284b3:push
+4beea8	24	-	427f36:push
+4beec0	40	-	427ef3:push
+4beee8	20	-	427ea1:push
+4bef58	8	-	4bf13c:ptr
+4bef60	8	-	4bf130:ptr
+4bef68	8	-	4bf124:ptr
+4bef70	8	-	4bf118:ptr
+4bef78	8	-	4bf10c:ptr
+4bef80	8	-	4bf100:ptr
+4bef88	8	-	4bf0f4:ptr
+4bef90	8	-	4bf0dc:ptr
+4bef98	8	-	4bf0d0:ptr
+4befa0	8	-	4bf0c4:ptr
+4befa8	8	-	4bf0b8:ptr
+4befb0	8	-	4bf0ac:ptr
+4befb8	8	-	4bf0a8:ptr
+4befc0	8	-	4bf09c:ptr
+4befc8	8	-	4bf098:ptr
+4befd0	8	-	4bf08c:ptr
+4befd8	8	-	4bf088:ptr
+4befe0	8	-	4bf07c:ptr
+4befe8	8	-	4bf078:ptr
+4beff0	8	-	4bf06c:ptr
+4beff8	8	-	4bf068:ptr
+4bf000	8	-	48b6fe:push,4bf04c:ptr
+4bf008	8	-	48b703:push,4bf048:ptr
+4bf010	8	-	42c140:push,4bf03c:ptr
+4bf018	8	ARR	42c145:push,4bf038:ptr
+4bf020	4	ARR	
+4bf210	28	-	42bf31:push
+4bf22c	28	-	42be3e:push
+4bf248	8	-	42be10:mov
+4bf250	8	-	42c0e6:push
+4bf258	8	-	42c211:push
+4bf260	8	-	42c1fe:push
+4bf268	12	-	42dafa:push
+4bf278	7	-	44c1e5:mov,4785fa:push,479237:push,47944d:push
+4bf3a4	7	ARR	
+4bf408	7	ARR	
+4bf46c	7	ARR	
+4bf4d0	7	ARR	
+4bf5fc	7	ARR	
+4bf660	7	ARR	
+4bf6c4	7	ARR	
+4bf7f0	7	ARR	
+4bf854	7	ARR	
+4bf8b8	7	ARR	
+4bf980	7	ARR	
+4bfa20	24	-	42e706:push
+4bfa38	24	-	42e68d:push
+4bfa84	8	-	42f646:push
+4bfa8c	8	-	42f83c:mov
+4bfa94	8	-	42f82e:mov
+4bfa9c	8	-	430055:mov
+4bfaa4	12	-	43004c:mov
+4bfab0	8	-	4bfb90:ptr
+4bfab8	8	-	4bfb8c:ptr
+4bfac0	8	-	4bfb88:ptr
+4bfac8	8	-	4bfb84:ptr
+4bfad0	8	-	4bfb80:ptr
+4bfad8	8	-	4bfb7c:ptr
+4bfae0	8	-	4bfb78:ptr
+4bfae8	8	-	4bfb74:ptr,4cafcc:ptr
+4bfaf0	8	-	4bfb70:ptr
+4bfaf8	8	-	4bfb6c:ptr
+4bfb00	8	-	4bfb68:ptr
+4bfb08	8	-	4bfb64:ptr
+4bfb10	8	-	4bfb60:ptr
+4bfbf8	12	-	430793:push
+4bfc04	32	-	430acc:push
+4bfc24	16	-	433a34:push
+4bfc34	8	-	434717:push
+4c5f28	8	-	436c51:push,471743:push,49ed58:push,4a9dae:push
+4c5f2c	3	MID	43723a:other
+4c5f30	80	-	4370be:push
+4c5f88	12	-	436fdb:push
+4c5f94	16	-	436fab:push
+4c5fa8	7	-	4090ec:mov,4785a0:push,4791dd:push,4793f3:push
+4c5fcc	7	ARR	
+4c5ff0	7	ARR	
+4c6014	7	ARR	
+4c6038	7	ARR	
+4c605c	7	ARR	
+4c6080	7	ARR	
+4c60a4	7	ARR	
+4c60c8	7	ARR	
+4c60ec	7	ARR	
+4c6110	7	ARR	
+4c6134	7	ARR	
+4c6158	7	ARR	
+4c617c	7	ARR	
+4c61a0	7	ARR	
+4c61c4	7	ARR	
+4c61e8	7	ARR	
+4c620c	7	ARR	
+4c6230	7	ARR	
+4c6254	7	ARR	
+4c6278	7	ARR	
+4c629c	7	ARR	
+4c62c0	7	ARR	
+4c62e4	7	ARR	
+4c6308	7	ARR	
+4c632c	7	ARR	
+4c6350	7	ARR	
+4c6374	7	ARR	
+4c6398	7	ARR	
+4c63bc	7	ARR	
+4c63e0	7	ARR	
+4c6404	7	ARR	
+4c6428	7	ARR	
+4c644c	7	ARR	
+4c6470	7	ARR	
+4c6494	7	ARR	
+4c64b8	7	ARR	
+4c64dc	7	ARR	
+4c6500	7	ARR	
+4c6524	7	ARR	
+4c6548	7	ARR	
+4c656c	7	ARR	
+4c6590	7	ARR	
+4c65b4	7	ARR	
+4c65d8	7	ARR	
+4c65fc	7	ARR	
+4c6620	7	ARR	
+4c6644	7	ARR	
+4c6668	7	ARR	
+4c668c	7	ARR	
+4c66b0	7	ARR	
+4c66d4	4	ARR	
+4c66f8	7	ARR	
+4c671c	7	ARR	
+4c6740	7	ARR	
+4c6764	7	ARR	
+4c6788	7	ARR	
+4c67ac	7	ARR	
+4c67d0	7	ARR	
+4c67f4	7	ARR	
+4c6818	7	ARR	
+4c683c	7	ARR	
+4c6860	7	ARR	
+4c6884	7	ARR	
+4c68a8	7	ARR	
+4c68cc	7	ARR	
+4c68f0	7	ARR	
+4c6914	7	ARR	
+4c6938	7	ARR	
+4c695c	7	ARR	
+4c6980	7	ARR	
+4c69a4	7	ARR	
+4c69c8	7	ARR	
+4c69ec	7	ARR	
+4c6a10	7	ARR	
+4c6a34	7	ARR	
+4c6a58	7	ARR	
+4c6a7c	7	ARR	
+4c6aa0	7	ARR	
+4c6ac4	7	ARR	
+4c6ae8	7	ARR	
+4c6b0c	7	ARR	
+4c6b30	4	ARR	
+4c6b54	7	ARR	
+4c6b78	7	ARR	
+4c6b9c	7	ARR	
+4c6bc0	7	ARR	
+4c6be4	7	ARR	
+4c6c08	7	ARR	
+4c6c2c	7	ARR	
+4c6c50	7	ARR	
+4c6c74	7	ARR	
+4c6c98	7	ARR	
+4c6cbc	7	ARR	
+4c6ce0	7	ARR	
+4c6d04	7	ARR	
+4c6d28	7	ARR	
+4c6d4c	7	ARR	
+4c6d70	7	ARR	
+4c6d94	7	ARR	
+4c6db8	7	ARR	
+4c6ddc	7	ARR	
+4c6e00	7	ARR	
+4c6e24	7	ARR	
+4c6e48	7	ARR	
+4c6e6c	7	ARR	
+4c6e90	7	ARR	
+4c6eb4	7	ARR	
+4c6ed8	7	ARR	
+4c6efc	7	ARR	
+4c6f20	7	ARR	
+4c6f44	7	ARR	
+4c6f68	7	ARR	
+4c6f8c	7	ARR	
+4c6fb0	7	ARR	
+4c6fd4	7	ARR	
+4c6ff8	7	ARR	
+4c701c	7	ARR	
+4c7040	7	ARR	
+4c7064	7	ARR	
+4c7088	7	ARR	
+4c70ac	7	ARR	
+4c70d0	7	ARR	
+4c70f4	7	ARR	
+4c7118	7	ARR	
+4c713c	7	ARR	
+4c7160	7	ARR	
+4c7184	7	ARR	
+4c71a8	7	ARR	
+4c71cc	7	ARR	
+4c71f0	7	ARR	
+4c7214	4	ARR	
+4c7238	7	ARR	
+4c725c	7	ARR	
+4c7280	7	ARR	
+4c72a4	7	ARR	
+4c72c8	7	ARR	
+4c72ec	7	ARR	
+4c7310	4	ARR	
+4c7334	7	ARR	
+4c7358	7	ARR	
+4c737c	7	ARR	
+4c73a0	7	ARR	
+4c73c4	7	ARR	
+4c73e8	7	ARR	
+4c740c	7	ARR	
+4c7430	7	ARR	
+4c7478	7	ARR	
+4c749c	7	ARR	
+4c74c0	7	ARR	
+4c74e4	7	ARR	
+4c7508	7	ARR	
+4c752c	7	ARR	
+4c7550	7	ARR	
+4c7574	7	ARR	
+4c7598	7	ARR	
+4c75bc	7	ARR	
+4c75e0	7	ARR	
+4c7604	7	ARR	
+4c7628	4	ARR	
+4c764c	7	ARR	
+4c7670	7	ARR	
+4c7694	7	ARR	
+4c76b8	7	ARR	
+4c76dc	7	ARR	
+4c7700	7	ARR	
+4c7724	7	ARR	
+4c7748	7	ARR	
+4c776c	7	ARR	
+4c7790	7	ARR	
+4c77b4	7	ARR	
+4c77d8	7	ARR	
+4c77fc	7	ARR	
+4c7820	7	ARR	
+4c7844	7	ARR	
+4c7868	7	ARR	
+4c788c	7	ARR	
+4c78b0	7	ARR	
+4c78d4	7	ARR	
+4c78f8	7	ARR	
+4c791c	7	ARR	
+4c7940	7	ARR	
+4c82d0	7	ARR	
+4c8510	4	-	4c8c94:ptr
+4c8514	4	-	4c8c90:ptr
+4c8518	4	-	4c8c8c:ptr
+4c851c	4	-	4c8c88:ptr
+4c8520	4	-	4c8c84:ptr
+4c8524	4	-	4c8c80:ptr
+4c8528	4	-	4c8c7c:ptr,4cb71c:ptr
+4c852c	4	-	4c8c78:ptr,4cb718:ptr
+4c8530	4	-	4c8c74:ptr,4cb714:ptr
+4c8534	4	-	4c8c70:ptr,4cb710:ptr
+4c8e48	8	-	4c9108:ptr
+4c8e50	8	-	4c90fc:ptr,4d11a4:ptr
+4c8e58	8	-	4c90f0:ptr,4cbbd4:ptr
+4c8e60	8	-	4c90cc:ptr,4d1414:ptr,4d313c:ptr
+4c8e68	8	-	45f7ad:movm,4c9084:ptr
+4c8e70	8	-	45fc81:push,493346:mov,4c9024:ptr
+4c8e78	8	-	4c900c:ptr,4cb16c:ptr,4cbb38:ptr,4d16f0:ptr
+4c8e80	8	-	4c9000:ptr,4d3120:ptr
+4c8e88	8	-	4c8ff4:ptr,4d30f0:ptr
+4c8e90	8	-	4c8fdc:ptr,4d311c:ptr
+4c8e98	8	-	45fcdf:push,4c8fd0:ptr,4d30ec:ptr
+4c8ea0	8	-	4c8fb8:ptr,4d3118:ptr
+4c8ea8	8	-	4c8fac:ptr,4d30e8:ptr
+4c8eb0	8	-	49320a:mov,4c8f94:ptr,4d30f8:ptr
+4c8eb8	8	-	49324b:mov,4c8f88:ptr,4d148c:ptr,4d30fc:ptr
+4c8ec0	8	-	493144:mov,4c8f70:ptr
+4c8ec8	8	-	4c8f64:ptr
+4c8ed0	8	-	4c8f58:ptr,4d3104:ptr
+4c8ed8	8	-	4c8f4c:ptr
+4c8ee0	8	-	4c8f40:ptr,4cbb08:ptr,4d13d4:ptr
+4c8ee8	8	-	45fbc5:push,4c8f34:ptr
+4c8ef0	8	-	4a500b:push,4a5caa:push,4c8f10:ptr,4cb0f4:ptr,4d13b4:ptr,4d13d0:ptr,4d163c:ptr
+4c8ef8	8	-	4c8f04:ptr
+4c914c	4	ARR	
+4c92b8	4	ARR	
+4c9334	12	-	439752:mov
+4c9340	8	-	439740:mov
+4c9348	8	-	439739:mov
+4c9408	36	-	43b6e5:push
+4c942c	36	-	43b81a:push
+4c9628	8	-	43d8b8:push
+4c9630	8	-	43f45c:push
+4c9638	8	-	43f449:push
+4ca7d0	8	-	4ca844:ptr
+4ca7d8	8	-	4ca840:ptr
+4ca7e0	8	-	4ca83c:ptr
+4ca7e8	8	-	4ca838:ptr
+4ca7f0	8	-	4ca834:ptr
+4ca7f8	8	-	4ca830:ptr
+4ca800	8	-	4ca820:ptr
+4ca91c	12	-	43fc4f:push
+4ca928	4	-	43ff17:push
+4ca92c	8	-	4ca9ac:ptr
+4ca934	12	-	4ca9a8:ptr
+4ca940	16	-	4ca9a4:ptr
+4ca950	12	-	4ca9a0:ptr
+4ca95c	12	-	4ca99c:ptr
+4ca968	12	-	4ca998:ptr
+4ca9b0	3	MID	44087b:other,444388:other
+4ca9cc	4	ARR	
+4ca9e8	4	ARR	
+4caa04	4	ARR	
+4caa20	4	ARR	
+4caa3c	4	ARR	
+4caa58	4	ARR	
+4caa74	4	ARR	
+4caa90	4	ARR	
+4caaac	4	ARR	
+4caac8	4	ARR	
+4caae4	4	ARR	
+4cab00	4	ARR	
+4cab1c	4	ARR	
+4cab38	4	ARR	
+4cab54	4	ARR	
+4cab70	4	ARR	
+4cab8c	4	ARR	
+4caba8	4	ARR	
+4cabc4	4	ARR	
+4cabe0	4	ARR	
+4cabfc	4	ARR	
+4cac18	4	ARR	
+4cac34	4	ARR	
+4cac50	4	ARR	
+4cac80	4	-	440857:push
+4cac84	8	-	441d29:push
+4cac8c	12	-	44364e:push
+4cac98	8	-	445385:push
+4caca0	12	-	44536a:push
+4cacac	8	-	44534f:push
+4cacb4	12	-	4453a4:push
+4cacc0	12	-	44562b:movm
+4caccc	12	-	445922:movm
+4cacd8	20	-	4cad5c:ptr
+4cacec	8	-	4cacf8:ptr,4d20a8:ptr
+4cad60	20	-	446a96:mov
+4cad78	24	-	446a9d:mov
+4cada0	20	-	4466fd:push
+4cadb4	12	-	446879:mov
+4cadc0	12	-	446872:mov
+4cadcc	16	-	447079:push
+4caed8	104	-	44b1a9:push
+4caf40	8	-	44b16f:mov
+4caf48	12	-	44b3ab:push
+4caf80	4	-	44c1d7:push,44c4d9:push,4d1630:ptr
+4caf84	8	-	4cafd0:ptr
+4caf8c	8	-	4cafc8:ptr
+4caf94	8	-	4cafc4:ptr
+4caf9c	8	-	4cafc0:ptr
+4cafa4	8	-	4cafbc:ptr
+4cafac	8	-	4cafb8:ptr
+4cb018	8	-	44cc5a:push
+4cb020	8	-	44cf28:push
+4cb028	12	-	450359:push
+4cb060	12	-	4cb238:ptr,4cbbec:ptr
+4cb06c	12	-	4cb22c:ptr,4cbbe0:ptr
+4cb078	8	-	483a1f:mov,4cb214:ptr
+4cb080	8	-	4cb208:ptr
+4cb088	8	-	4cb1fc:ptr,4cbbc8:ptr
+4cb090	8	-	4cb1f0:ptr,4cbbbc:ptr,4d1720:ptr
+4cb098	8	-	4cb1e4:ptr,4cbbb0:ptr
+4cb0a0	8	-	4cb1cc:ptr,4cbb98:ptr
+4cb0a8	8	-	4cb1c0:ptr,4cbb8c:ptr,4d1714:ptr
+4cb0b0	8	-	4cb1b4:ptr,4cbb80:ptr
+4cb0b8	8	-	4cb19c:ptr,4cbb68:ptr,4d1708:ptr
+4cb0c0	8	-	4cb184:ptr,4cbb50:ptr,4d16fc:ptr
+4cb0c8	8	-	4cb130:ptr
+4cb0d0	8	-	4cb124:ptr,4d12b4:ptr
+4cb0d8	8	-	4cb118:ptr,4d12b0:ptr
+4cb0e0	8	-	4cb10c:ptr
+4cb0e8	8	-	4cb100:ptr,4d1160:ptr
+4cb478	12	-	45246a:mov
+4cb484	12	-	452463:mov
+4cb490	8	-	4cb740:ptr
+4cb498	8	-	4cb73c:ptr
+4cb4a0	8	-	4cb738:ptr
+4cb4a8	8	-	4cb730:ptr
+4cb4b0	8	-	4cb72c:ptr
+4cb4b8	8	-	4cb728:ptr
+4cb4c4	4	-	4cb708:ptr
+4cb4c8	4	-	4cb6fc:ptr
+4cb4cc	4	-	4cb6f8:ptr
+4cb4d0	8	-	4cb6f4:ptr
+4cb4d8	8	-	4cb6f0:ptr
+4cb4e0	12	-	4cb6ec:ptr
+4cb4ec	12	-	4cb6e8:ptr
+4cb4f8	12	-	4cb6e4:ptr
+4cb504	12	-	4cb6e0:ptr
+4cb510	12	-	4cb6dc:ptr
+4cb51c	12	-	4cb6d8:ptr
+4cb528	12	-	4cb6d4:ptr
+4cb534	12	-	4cb6d0:ptr
+4cb540	12	-	4cb6cc:ptr
+4cb54c	12	-	4cb6c8:ptr
+4cb558	12	-	4cb6c4:ptr
+4cb564	12	-	4cb6c0:ptr
+4cb570	12	-	4cb6bc:ptr
+4cb57c	12	-	4cb6b8:ptr
+4cb588	12	-	4cb6b4:ptr
+4cb594	12	-	4cb6b0:ptr
+4cb5a0	12	-	4cb6a4:ptr
+4cb5ac	8	-	4cb6a0:ptr
+4cb5b4	8	-	4cb69c:ptr,4d129c:ptr
+4cb5bc	8	-	4cb698:ptr,4d1298:ptr
+4cb5c4	4	-	49e180:mov,4cb680:ptr,4d1440:ptr
+4cb5c8	8	-	4cb674:ptr
+4cb5d0	8	-	4cb670:ptr
+4cb5d8	8	-	4cb66c:ptr
+4cb5e0	8	-	4cb668:ptr
+4cb5e8	8	-	4cb660:ptr
+4cb5f0	8	-	4cb65c:ptr
+4cb5f8	8	-	4cb658:ptr,4cb6a8:ptr
+4cb600	8	-	4cb654:ptr
+4cb608	8	-	4cb650:ptr
+4cb748	64	-	452c39:push
+4cb7dc	4	-	454a7d:push
+4cb7e0	8	-	4cb9f4:ptr,4d2074:ptr
+4cb7e8	8	-	4cb9f0:ptr,4d2070:ptr
+4cb7f0	8	-	4cb9ec:ptr,4d206c:ptr
+4cb7f8	8	-	4cb9e8:ptr,4d2068:ptr
+4cb800	8	-	4cb9e4:ptr,4d2064:ptr
+4cb808	8	-	4cb9e0:ptr,4d2060:ptr
+4cb810	8	-	4cb9dc:ptr,4d205c:ptr
+4cb818	8	-	4cb9d8:ptr,4d2058:ptr
+4cb820	8	-	4cb9d4:ptr,4d2054:ptr
+4cb828	8	-	4cb9d0:ptr,4d2050:ptr
+4cb830	8	-	4cb9cc:ptr,4d204c:ptr
+4cb838	8	-	4cb9c8:ptr,4d2048:ptr
+4cb840	8	-	4cb9c4:ptr,4d2044:ptr
+4cb848	8	-	4cb9c0:ptr,4d2040:ptr
+4cb850	8	-	4cb9bc:ptr,4d203c:ptr
+4cb858	8	-	4cb9b8:ptr,4d2038:ptr
+4cb860	8	-	4cb9b4:ptr,4d2034:ptr
+4cb868	8	-	4cb9b0:ptr,4d2030:ptr
+4cb870	8	-	4cb9ac:ptr,4d202c:ptr
+4cb878	8	-	4cb9a8:ptr,4d2028:ptr
+4cb880	4	-	4cb9a4:ptr,4d2024:ptr
+4cb884	8	-	4cb9a0:ptr,4d2020:ptr
+4cb88c	8	-	4cb99c:ptr,4d201c:ptr
+4cb894	8	-	4cb998:ptr,4d2018:ptr
+4cb89c	8	-	4cb960:ptr
+4cb8a4	8	-	4cb95c:ptr
+4cb8ac	8	-	4cb958:ptr,4d13f4:ptr
+4cb8b4	12	-	4cb8d8:ptr
+4cb8c0	8	-	4cb8d4:ptr
+4cb8c8	8	-	4cb8d0:ptr
+4cba18	12	-	45540f:push
+4cba24	24	-	455590:push
+4cba3c	12	-	455638:push
+4cba48	8	-	45561e:push
+4cba50	12	-	455d80:push
+4cba6c	12	-	456200:push
+4cba78	12	-	4567ff:movm
+4cba84	20	-	4567cd:push
+4cba98	12	-	4571d7:push
+4cbaa8	8	-	459403:push
+4cbab0	8	-	459548:push
+4cbab8	8	-	45952e:push
+4cbac0	8	-	459983:push
+4cbac8	8	-	45996f:push
+4cbad0	8	-	459947:push
+4cbad8	8	-	459924:push
+4cbae0	8	-	45ade3:push
+4cbae8	8	-	4cbb14:ptr
+4cbaf0	8	-	4cbafc:ptr
+4cbe38	12	-	45b6fd:mov
+4cbe44	12	-	45b6f6:mov
+4cbe60	8	-	4cbebc:ptr
+4cbe68	8	-	4cbeb8:ptr
+4cbec0	12	-	45c883:push
+4cbecc	16	-	45c852:push
+4cbedc	16	-	45c9ec:push
+4cbf7c	16	-	45e4be:push
+4cbf98	8	-	4cbfb4:ptr
+4cbfa0	12	-	4cbfb0:ptr
+4cc008	36	-	45faf5:push
+4cc02c	8	-	45fd8b:push
+4cc034	8	-	45fc23:push
+4cc03c	8	-	45fbf4:push
+4cc068	8	-	460aa1:push
+4cc090	12	-	46446e:push
+4cc0b0	8	-	464535:push,464562:push
+4cc0b8	12	-	462141:push
+4cc0c8	12	-	4620e3:push
+4cc0d4	12	-	4620bd:push
+4cc0e8	20	-	462278:push
+4cc0fc	8	-	46265d:push
+4cc104	16	-	46272a:push
+4cc114	8	-	462818:push
+4cc11c	16	-	462903:push
+4cc12c	20	-	4628da:push
+4cc140	8	-	463aef:push
+4cc148	12	-	46412b:push
+4cc154	12	-	4640f6:push
+4cc160	12	-	4640dc:push
+4cc16c	12	-	4640b0:push
+4cc178	20	-	46407a:push
+4cc18c	20	-	464047:push
+4cc1a0	12	-	464007:push
+4cc1ac	12	-	463f03:push
+4cc1c0	16	-	463e08:push,49404d:push
+4cc1d0	8	-	464166:push
+4cc1d8	12	-	4643ce:push,4d2db8:ptr
+4cc21c	12	-	4664ee:push
+4cc22c	16	-	467093:push
+4cc23c	16	-	4670ce:push
+4cc24c	12	-	467109:push
+4cc284	108	-	469bd2:push
+4cc2f0	8	-	4228e2:mov,47861e:push,479260:push,479476:push
+4cc314	8	ARR	
+4cc338	8	ARR	
+4cc35c	8	ARR	
+4cc380	12	ARR	
+4cc3a4	12	ARR	
+4cc3c8	8	ARR	
+4cc3ec	12	ARR	
+4cc410	12	ARR	
+4cc434	12	ARR	
+4cc458	12	ARR	
+4cc47c	8	ARR	
+4cc4a0	8	ARR	
+4cc4c4	8	ARR	
+4cc4e8	8	ARR	
+4cc50c	8	ARR	
+4cc530	8	ARR	
+4cc554	12	ARR	
+4cc578	12	ARR	
+4cc59c	12	ARR	
+4cc5c0	13	ARR	
+4cc5e4	12	ARR	
+4cc608	13	ARR	
+4cc62c	12	ARR	
+4cc650	12	ARR	
+4cc674	12	ARR	
+4cc698	12	ARR	
+4cc6bc	12	ARR	
+4cc6e0	12	ARR	
+4cc704	12	ARR	
+4cc728	12	ARR	
+4cc74c	12	ARR	
+4cc770	13	ARR	
+4cc794	12	ARR	
+4cc7b8	13	ARR	
+4cc7dc	8	ARR	
+4cc800	8	ARR	
+4cc824	8	ARR	
+4cc848	8	ARR	
+4cc86c	8	ARR	
+4cc890	12	ARR	
+4cc8b4	12	ARR	
+4cc8d8	8	ARR	
+4cc8fc	8	ARR	
+4cc920	8	ARR	
+4cc944	12	ARR	
+4cc968	12	ARR	
+4cc98c	8	ARR	
+4cc9b0	8	ARR	
+4cc9d4	8	ARR	
+4cc9f8	8	ARR	
+4cca1c	8	ARR	
+4cca40	8	ARR	
+4cca64	8	ARR	
+4cca88	8	ARR	
+4ccaac	8	ARR	
+4ccad0	8	ARR	
+4ccaf4	8	ARR	
+4ccb18	8	ARR	
+4ccb3c	8	ARR	
+4ccb60	8	ARR	
+4ccb84	8	ARR	
+4ccba8	8	ARR	
+4ccbcc	8	ARR	
+4ccbf0	8	ARR	
+4ccc14	8	ARR	
+4ccc38	8	ARR	
+4ccc5c	8	ARR	
+4ccc80	8	ARR	
+4ccca4	12	ARR	
+4cccc8	12	ARR	
+4cccec	12	ARR	
+4ccd10	8	ARR	
+4ccd34	8	ARR	
+4ccd58	8	ARR	
+4ccd7c	8	ARR	
+4ccda0	12	ARR	
+4ccdc4	8	ARR	
+4ccde8	12	ARR	
+4cce0c	12	ARR	
+4cce30	8	ARR	
+4cce54	8	ARR	
+4cce78	8	ARR	
+4cce9c	8	ARR	
+4ccec0	8	ARR	
+4ccee4	8	ARR	
+4ccf08	8	ARR	
+4ccf2c	8	ARR	
+4ccf50	8	ARR	
+4ccf74	8	ARR	
+4ccf98	8	ARR	
+4ccfbc	8	ARR	
+4ccfe0	8	ARR	
+4cd004	12	ARR	
+4cd028	8	ARR	
+4cd04c	8	ARR	
+4cd070	8	ARR	
+4cd094	8	ARR	
+4cd0b8	8	ARR	
+4cd0dc	8	ARR	
+4cd100	8	ARR	
+4cd124	8	ARR	
+4cd148	12	ARR	
+4cd16c	12	ARR	
+4cd190	12	ARR	
+4cd1b4	12	ARR	
+4cd1d8	12	ARR	
+4cd1fc	12	ARR	
+4cd220	12	ARR	
+4cd244	12	ARR	
+4cd268	12	ARR	
+4cd28c	12	ARR	
+4cd2b0	12	ARR	
+4cd2d4	12	ARR	
+4cd2f8	12	ARR	
+4cd31c	12	ARR	
+4cd340	12	ARR	
+4cd364	12	ARR	
+4cd388	12	ARR	
+4cd3ac	12	ARR	
+4cd3d0	12	ARR	
+4cd3f4	12	ARR	
+4cd418	8	ARR	
+4cd43c	8	ARR	
+4cd460	8	ARR	
+4cd484	8	-	4cd518:ptr
+4cd48c	8	-	4cd514:ptr
+4cd494	8	-	4cd510:ptr
+4cd49c	8	-	4cd508:ptr
+4cd4a8	28	-	469ee4:push,469fc4:push,469fee:push
+4cd4c8	12	-	46a5bb:mov
+4cd534	24	-	46b4ba:push
+4cd8dc	12	-	46dec3:push
+4cd8e8	12	-	46e052:push
+4cd8f4	16	-	46e3cd:push
+4cd904	8	-	46ea60:push
+4cd90c	12	-	46eb67:push
+4cd918	12	-	46ee6a:push
+4cd924	12	-	46ee44:push
+4cd930	40	-	46efd1:push
+4cd958	36	-	46efaa:push
+4cd97c	40	-	46ef83:push
+4cd9a4	32	-	46f0f3:push
+4cd9c4	40	-	46f0cc:push
+4cd9ec	40	-	46f0a5:push
+4cda14	56	-	46f33a:push
+4cda4c	4	-	46f2fd:mov,46f4ea:mov,47b240:mov
+4cda50	48	-	46f536:push
+4cda80	12	-	46fe67:push
+4cdb90	440	-	4ce734:ptr
+4cdd48	180	-	4ce730:ptr
+4cddfc	168	-	4ce72c:ptr
+4cdea4	136	-	4ce728:ptr
+4cdf2c	140	-	4ce724:ptr
+4cdfb8	152	-	4ce720:ptr
+4ce050	124	-	4ce71c:ptr
+4ce0cc	260	-	4ce718:ptr
+4ce1d0	168	-	4ce714:ptr
+4ce278	124	-	4ce710:ptr
+4ce2f4	196	-	4ce70c:ptr
+4ce3b8	208	-	4ce708:ptr
+4ce488	8	-	4ce6f8:ptr,4d1224:ptr
+4ce490	12	-	4ce6ec:ptr
+4ce49c	8	-	4ce6dc:ptr
+4ce4a4	8	-	4ce6d8:ptr
+4ce4ac	16	-	4ce6d0:ptr
+4ce4bc	8	-	4ce6c0:ptr
+4ce4c4	8	-	4ce6bc:ptr
+4ce4cc	16	-	4ce6b4:ptr
+4ce4dc	8	-	4ce6a4:ptr
+4ce4e4	8	-	4ce6a0:ptr
+4ce4ec	12	-	4ce698:ptr
+4ce4f8	12	-	4ce67c:ptr
+4ce504	8	-	4ce668:ptr,4ce684:ptr
+4ce50c	12	-	4ce660:ptr
+4ce518	8	-	4ce650:ptr
+4ce520	8	-	4ce64c:ptr
+4ce528	12	-	4ce644:ptr
+4ce534	8	-	4ce634:ptr
+4ce53c	12	-	4ce628:ptr
+4ce548	8	-	4ce614:ptr,4ce630:ptr
+4ce550	8	-	4ce610:ptr
+4ce558	12	-	4ce60c:ptr
+4ce564	16	-	4ce5f0:ptr
+4ce574	8	-	4ce5dc:ptr,4ce66c:ptr,4ce688:ptr
+4ce57c	8	-	4ce5d8:ptr
+4ce584	12	-	4ce5d4:ptr
+4ce590	8	-	4ce5c4:ptr,4ce5fc:ptr,4ce618:ptr
+4ce598	8	-	4ce5c0:ptr,4ce5f8:ptr
+4ce5a0	12	-	4ce5b8:ptr
+4ce64c	4	ARR	
+4ce738	76	-	4715eb:push
+4ce7a0	12	-	471a05:push
+4cee7c	24	-	475732:push
+4cee94	8	-	475d86:push
+4cee9c	8	-	475d11:mov
+4ceea4	52	-	475c9e:push
+4ceed8	56	-	475c75:push
+4cef10	40	-	475bf5:push
+4cef40	12	-	476844:push,476e48:push
+4cef4c	8	-	4767fe:push,476e05:push
+4cef54	4	-	476c5c:push,4d2dc8:ptr
+4cef58	16	-	476d48:push
+4cef68	40	-	476ef4:push
+4cf050	36	ARR	
+4cf074	16	-	478831:push
+4cf084	12	-	478a81:push
+4cf090	36	-	478a6d:push
+4cf0b4	16	-	4798e1:push
+4cf0c4	12	-	4798d4:mov
+4cf0d0	12	-	4798cd:mov
+4cf0dc	16	-	4798c6:mov
+4cf0ec	32	-	479d1e:push,49d5e7:push
+4cf10c	8	-	4cf11c:ptr
+4cf120	28	-	47b3ac:push
+4cf154	20	-	47a526:push
+4cf168	8	-	47a715:movm
+4cf170	8	-	47a70b:movm
+4cf178	24	-	47b26f:push
+4cf190	36	-	47b1e2:push
+4cf1b4	32	-	47b16f:push,47b212:push
+4cf1d4	32	-	47b140:push
+4cf1f4	24	-	47b04a:push
+4cfc3c	12	-	4d1570:ptr
+4cfc48	12	-	4d156c:ptr
+4cfc54	12	-	4d1568:ptr
+4cfc60	12	-	4d1564:ptr
+4cfc6c	12	-	4d1560:ptr
+4cfc78	8	-	4d155c:ptr
+4cfc80	12	-	4d1558:ptr
+4cfc8c	8	-	4d1548:ptr
+4cfc94	8	-	4d1520:ptr
+4cfc9c	12	-	4d151c:ptr
+4cfca8	12	-	4d1518:ptr
+4cfcb4	12	-	4d1514:ptr
+4cfcc0	12	-	4d1504:ptr
+4cfccc	12	-	4d1500:ptr
+4cfcd8	8	-	4d14fc:ptr
+4cfce0	12	-	4d14f8:ptr
+4cfcec	12	-	4d14f4:ptr
+4cfcf8	12	-	4d14f0:ptr
+4cfd04	8	-	4d14ec:ptr
+4cfd0c	12	-	4d14e8:ptr
+4cfd18	12	-	4d14e4:ptr
+4cfd24	12	-	4d14e0:ptr
+4cfd30	12	-	4d14dc:ptr
+4cfd3c	12	-	4d14d8:ptr
+4cfd48	12	-	4d14b4:ptr
+4cfd54	12	-	4d14b0:ptr
+4cfd60	16	-	4d14ac:ptr
+4cfd70	16	-	4d14a8:ptr
+4cfd80	12	-	4d14a4:ptr
+4cfd8c	16	-	4d14a0:ptr
+4cfd9c	12	-	4d149c:ptr
+4cfda8	12	-	4d1498:ptr
+4cfdb4	12	-	4d1494:ptr
+4cfdc0	12	-	4d1490:ptr
+4cfdcc	8	-	4d147c:ptr
+4cfdd4	12	-	4d1478:ptr
+4cfde0	8	-	4d1474:ptr
+4cfde8	12	-	4d1470:ptr
+4cfdf4	8	-	4d146c:ptr
+4cfdfc	8	-	4d1468:ptr
+4cfe04	8	-	4d1464:ptr
+4cfe0c	8	-	4d1460:ptr
+4cfe14	12	-	4d145c:ptr
+4cfe20	8	-	4d1458:ptr
+4cfe28	8	-	4d1454:ptr
+4cfe30	12	-	4d1450:ptr
+4cfe3c	8	-	4d144c:ptr
+4cfe44	8	-	4d1448:ptr
+4cfe4c	4	-	4d1444:ptr
+4cfe50	8	-	4d143c:ptr
+4cfe58	4	-	4d1438:ptr
+4cfe5c	8	-	4d1434:ptr
+4cfe64	8	-	4d1430:ptr
+4cfe6c	8	-	4d142c:ptr
+4cfe74	8	-	4d1428:ptr
+4cfe7c	8	-	4d1424:ptr
+4cfe84	8	-	4d1420:ptr
+4cfe8c	8	-	4d13fc:ptr
+4cfe94	8	-	4d13f8:ptr
+4cfe9c	8	-	4d13f0:ptr
+4cfea4	8	-	4d13ec:ptr
+4cfeac	8	-	4d13e8:ptr
+4cfeb4	8	-	4d13e0:ptr
+4cfebc	8	-	4d13d8:ptr
+4cfec4	8	-	4d13c8:ptr
+4cfecc	8	-	4d13c4:ptr
+4cfed4	8	-	4d13c0:ptr
+4cfedc	8	-	4d13bc:ptr
+4cfee4	8	-	4d13b8:ptr
+4cfef4	4	-	4d13a4:ptr
+4cfef8	4	-	4d13a0:ptr
+4cfefc	4	-	4d139c:ptr
+4cff00	4	-	4d1398:ptr
+4cff04	4	-	4d1394:ptr
+4cff08	4	-	4d1390:ptr
+4cff0c	12	-	493dbb:push,4d138c:ptr
+4cff18	8	-	4d1338:ptr
+4cff20	8	-	4d1334:ptr
+4cff28	8	-	4d1330:ptr
+4cff30	8	-	4d131c:ptr,4d14c8:ptr
+4cff38	8	-	4d1318:ptr,4d14c4:ptr
+4cff40	8	-	4d1310:ptr,4d14bc:ptr
+4cff48	8	-	4d12bc:ptr,4d1524:ptr
+4cff50	8	-	4d12b8:ptr
+4cff58	8	-	4d12a4:ptr
+4cff60	8	-	4d12a0:ptr
+4cff68	8	-	4d1290:ptr
+4cff70	8	-	4d128c:ptr
+4cff78	8	-	4d1288:ptr
+4cff80	8	-	4d1284:ptr
+4cff88	8	-	4d1280:ptr
+4cff90	8	-	4d127c:ptr
+4cff98	8	-	4d1278:ptr
+4cffa0	8	-	4d1274:ptr,4d13b0:ptr,4d13dc:ptr
+4cffa8	8	-	4d1270:ptr,4d1510:ptr
+4cffb0	8	-	4d126c:ptr,4d150c:ptr
+4cffb8	8	-	4d1254:ptr
+4cffc0	8	-	4d1250:ptr
+4cffd0	8	-	4d122c:ptr
+4cffd8	8	-	4d1228:ptr
+4cffe0	8	-	4d1220:ptr
+4cffe8	8	-	4d11fc:ptr
+4cfff0	8	-	4d11f0:ptr
+4cfff8	8	-	4d11a0:ptr
+4d0000	8	-	4d119c:ptr
+4d0008	8	-	4d1198:ptr
+4d0010	8	-	4d1194:ptr,4d12e0:ptr,4d14cc:ptr
+4d0018	8	-	4d1190:ptr
+4d0020	8	-	4d118c:ptr,4d154c:ptr
+4d0028	8	-	4d1188:ptr
+4d0030	8	-	4d1180:ptr
+4d0038	8	-	4d1178:ptr,4d14b8:ptr
+4d0040	8	-	4d1174:ptr
+4d0048	8	-	4d1170:ptr
+4d0050	8	-	4d116c:ptr
+4d0058	8	-	4d1164:ptr
+4d0060	4	-	4d115c:ptr
+4d0064	4	-	4d1158:ptr
+4d0068	4	-	4d1154:ptr
+4d006c	4	-	4d1150:ptr
+4d0070	8	-	4d1148:ptr
+4d0078	8	-	4d1144:ptr
+4d0080	8	-	4d1140:ptr
+4d0088	8	-	4d1138:ptr
+4d0090	8	-	4d1134:ptr
+4d0098	8	-	4d1130:ptr
+4d00a0	8	-	4d1128:ptr
+4d15a0	8	-	47cbd1:push
+4d15a8	8	-	47cb52:push
+4d15b0	8	-	4d175c:ptr
+4d15b8	8	-	4d1750:ptr
+4d15c0	8	-	4d1744:ptr
+4d15c8	8	-	4d1738:ptr
+4d15d0	8	-	4d172c:ptr
+4d15d8	8	-	4d16e4:ptr
+4d15e0	8	-	4d16d8:ptr
+4d15e8	8	-	4d16c0:ptr
+4d15f0	8	-	4d16a8:ptr
+4d15f8	8	-	4d1690:ptr
+4d1600	8	-	4d1678:ptr
+4d1608	8	-	4d166c:ptr
+4d1610	8	-	4d1654:ptr
+4d1618	8	-	4d1624:ptr
+4d192c	8	-	47e4d8:mov
+4d1934	8	-	47e4d1:mov
+4d1964	20	-	47eacb:push
+4d1978	16	-	47ec0e:push
+4d1988	44	-	47ebf2:push
+4d19b4	40	-	47f184:push
+4d19dc	8	-	47f520:push
+4d1a8c	12	-	482864:push
+4d1ad0	8	-	4d1af0:ptr
+4d1ad8	8	-	4d1ae4:ptr
+4d1b6c	12	-	483d3e:mov
+4d1b78	12	-	483d37:mov
+4d1b84	4	-	4d1d74:ptr
+4d1b88	4	-	486449:mov,4864df:mov,4d1d50:ptr
+4d1b8c	8	-	4d1d48:ptr
+4d1b94	8	-	4d1d44:ptr
+4d1b9c	8	-	4d1d40:ptr
+4d1ba4	8	-	4d1d3c:ptr
+4d1bac	8	-	4d1d38:ptr
+4d1bb4	8	-	4d1d34:ptr
+4d1bbc	8	-	4d1d30:ptr
+4d1bc4	8	-	4d1d2c:ptr
+4d1bcc	8	-	4d1d28:ptr
+4d1bd4	8	-	4d1d24:ptr
+4d1bdc	8	-	4d1d20:ptr
+4d1be4	8	-	4d1d1c:ptr
+4d1bec	8	-	4d1d18:ptr
+4d1bf4	8	-	4d1d14:ptr
+4d1bfc	8	-	4d1d10:ptr
+4d1c04	8	-	4d1d0c:ptr
+4d1c0c	8	-	4d1d08:ptr
+4d1c14	8	-	4d1d04:ptr
+4d1c1c	8	-	4d1d00:ptr
+4d1d78	28	-	484f0b:push
+4d1d94	20	-	484ebb:push
+4d1da8	32	-	484e13:push
+4d1dc8	12	-	48496a:push,485226:push
+4d1dd4	12	-	4848b1:push
+4d1de0	20	-	4857ec:push
+4d1df4	20	-	4857b9:push
+4d1e08	8	-	486528:push
+4d1e10	8	-	486457:push,4864ed:push
+4d1e1c	4	-	48640f:mov,4864a0:mov
+4d1e20	32	-	48680c:push
+4d1e40	8	-	4867d8:push
+4d1e48	8	-	4867c8:push
+4d1e58	16	-	4d1ea8:ptr
+4d1e68	12	-	4d1ea4:ptr
+4d1e74	12	-	4d1ea0:ptr
+4d1eac	36	-	487b02:push
+4d1ed0	28	-	487ae7:push
+4d1eec	24	-	487ee6:push,48836e:push
+4d1f04	12	-	487e87:push
+4d1f10	8	-	488093:movm
+4d1f18	12	-	488089:movm
+4d1f24	8	-	488244:push
+4d1f54	8	-	4d20c0:ptr
+4d1f5c	8	-	4d20bc:ptr
+4d1f64	8	-	4d20b8:ptr
+4d1f6c	12	-	4d20b4:ptr
+4d1fa4	8	-	4d2014:ptr
+4d1fac	8	-	4d2000:ptr
+4d1fb4	8	-	4d1fec:ptr
+4d1fbc	8	-	4d1fd8:ptr
+4d20c4	8	-	48b02e:push
+4d20cc	8	-	48afed:push
+4d20d4	8	-	48afc9:push
+4d20dc	40	-	48c51b:push
+4d2108	12	-	44fa6c:mov,47860c:push,479249:push,47945f:push
+4d2154	15	ARR	
+4d21a0	15	ARR	
+4d21ec	12	ARR	
+4d2238	8	ARR	
+4d2284	13	ARR	
+4d22d0	13	ARR	
+4d231c	13	ARR	
+4d2368	13	ARR	
+4d23b4	12	ARR	
+4d2400	13	ARR	
+4d244c	12	ARR	
+4d2498	8	ARR	
+4d24e4	8	ARR	
+4d2530	8	ARR	
+4d257c	8	ARR	
+4d25c8	8	ARR	
+4d2614	13	ARR	
+4d2660	13	ARR	
+4d26ac	12	ARR	
+4d26f8	12	ARR	
+4d2744	13	ARR	
+4d2790	12	ARR	
+4d27dc	8	ARR	
+4d2828	8	ARR	
+4d290c	12	ARR	
+4d2958	12	ARR	
+4d2a84	48	-	48d359:push
+4d2ab4	76	-	48d35e:push
+4d2b00	12	-	4d2bc4:ptr
+4d2b0c	12	-	4d2bc0:ptr
+4d2b18	12	-	4d2bac:ptr
+4d2b28	36	-	48e93e:push
+4d2bc8	12	-	48f76d:push
+4d2bf8	20	-	48e402:push
+4d2c0c	16	-	48eccb:push
+4d2c1c	12	-	48f853:push
+4d2c28	20	-	48fce9:push
+4d2d30	4	-	4d2dc0:ptr
+4d2d34	12	-	4d2db4:ptr
+4d2d40	12	-	4d2db0:ptr
+4d2d4c	12	-	4d2dac:ptr
+4d2d58	12	-	4d2da8:ptr
+4d2d64	12	-	4d2da4:ptr
+4d2d70	12	-	4d2da0:ptr
+4d2d7c	12	-	4d2d9c:ptr
+4d2d88	12	-	4d2d98:ptr
+4d2dcc	37	MID	49309d:push,494c56:other
+4d2df4	12	-	4934f3:push
+4d2e00	12	-	4934dc:push
+4d2e0c	12	-	4934c1:push
+4d2e18	12	-	4934a6:push
+4d2e30	20	-	493311:push
+4d2e44	20	-	4932ca:push
+4d2e78	8	-	49314e:mov
+4d2e80	12	-	49311c:push
+4d2e8c	12	-	4930f6:push
+4d2e98	8	-	493c80:push
+4d2eac	12	-	4937bf:push
+4d2ed0	8	-	493677:mov
+4d2eec	4	-	4935a8:mov
+4d2ef0	4	-	4943c0:push
+4d2ef4	4	-	494354:push
+4d2ef8	8	-	49466f:push
+4d2f00	8	-	4945de:push
+4d2f08	4	-	4945ce:mov
+4d2f0c	4	-	4945c7:mov
+4d2f10	8	-	494531:push
+4d2f1c	16	-	494499:push
+4d2f2c	16	-	4948db:push
+4d2f48	8	-	494972:push
+4d2f50	16	-	494e3f:push
+4d2f60	4	-	494e23:push
+4d2f64	32	-	495569:push
+4d2f84	36	-	4955bc:push
+4d2fa8	32	-	4954f5:push
+4d2fc8	28	-	49545d:push
+4d2fe4	32	-	495434:push
+4d300c	8	-	4953c4:push
+4d3014	20	-	49538a:push
+4d3048	16	-	496297:push
+4d3058	12	-	4962c6:push
+4d3064	12	-	4962f6:push
+4d30a0	8	-	4d314c:ptr
+4d30a8	8	-	4d3148:ptr
+4d30b0	8	-	4d3100:ptr
+4d30b8	8	-	4d30f4:ptr
+4d30c0	8	-	4d30e0:ptr
+4d30c8	8	-	4d30dc:ptr
+4d30d0	8	-	4d30d8:ptr
+4d321c	12	-	4971cb:mov
+4d3228	12	-	4971ba:mov
+4d3234	4	-	4d326c:ptr
+4d3238	28	-	497d93:push
+4d3270	48	-	4981b9:push
+4d32b4	24	-	498072:push
+4d32cc	16	-	4d32fc:ptr
+4d32dc	16	-	4d32f8:ptr
+4d33b8	32	-	49902f:push
+4d33d8	120	-	4991ea:push
+4d3450	100	-	4993dc:push
+4d34b4	164	-	499583:push
+4d3638	12	-	4d3744:ptr
+4d3644	32	-	4d373c:ptr
+4d3664	32	-	4d3738:ptr
+4d3684	32	-	4d3734:ptr
+4d36a4	32	-	4d3730:ptr
+4d36c4	32	-	4d372c:ptr
+4d36e4	32	-	4d3728:ptr
+4d3748	68	-	49d7a6:push
+4d3798	48	-	49d139:push
+4d37c8	4	-	49dc29:push,49de99:push,49e1a9:mov
+4d37cc	4	-	49dbc0:push
+4d37d0	4	-	49db57:push
+4d37d4	4	-	49daee:push,4a9fb3:push
+4d37d8	4	-	49da8a:push
+4d37dc	4	-	49e1a2:mov
+4d37e0	4	-	49e198:mov
+4d37e4	4	-	49e18c:mov
+4d37e8	32	-	4a0909:push
+4d3808	20	-	4a08ce:mov
+4d381c	24	-	4a08a2:mov
+4d3840	8	-	4a178e:push,4a18a3:push,4a4328:push
+4d3848	8	-	4a1845:push
+4d3850	8	-	4a1869:push
+4d3858	12	-	4a18e5:push
+4d3864	16	-	4a192f:push
+4d3874	12	-	4a1979:push
+4d3880	12	-	4a3030:push
+4d3890	4	-	4a436e:push
+4d3894	4	-	4a434c:push
+4d3898	32	-	4a4c5f:push
+4d38b8	8	-	4a4c19:push
+4d38c0	28	-	4a4bf4:push
+4d38e4	16	-	4a4aeb:push
+4d38f4	12	-	4a4d80:push
+4d3900	12	-	4a4d53:push
+4d390c	12	-	4a4d30:push
+4d399c	32	-	4a810e:push
+4d39bc	32	-	4a80e6:push
+4d39dc	28	-	4a80c5:push
+4d39f8	28	-	4a7df0:push
+4d3a14	32	-	4a80bb:push
+4d3a40	48	-	4a85f8:push
+4d3a78	4	-	4a9ff5:push
+4d3a7c	4	-	4a9f45:push
+4d3a80	4	-	4a9f09:push
+4d3a84	4	-	4a9ecd:push
+4d3a88	4	-	4a9e91:push
+4d3a8c	4	-	4a9e55:push
+4d3a90	4	-	4a9e16:push
+4d3fa0	8	ARR	
